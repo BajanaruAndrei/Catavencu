@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-02",
+    "date_formatted": "2 Decembrie 2026",
+    "news": [
+      {
+        "title": "7 Best Android Phones of 2026, Tested and Reviewed",
+        "translated_title": "7 Best Android Phones of 2026, Tested and Reviewed",
+        "url": "https://www.wired.com/gallery/best-android-phones/",
+        "source": "Wired",
+        "published": "2026-12-01T22:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+        "translated_title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+        "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+        "source": "TechCrunch",
+        "published": "2026-12-01T21:34:28+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Best Buy is selling physical movies in stores again",
+        "translated_title": "Best Buy is selling physical movies in stores again",
+        "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+        "source": "The Verge",
+        "published": "2026-12-01T21:33:49+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "translated_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "source": "TechCrunch",
+        "published": "2026-12-01T21:31:12+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "15% of Black Friday and Cyber Monday Deals Were Fake",
+        "translated_title": "15% of Black Friday and Cyber Monday Deals Were Fake",
+        "url": "https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals",
+        "source": "Hacker News",
+        "published": "2026-12-01T21:30:20+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Google's push for AI in schools sparks class action suit from parents",
+        "translated_title": "Google's push for AI in schools sparks class action suit from parents",
+        "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+        "source": "Engadget",
+        "published": "2026-12-01T21:25:31+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "translated_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "source": "TechCrunch",
+        "published": "2026-12-01T21:21:29+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+        "translated_title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+        "url": "https://caveman.so/news/introducing-caveling-2-mini",
+        "source": "Hacker News",
+        "published": "2026-12-01T21:20:01+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+        "translated_title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+        "url": "https://www.sltrib.com/annual-report-2026/",
+        "source": "Hacker News",
+        "published": "2026-12-01T21:14:21+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "translated_title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "source": "The Verge",
+        "published": "2026-12-01T21:07:43+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+        "translated_title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+        "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+        "source": "Wired",
+        "published": "2026-12-01T21:05:19+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Distribuție Energie Electrică România vrea să își digitalizeze activitățile de resurse umane și salarizare printr-un contract estimat la 1,75 mil. de euro",
+        "translated_title": "Distribuție Energie Electrică România vrea să își digitalizeze activitățile de resurse umane și salarizare printr-un contract estimat la 1,75 mil. de euro",
+        "url": "https://www.go4it.ro/content/business/distributie-energie-electrica-romania-vrea-sa-isi-digitalizeze-activitatile-de-resurse-umane-si-salarizare-printr-un-contract-estimat-la-175-mil-de-euro-19290579/",
+        "source": "Go4IT",
+        "published": "2026-12-01T22:15:38.469860+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Anthropic frânează dezvoltarea noilor modele AI pentru a consolida măsurile de siguranță",
+        "translated_title": "Anthropic frânează dezvoltarea noilor modele AI pentru a consolida măsurile de siguranță",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-franeaza-dezvoltarea-noilor-modele-ai-pentru-a-consolida-masurile-de-siguranta-19290609/",
+        "source": "Go4IT",
+        "published": "2026-12-01T22:15:38.469482+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Cum sunt transformate ofertele din supermarketuri în mii de lire profit pe Amazon",
+        "translated_title": "Cum sunt transformate ofertele din supermarketuri în mii de lire profit pe Amazon",
+        "url": "https://www.go4it.ro/content/business/cum-sunt-transformate-ofertele-din-supermarketuri-in-mii-de-lire-profit-pe-amazon-19290611/",
+        "source": "Go4IT",
+        "published": "2026-12-01T22:15:38.469304+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "O ofertă la Lidl: Espressorul manual Silvercrest cu aspect retro revine în magazine la 299 de lei",
+        "translated_title": "O ofertă la Lidl: Espressorul manual Silvercrest cu aspect retro revine în magazine la 299 de lei",
+        "url": "https://www.go4it.ro/oferte-din-magazine/o-oferta-la-lidl-espressorul-manual-silvercrest-cu-aspect-retro-revine-in-magazine-la-299-de-lei-19290657/",
+        "source": "Go4IT",
+        "published": "2026-12-01T22:15:38.469122+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "date_formatted": "30 Noiembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/accesorii/citizen-promaster-land-gmt-isi-consolideaza-profilul-de-aventura-cu-o-noua-editie-19290211/",
         "source": "Go4IT",
         "published": "2026-11-25T13:54:14.935573+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "date_formatted": "24 Noiembrie 2026",
-    "news": [
-      {
-        "title": "The reasons why you should never ignore your car's software updates",
-        "translated_title": "The reasons why you should never ignore your car's software updates",
-        "url": "https://www.engadget.com/2320467/never-ignore-cars-software-updates-reasons/",
-        "source": "Engadget",
-        "published": "2026-11-24T14:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Harman Kardon’s classic, see-through SoundSticks 4 are half off",
-        "translated_title": "Harman Kardon’s classic, see-through SoundSticks 4 are half off",
-        "url": "https://www.theverge.com/gadgets/1040300/harman-kardon-soundsticks-4-speakers-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "published": "2026-11-24T14:13:22+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Bambu’s five-nozzle P3C isn’t quite the 3D printer I expected",
-        "translated_title": "Bambu’s five-nozzle P3C isn’t quite the 3D printer I expected",
-        "url": "https://www.theverge.com/tech/1041034/bambu-p3c-3d-printer-price-release-date",
-        "source": "The Verge",
-        "published": "2026-11-24T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Huang reportedly admitted to more than two affairs to Nvidia’s board",
-        "translated_title": "Huang reportedly admitted to more than two affairs to Nvidia’s board",
-        "url": "https://techcrunch.com/2026/11/24/huang-reportedly-admitted-to-more-than-two-affairs-to-nvidias-board/",
-        "source": "TechCrunch",
-        "published": "2026-11-24T13:29:53+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Why your smart TV keeps losing its Wi-Fi connection",
-        "translated_title": "Why your smart TV keeps losing its Wi-Fi connection",
-        "url": "https://www.engadget.com/2320276/smart-tv-wifi-disconnecting-5ghz-fixes/",
-        "source": "Engadget",
-        "published": "2026-11-24T13:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Download: AI’s gas power boom and a consciousness reality check",
-        "translated_title": "The Download: AI’s gas power boom and a consciousness reality check",
-        "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-24T13:10:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Uber, Nuro, and Lucid kick off fully driverless robotaxi testing",
-        "translated_title": "Uber, Nuro, and Lucid kick off fully driverless robotaxi testing",
-        "url": "https://www.theverge.com/transportation/1040676/uber-nuro-lucid-driverless-robotaxi-testing-bay-area",
-        "source": "The Verge",
-        "published": "2026-11-24T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "8 Best Espresso Machines for Home (2026), Tested by Coffee Pros",
-        "translated_title": "8 Best Espresso Machines for Home (2026), Tested by Coffee Pros",
-        "url": "https://www.wired.com/gallery/best-espresso-machines/",
-        "source": "Wired",
-        "published": "2026-11-24T12:32:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-        "translated_title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-        "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-        "source": "Ars Technica",
-        "published": "2026-11-24T12:30:05+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "GTA 6 is the biggest PlayStation launch of all time",
-        "translated_title": "GTA 6 is the biggest PlayStation launch of all time",
-        "url": "https://www.engadget.com/2326351/grand-theft-auto-6-is-the-biggest-playstation-launch-of-all-time/",
-        "source": "Engadget",
-        "published": "2026-11-24T12:09:54+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-        "translated_title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-        "url": "https://www.wired.com/story/gifts-for-friends/",
-        "source": "Wired",
-        "published": "2026-11-24T12:03:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Sistem de navigație auto Android cu ecran de 10,26 inchi și camere video incluse, disponibil la preț redus în oferta Auchan",
-        "translated_title": "Sistem de navigație auto Android cu ecran de 10,26 inchi și camere video incluse, disponibil la preț redus în oferta Auchan",
-        "url": "https://www.go4it.ro/oferte-din-magazine/sistem-de-navigatie-auto-android-cu-ecran-de-1026-inchi-si-camere-video-incluse-disponibil-la-pret-redus-in-oferta-auchan-19290161/",
-        "source": "Go4IT",
-        "published": "2026-11-24T14:33:56.683995+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "În Uniunea Europeană, vânzările de mașini electrice au crescut cu 50%",
-        "translated_title": "În Uniunea Europeană, vânzările de mașini electrice au crescut cu 50%",
-        "url": "https://www.go4it.ro/content/auto/in-uniunea-europeana-vanzarile-de-masini-electrice-au-crescut-cu-50-19290142/",
-        "source": "Go4IT",
-        "published": "2026-11-24T14:33:56.683904+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Poliția Română lansează o licitație de peste 20 de milioane de lei pentru extinderea platformei de analiză OSINT a instituției",
-        "translated_title": "Poliția Română lansează o licitație de peste 20 de milioane de lei pentru extinderea platformei de analiză OSINT a instituției",
-        "url": "https://www.go4it.ro/content/business/politia-romana-lanseaza-o-licitatie-de-peste-20-de-milioane-de-lei-pentru-extinderea-platformei-de-analiza-osint-a-institutiei-19290174/",
-        "source": "Go4IT",
-        "published": "2026-11-24T14:33:56.683703+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Rata de consimțământ cookie în UE a scăzut la 65,2% în 2026: România înregistrează cel mai mic nivel dintre statele analizate",
-        "translated_title": "Rata de consimțământ cookie în UE a scăzut la 65,2% în 2026: România înregistrează cel mai mic nivel dintre statele analizate",
-        "url": "https://www.go4it.ro/content/internet/rata-de-consimtamant-cookie-in-ue-a-scazut-la-652-in-2026-romania-inregistreaza-cel-mai-mic-nivel-dintre-statele-analizate-19290144/",
-        "source": "Go4IT",
-        "published": "2026-11-24T14:33:56.683617+00:00",
         "summary": null,
         "category": "romanian"
       }
