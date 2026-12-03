@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-03",
+    "date_formatted": "3 Decembrie 2026",
+    "news": [
+      {
+        "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+        "translated_title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+        "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+        "source": "The Verge",
+        "published": "2026-12-03T02:27:25+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "translated_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch",
+        "published": "2026-12-03T02:10:36+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "translated_title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "source": "TechCrunch",
+        "published": "2026-12-03T01:44:59+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+        "translated_title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+        "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "source": "Wired",
+        "published": "2026-12-03T00:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "California is suing Kalshi for, you guessed it, running 'an illegal sports gambling platform'",
+        "translated_title": "California is suing Kalshi for, you guessed it, running 'an illegal sports gambling platform'",
+        "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+        "source": "Engadget",
+        "published": "2026-12-02T23:28:42+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+        "translated_title": "GameStop is auctioning off the ‘Game Informer Vault’",
+        "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "source": "The Verge",
+        "published": "2026-12-02T23:27:44+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The iPhone Duo might have more hinge issues",
+        "translated_title": "The iPhone Duo might have more hinge issues",
+        "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+        "source": "The Verge",
+        "published": "2026-12-02T23:04:30+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+        "translated_title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+        "source": "TechCrunch",
+        "published": "2026-12-02T22:44:41+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+        "translated_title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+        "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+        "source": "The Verge",
+        "published": "2026-12-02T22:02:39+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
+        "translated_title": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
+        "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+        "source": "Wired",
+        "published": "2026-12-02T22:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "After a year of tinkering, my factory is finally running smoothly",
+        "translated_title": "After a year of tinkering, my factory is finally running smoothly",
+        "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+        "source": "Hacker News",
+        "published": "2026-12-02T21:52:43+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Acord la nivelul UE pentru sistemul digital de călătorie: controalele la frontierele Schengen vor putea fi efectuate în avans. Cum vor funcționa acreditările digitale",
+        "translated_title": "Acord la nivelul UE pentru sistemul digital de călătorie: controalele la frontierele Schengen vor putea fi efectuate în avans. Cum vor funcționa acreditările digitale",
+        "url": "https://www.go4it.ro/content/business/acord-la-nivelul-ue-pentru-sistemul-digital-de-calatorie-controalele-la-frontierele-schengen-vor-putea-fi-efectuate-in-avans-cum-vor-functiona-acreditarile-digitale-19290693/",
+        "source": "Go4IT",
+        "published": "2026-12-03T03:28:10.280112+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ford închide fabrica de mașini electrice din Germania. Tranziția tehnologică și presiunea producătorilor chinezi schimbă strategia gigantului american",
+        "translated_title": "Ford închide fabrica de mașini electrice din Germania. Tranziția tehnologică și presiunea producătorilor chinezi schimbă strategia gigantului american",
+        "url": "https://www.go4it.ro/content/auto/ford-inchide-fabrica-de-masini-electrice-din-germania-tranzitia-tehnologica-si-presiunea-producatorilor-chinezi-schimba-strategia-gigantului-american-19290697/",
+        "source": "Go4IT",
+        "published": "2026-12-03T03:28:10.279914+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "MUL.TI.BINER, un dispozitiv multifuncțional din titan sub formă de carabinieră, lansat pe Kickstarter. Include cinci funcții suplimentare",
+        "translated_title": "MUL.TI.BINER, un dispozitiv multifuncțional din titan sub formă de carabinieră, lansat pe Kickstarter. Include cinci funcții suplimentare",
+        "url": "https://www.go4it.ro/content/accesorii/mul-ti-biner-un-dispozitiv-multifunctional-din-titan-sub-forma-de-carabiniera-lansat-pe-kickstarter-include-cinci-functii-suplimentare-19290544/",
+        "source": "Go4IT",
+        "published": "2026-12-03T03:28:10.279737+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Video – George Buhnici, despre viitorul inteligenței artificiale: Ce s-ar întâmpla cu economia mondială dacă AI ar găsi tratamentul pentru cancer?",
+        "translated_title": "Video – George Buhnici, despre viitorul inteligenței artificiale: Ce s-ar întâmpla cu economia mondială dacă AI ar găsi tratamentul pentru cancer?",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/video-george-buhnici-despre-viitorul-inteligentei-artificiale-ce-s-ar-intampla-cu-economia-mondiala-daca-ai-ar-gasi-tratamentul-pentru-cancer-19290709/",
+        "source": "Go4IT",
+        "published": "2026-12-03T03:28:10.279549+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "date_formatted": "2 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/muzica-si-filme/tidal-interzice-muzica-generata-integral-de-inteligenta-artificiala-si-va-sterge-peste-27-de-milioane-de-piese-19290312/",
         "source": "Go4IT",
         "published": "2026-11-26T13:33:43.902951+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "date_formatted": "25 Noiembrie 2026",
-    "news": [
-      {
-        "title": "Tapo’s new indoor security camera includes a touchscreen for video calls",
-        "translated_title": "Tapo’s new indoor security camera includes a touchscreen for video calls",
-        "url": "https://www.theverge.com/tech/1041221/tapo-c825-security-indoor-2k-camera-video-calls-tracking-pan-tilt",
-        "source": "The Verge",
-        "published": "2026-11-25T13:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Download: AI swamping open records, and firefighting for permafrost",
-        "translated_title": "The Download: AI swamping open records, and firefighting for permafrost",
-        "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-25T13:10:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
-        "translated_title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
-        "url": "https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/",
-        "source": "TechCrunch",
-        "published": "2026-11-25T13:08:19+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Has vibe coding made open source the new normal for synths?",
-        "translated_title": "Has vibe coding made open source the new normal for synths?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-        "source": "The Verge",
-        "published": "2026-11-25T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-        "translated_title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-        "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-        "source": "TechCrunch",
-        "published": "2026-11-25T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Acer Predator Atlas 8 review: Potent performance at a slightly better price",
-        "translated_title": "Acer Predator Atlas 8 review: Potent performance at a slightly better price",
-        "url": "https://www.engadget.com/2326961/acer-predator-atlas-8-review/",
-        "source": "Engadget",
-        "published": "2026-11-25T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "WhatsApp is testing stickers with sound",
-        "translated_title": "WhatsApp is testing stickers with sound",
-        "url": "https://www.engadget.com/2327763/whatsapp-is-testing-stickers-with-sound/",
-        "source": "Engadget",
-        "published": "2026-11-25T12:24:57+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Hazel (YC W24) Is Hiring a Product Designer",
-        "translated_title": "Hazel (YC W24) Is Hiring a Product Designer",
-        "url": "https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract",
-        "source": "Hacker News",
-        "published": "2026-11-25T12:00:34+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How Jump-Roping Toy Soldiers Accidentally Took Over Your FYP",
-        "translated_title": "How Jump-Roping Toy Soldiers Accidentally Took Over Your FYP",
-        "url": "https://www.wired.com/story/hot-jump-roping-toy-soldiers-accidentally-made-their-own-psyop/",
-        "source": "Wired",
-        "published": "2026-11-25T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The 36 Best Gifts for Dads (2026)",
-        "translated_title": "The 36 Best Gifts for Dads (2026)",
-        "url": "https://www.wired.com/story/best-gifts-for-dads-2026/",
-        "source": "Wired",
-        "published": "2026-11-25T11:49:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
-        "translated_title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
-        "url": "https://github.com/xoxorwr/pw-loudness-eq",
-        "source": "Hacker News",
-        "published": "2026-11-25T11:34:25+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Blindatele KF41 Lynx, comandate de România pentru Armată și producție la Mediaș, au intrat în luptă în Ucraina și doboară drone rusești Shahed",
-        "translated_title": "Blindatele KF41 Lynx, comandate de România pentru Armată și producție la Mediaș, au intrat în luptă în Ucraina și doboară drone rusești Shahed",
-        "url": "https://www.go4it.ro/tehnologie-militara/blindatele-kf41-lynx-comandate-de-romania-pentru-armata-si-productie-la-medias-au-intrat-in-lupta-in-ucraina-si-doboara-drone-rusesti-shahed-19290199/",
-        "source": "Go4IT",
-        "published": "2026-11-25T13:54:14.936095+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Gadget-uri audio sub 100 lei de la Auchan",
-        "translated_title": "Gadget-uri audio sub 100 lei de la Auchan",
-        "url": "https://www.go4it.ro/oferte-din-magazine/gadget-uri-audio-sub-100-lei-de-la-auchan-19290203/",
-        "source": "Go4IT",
-        "published": "2026-11-25T13:54:14.935925+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "RO Wallet va reuni documentele oficiale pe telefon și va integra plăți și asigurări în 2027",
-        "translated_title": "RO Wallet va reuni documentele oficiale pe telefon și va integra plăți și asigurări în 2027",
-        "url": "https://www.go4it.ro/content/aplicatii/ro-wallet-va-reuni-documentele-oficiale-pe-telefon-si-va-integra-plati-si-asigurari-in-2027-19290217/",
-        "source": "Go4IT",
-        "published": "2026-11-25T13:54:14.935750+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Citizen Promaster Land GMT își consolidează profilul de aventură cu o nouă ediție",
-        "translated_title": "Citizen Promaster Land GMT își consolidează profilul de aventură cu o nouă ediție",
-        "url": "https://www.go4it.ro/content/accesorii/citizen-promaster-land-gmt-isi-consolideaza-profilul-de-aventura-cu-o-noua-editie-19290211/",
-        "source": "Go4IT",
-        "published": "2026-11-25T13:54:14.935573+00:00",
         "summary": null,
         "category": "romanian"
       }
