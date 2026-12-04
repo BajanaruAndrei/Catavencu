@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-04",
+    "date_formatted": "4 Decembrie 2026",
+    "news": [
+      {
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "translated_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+        "source": "Hacker News",
+        "published": "2026-12-04T04:17:06+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "translated_title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "source": "Hacker News",
+        "published": "2026-12-04T04:14:12+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Qwen4 35B A3B – Artificial Analysis",
+        "translated_title": "Qwen4 35B A3B – Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "source": "Hacker News",
+        "published": "2026-12-04T02:55:06+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Qwen4-35B-A3B",
+        "translated_title": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "source": "Hacker News",
+        "published": "2026-12-04T02:12:12+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "T. Rowe Price raises $880M for late-stage startups",
+        "translated_title": "T. Rowe Price raises $880M for late-stage startups",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "source": "TechCrunch",
+        "published": "2026-12-04T00:38:56+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "translated_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "source": "TechCrunch",
+        "published": "2026-12-04T00:35:52+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "translated_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "source": "TechCrunch",
+        "published": "2026-12-04T00:14:12+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+        "translated_title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+        "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+        "source": "The Verge",
+        "published": "2026-12-04T00:06:25+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
+        "translated_title": "Inference startup Baseten raises $3B at $30B valuation",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "source": "TechCrunch",
+        "published": "2026-12-03T23:49:46+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Silicon Valley, is this your king?",
+        "translated_title": "Silicon Valley, is this your king?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "source": "The Verge",
+        "published": "2026-12-03T23:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "translated_title": "Rumors of the encryption AI apocalypse keep coming",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "source": "The Verge",
+        "published": "2026-12-03T22:59:14+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Sfârșitul erei influencerilor online clasici: De ce publicul, spațiile fizice și brandurile se reorientează către specialiști și cunoscători ai unor domenii",
+        "translated_title": "Sfârșitul erei influencerilor online clasici: De ce publicul, spațiile fizice și brandurile se reorientează către specialiști și cunoscători ai unor domenii",
+        "url": "https://www.go4it.ro/content/social-media/sfarsitul-erei-influencerilor-online-clasici-de-ce-publicul-spatiile-fizice-si-brandurile-se-reorienteaza-catre-specialisti-si-cunoscatori-ai-unor-domenii-19290627/",
+        "source": "Go4IT",
+        "published": "2026-12-04T04:58:40.909810+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Administrația Națională „Apele Române” a fost amendată cu 20.000 de lei de Autoritatea pentru Protecția Datelor pentru că nu a furnizat informațiile solicitate într-o investigație privind un atac cibernetic",
+        "translated_title": "Administrația Națională „Apele Române” a fost amendată cu 20.000 de lei de Autoritatea pentru Protecția Datelor pentru că nu a furnizat informațiile solicitate într-o investigație privind un atac cibernetic",
+        "url": "https://www.go4it.ro/securitate-informatica/administratia-nationala-apele-romane-a-fost-amendata-cu-20-000-de-lei-de-autoritatea-pentru-protectia-datelor-pentru-ca-nu-a-furnizat-informatiile-solicitate-intr-o-investigatie-priv-19290763/",
+        "source": "Go4IT",
+        "published": "2026-12-04T04:58:40.909696+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Consiliul Național de Soluționare a Contestațiilor vrea să cumpere o platformă bazată pe AI pentru gestionarea și soluționarea contestațiilor. Contractul are o valoare estimată de peste 15,2 milioane de lei",
+        "translated_title": "Consiliul Național de Soluționare a Contestațiilor vrea să cumpere o platformă bazată pe AI pentru gestionarea și soluționarea contestațiilor. Contractul are o valoare estimată de peste 15,2 milioane de lei",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/consiliul-national-de-solutionare-a-contestatiilor-vrea-sa-cumpere-o-platforma-bazata-pe-ai-pentru-gestionarea-si-solutionarea-contestatiilor-contractul-are-o-valoare-estimata-de-peste-152-milioane-19290765/",
+        "source": "Go4IT",
+        "published": "2026-12-04T04:58:40.909568+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "VIDEO: În viitor, sateliții ar putea fi construiți din lemn. Cercetătorii testează lemnul în spațiu ca alternativă ecologică la aluminiu",
+        "translated_title": "VIDEO: În viitor, sateliții ar putea fi construiți din lemn. Cercetătorii testează lemnul în spațiu ca alternativă ecologică la aluminiu",
+        "url": "https://www.go4it.ro/content/curiozitati/video-in-viitor-satelitii-ar-putea-fi-construiti-din-lemn-cercetatorii-testeaza-lemnul-in-spatiu-ca-alternativa-ecologica-la-aluminiu-19290705/",
+        "source": "Go4IT",
+        "published": "2026-12-04T04:58:40.909353+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "date_formatted": "3 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/jocuri/incident-socant-in-florida-un-adolescent-de-16-ani-si-a-urmarit-mama-cu-o-drujba-electrica-dupa-ce-aceasta-i-a-confiscat-consola-xbox-19290356/",
         "source": "Go4IT",
         "published": "2026-11-27T13:30:33.400270+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "date_formatted": "26 Noiembrie 2026",
-    "news": [
-      {
-        "title": "Casetify's Pokémon 30th anniversary collection includes a Poké Ball case for your AirPods",
-        "translated_title": "Casetify's Pokémon 30th anniversary collection includes a Poké Ball case for your AirPods",
-        "url": "https://www.engadget.com/2329106/casetifys-pokmon-30th-anniversary-collection-includes-a-pok-ball-case-for-your-airpods/",
-        "source": "Engadget",
-        "published": "2026-11-26T13:14:18+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "10 Best Meal Delivery Services, Tested by an Ex-Restaurant Critic",
-        "translated_title": "10 Best Meal Delivery Services, Tested by an Ex-Restaurant Critic",
-        "url": "https://www.wired.com/gallery/best-meal-kit-services-1/",
-        "source": "Wired",
-        "published": "2026-11-26T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "10 Best Office Chairs of 2026—We Tested 70 to Pick Them",
-        "translated_title": "10 Best Office Chairs of 2026—We Tested 70 to Pick Them",
-        "url": "https://www.wired.com/gallery/best-office-chairs/",
-        "source": "Wired",
-        "published": "2026-11-26T12:35:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Best MagSafe Wallets for Your Everyday Carry (2026)",
-        "translated_title": "The Best MagSafe Wallets for Your Everyday Carry (2026)",
-        "url": "https://www.wired.com/gallery/best-magsafe-wallets/",
-        "source": "Wired",
-        "published": "2026-11-26T12:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Waymo conquered city streets — why does it keep stumbling on freeways?",
-        "translated_title": "Waymo conquered city streets — why does it keep stumbling on freeways?",
-        "url": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
-        "source": "The Verge",
-        "published": "2026-11-26T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Head of Software Engineering – NOX Metals",
-        "translated_title": "Head of Software Engineering – NOX Metals",
-        "url": "https://news.ycombinator.com/item?id=50654353",
-        "source": "Hacker News",
-        "published": "2026-11-26T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Here’s Everything You Can Do With With the New Gemini AI on Android Auto",
-        "translated_title": "Here’s Everything You Can Do With With the New Gemini AI on Android Auto",
-        "url": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
-        "source": "Wired",
-        "published": "2026-11-26T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Euro-Office comes to your desktop with the Nextcloud Office Desktop app",
-        "translated_title": "Euro-Office comes to your desktop with the Nextcloud Office Desktop app",
-        "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-        "source": "Hacker News",
-        "published": "2026-11-26T11:50:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "X is finally getting its first parental controls",
-        "translated_title": "X is finally getting its first parental controls",
-        "url": "https://www.theverge.com/news/1043078/x-parental-controls-features",
-        "source": "The Verge",
-        "published": "2026-11-26T10:45:50+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Intel One Mono font",
-        "translated_title": "Intel One Mono font",
-        "url": "https://github.com/intel/intel-one-mono",
-        "source": "Hacker News",
-        "published": "2026-11-26T10:11:01+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The next generation of bionic hands is here—and they can feel",
-        "translated_title": "The next generation of bionic hands is here—and they can feel",
-        "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-26T09:59:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Un nou MoonSwatch de la Swatch: ediția exclusivistă de iarnă revine într-o versiune complet neagră",
-        "translated_title": "Un nou MoonSwatch de la Swatch: ediția exclusivistă de iarnă revine într-o versiune complet neagră",
-        "url": "https://www.go4it.ro/content/accesorii/un-nou-moonswatch-de-la-swatch-editia-exclusivista-de-iarna-revine-intr-o-versiune-complet-neagra-19290283/",
-        "source": "Go4IT",
-        "published": "2026-11-26T13:33:43.903512+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Maraton de gaming: Max Verstappen a jucat peste 40 de ore de GTA VI în weekend și apoi a câștigat Marelui Premiu din Las Vegas",
-        "translated_title": "Maraton de gaming: Max Verstappen a jucat peste 40 de ore de GTA VI în weekend și apoi a câștigat Marelui Premiu din Las Vegas",
-        "url": "https://www.go4it.ro/content/jocuri/maraton-de-gaming-max-verstappen-a-jucat-peste-40-de-ore-de-gta-vi-in-weekend-si-apoi-a-castigat-marelui-premiu-din-las-vegas-19290291/",
-        "source": "Go4IT",
-        "published": "2026-11-26T13:33:43.903316+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Premieră pe frontul aerian din Ucraina: un sistem laser autohton a doborât o dronă rusească cu reacție",
-        "translated_title": "Premieră pe frontul aerian din Ucraina: un sistem laser autohton a doborât o dronă rusească cu reacție",
-        "url": "https://www.go4it.ro/tehnologie-militara/premiera-pe-frontul-aerian-din-ucraina-un-sistem-laser-autohton-a-doborat-o-drona-ruseasca-cu-reactie-19290294/",
-        "source": "Go4IT",
-        "published": "2026-11-26T13:33:43.903130+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Tidal interzice muzica generată integral de inteligența artificială și va șterge peste 27 de milioane de piese",
-        "translated_title": "Tidal interzice muzica generată integral de inteligența artificială și va șterge peste 27 de milioane de piese",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/tidal-interzice-muzica-generata-integral-de-inteligenta-artificiala-si-va-sterge-peste-27-de-milioane-de-piese-19290312/",
-        "source": "Go4IT",
-        "published": "2026-11-26T13:33:43.902951+00:00",
         "summary": null,
         "category": "romanian"
       }
