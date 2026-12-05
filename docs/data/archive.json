@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-05",
+    "date_formatted": "5 Decembrie 2026",
+    "news": [
+      {
+        "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
+        "translated_title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
+        "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
+        "source": "Engadget",
+        "published": "2026-12-05T12:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+        "translated_title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+        "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+        "source": "Wired",
+        "published": "2026-12-05T12:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+        "translated_title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+        "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+        "source": "Hacker News",
+        "published": "2026-12-05T11:57:53+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+        "translated_title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+        "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+        "source": "Wired",
+        "published": "2026-12-05T11:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+        "translated_title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+        "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+        "source": "Wired",
+        "published": "2026-12-05T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "translated_title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "source": "Hacker News",
+        "published": "2026-12-05T10:43:18+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Attention Costs $100k",
+        "translated_title": "Attention Costs $100k",
+        "url": "https://tornikeo.com/your-attention-costs-100k/",
+        "source": "Hacker News",
+        "published": "2026-12-05T10:41:53+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+        "translated_title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+        "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+        "source": "Wired",
+        "published": "2026-12-05T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+        "translated_title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+        "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+        "source": "Hacker News",
+        "published": "2026-12-05T10:19:11+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "translated_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch",
+        "published": "2026-12-05T01:29:08+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "translated_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch",
+        "published": "2026-12-05T00:14:47+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Dacia Striker: 10 soluții tehnologice care arată cât de mult a evoluat marca românească",
+        "translated_title": "Dacia Striker: 10 soluții tehnologice care arată cât de mult a evoluat marca românească",
+        "url": "https://www.go4it.ro/content/auto/dacia-striker-10-solutii-tehnologice-care-arata-cat-de-mult-a-evoluat-marca-romaneasca-19290809/",
+        "source": "Go4IT",
+        "published": "2026-12-05T12:57:03.917677+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Un ONG-ist american spune că un mare proiect de investiții american este vizat de dezinformarea rusească",
+        "translated_title": "Un ONG-ist american spune că un mare proiect de investiții american este vizat de dezinformarea rusească",
+        "url": "https://www.go4it.ro/securitate-informatica/un-ong-ist-american-spune-ca-un-mare-proiect-de-investitii-american-este-vizat-de-dezinformarea-online-ruseasca-19290824/",
+        "source": "Go4IT",
+        "published": "2026-12-05T12:57:03.917538+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Breșă de securitate care vizează clienții online ai drogheriilor dm: ce date au fost expuse după atacul asupra Bazaarvoice",
+        "translated_title": "Breșă de securitate care vizează clienții online ai drogheriilor dm: ce date au fost expuse după atacul asupra Bazaarvoice",
+        "url": "https://www.go4it.ro/securitate-informatica/bresa-de-securitate-care-vizeaza-clientii-online-ai-drogheriilor-dm-ce-date-au-fost-expuse-dupa-atacul-asupra-bazaarvoice-19290828/",
+        "source": "Go4IT",
+        "published": "2026-12-05T12:57:03.917386+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "România, pe primul loc la testarea europeană a sistemului de schimb automatizat de documente. Sistemul OOTS-ROePAS a atins nivelul 6 de maturitate",
+        "translated_title": "România, pe primul loc la testarea europeană a sistemului de schimb automatizat de documente. Sistemul OOTS-ROePAS a atins nivelul 6 de maturitate",
+        "url": "https://www.go4it.ro/content/internet/romania-pe-primul-loc-la-testarea-europeana-a-sistemului-de-schimb-automatizat-de-documente-sistemul-oots-roepas-a-atins-nivelul-6-de-maturitate-19290831/",
+        "source": "Go4IT",
+        "published": "2026-12-05T12:57:03.917243+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "date_formatted": "4 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/tehnologie-militara/coreea-de-nord-isi-suspenda-livrarile-de-tehnica-militara-catre-rusia-ce-l-a-nemultumit-pe-dictatorul-din-phenian-19290373/",
         "source": "Go4IT",
         "published": "2026-11-28T12:43:17.968836+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "date_formatted": "27 Noiembrie 2026",
-    "news": [
-      {
-        "title": "The Oura Ring 5 just got its biggest discount ever for Black Friday",
-        "translated_title": "The Oura Ring 5 just got its biggest discount ever for Black Friday",
-        "url": "https://www.theverge.com/gadgets/1041299/oura-ring-5-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "published": "2026-11-27T13:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Counseling for mental health decreases likelihood of protesting by 34%–39%",
-        "translated_title": "Counseling for mental health decreases likelihood of protesting by 34%–39%",
-        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219",
-        "source": "Hacker News",
-        "published": "2026-11-27T13:01:02+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending",
-        "translated_title": "Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending",
-        "url": "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
-        "source": "The Verge",
-        "published": "2026-11-27T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-        "translated_title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-        "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-27T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "New York and California Age Gating Rules Go into Effect in the New Year",
-        "translated_title": "New York and California Age Gating Rules Go into Effect in the New Year",
-        "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-        "source": "Hacker News",
-        "published": "2026-11-27T12:43:40+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Black Friday",
-        "translated_title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Black Friday",
-        "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-        "source": "The Verge",
-        "published": "2026-11-27T12:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-        "translated_title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-        "url": "https://eprint.iacr.org/2026/3020.pdf",
-        "source": "Hacker News",
-        "published": "2026-11-27T12:08:51+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Kimi for Science More scientific ideas, made possible",
-        "translated_title": "Kimi for Science More scientific ideas, made possible",
-        "url": "https://www.kimi.ai/news/kimi-for-science-program",
-        "source": "Hacker News",
-        "published": "2026-11-27T12:03:11+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The absolute best Black Friday deals we’ve found (so far)",
-        "translated_title": "The absolute best Black Friday deals we’ve found (so far)",
-        "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-        "source": "The Verge",
-        "published": "2026-11-27T11:52:34+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Welcome to the Repair Café, Where Neighbors Fight Throwaway Culture",
-        "translated_title": "Welcome to the Repair Café, Where Neighbors Fight Throwaway Culture",
-        "url": "https://www.wired.com/story/welcome-to-the-repair-cafe-where-neighbors-fight-throw-away-culture/",
-        "source": "Wired",
-        "published": "2026-11-27T11:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Best Kitchen Gifts for Home Cooks (2026)",
-        "translated_title": "Best Kitchen Gifts for Home Cooks (2026)",
-        "url": "https://www.wired.com/story/the-best-gifts-for-cooks-who-love-cooking/",
-        "source": "Wired",
-        "published": "2026-11-27T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Încă un pas către era digitală în România: ARR a lansat platforma oficială „Mersul interjudețean al autobuzelor”",
-        "translated_title": "Încă un pas către era digitală în România: ARR a lansat platforma oficială „Mersul interjudețean al autobuzelor”",
-        "url": "https://www.go4it.ro/content/anunturi/inca-un-pas-catre-era-digitala-in-romania-arr-a-lansat-platforma-oficiala-mersul-interjudetean-al-autobuzelor-19290352/",
-        "source": "Go4IT",
-        "published": "2026-11-27T13:30:33.400703+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Germania și Austria cer ca operațiunile TikTok din Europa să treacă sub control european",
-        "translated_title": "Germania și Austria cer ca operațiunile TikTok din Europa să treacă sub control european",
-        "url": "https://www.go4it.ro/content/componente-pc/germania-si-austria-cer-ca-operatiunile-tiktok-din-europa-sa-treaca-sub-control-european-19290371/",
-        "source": "Go4IT",
-        "published": "2026-11-27T13:30:33.400489+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Inteligența artificială a desemnat cele mai frumoase orașe din lume. Studiul a implicat analiza a peste trei milioane de imagini",
-        "translated_title": "Inteligența artificială a desemnat cele mai frumoase orașe din lume. Studiul a implicat analiza a peste trei milioane de imagini",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/inteligenta-artificiala-a-desemnat-cele-mai-frumoase-orase-din-lume-studiul-a-implicat-analiza-a-peste-trei-milioane-de-imagini-19290354/",
-        "source": "Go4IT",
-        "published": "2026-11-27T13:30:33.400380+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Incident șocant în Florida: un adolescent de 16 ani și-a urmărit mama cu o drujbă electrică după ce aceasta i-a confiscat consola Xbox",
-        "translated_title": "Incident șocant în Florida: un adolescent de 16 ani și-a urmărit mama cu o drujbă electrică după ce aceasta i-a confiscat consola Xbox",
-        "url": "https://www.go4it.ro/content/jocuri/incident-socant-in-florida-un-adolescent-de-16-ani-si-a-urmarit-mama-cu-o-drujba-electrica-dupa-ce-aceasta-i-a-confiscat-consola-xbox-19290356/",
-        "source": "Go4IT",
-        "published": "2026-11-27T13:30:33.400270+00:00",
         "summary": null,
         "category": "romanian"
       }
