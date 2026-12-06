@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-06",
+    "date_formatted": "6 Decembrie 2026",
+    "news": [
+      {
+        "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "translated_title": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "source": "Wired",
+        "published": "2026-12-06T12:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+        "translated_title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+        "url": "https://www.wired.com/gallery/the-best-space-heaters/",
+        "source": "Wired",
+        "published": "2026-12-06T11:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+        "translated_title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+        "url": "https://www.wired.com/review/akai-mpc-sample/",
+        "source": "Wired",
+        "published": "2026-12-06T11:05:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+        "translated_title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+        "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+        "source": "Wired",
+        "published": "2026-12-06T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+        "translated_title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "Hacker News",
+        "published": "2026-12-06T09:03:28+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "translated_title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "source": "Hacker News",
+        "published": "2026-12-06T07:53:47+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Minisign 2 Is Here",
+        "translated_title": "Minisign 2 Is Here",
+        "url": "https://00f.net/2026/12/04/minisign2/",
+        "source": "Hacker News",
+        "published": "2026-12-06T06:49:14+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+        "translated_title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+        "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+        "source": "Hacker News",
+        "published": "2026-12-06T06:12:48+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+        "translated_title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+        "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+        "source": "Engadget",
+        "published": "2026-12-06T01:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How long do solar batteries usually last?",
+        "translated_title": "How long do solar batteries usually last?",
+        "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+        "source": "Engadget",
+        "published": "2026-12-06T01:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Common problems with Fitbit devices and how to fix them",
+        "translated_title": "Common problems with Fitbit devices and how to fix them",
+        "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+        "source": "Engadget",
+        "published": "2026-12-06T00:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Samsung SDI anunță o descoperire majoră privind prelungirea duratei de viață a bateriilor cu ioni de sodiu",
+        "translated_title": "Samsung SDI anunță o descoperire majoră privind prelungirea duratei de viață a bateriilor cu ioni de sodiu",
+        "url": "https://www.go4it.ro/content/stiinta/samsung-sdi-anunta-o-descoperire-majora-privind-prelungirea-duratei-de-viata-a-bateriilor-cu-ioni-de-sodiu-19290649/",
+        "source": "Go4IT",
+        "published": "2026-12-06T12:54:21.016886+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "WhatsApp pregătește o nouă măsură anti-spam. Cum funcționează noul cod care îți protejează contul",
+        "translated_title": "WhatsApp pregătește o nouă măsură anti-spam. Cum funcționează noul cod care îți protejează contul",
+        "url": "https://www.go4it.ro/content/aplicatii/whatsapp-pregateste-o-noua-masura-anti-spam-cum-functioneaza-noul-cod-care-iti-protejeaza-contul-19290837/",
+        "source": "Go4IT",
+        "published": "2026-12-06T12:54:21.016777+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Câștigătorii Premiilor Institutului European de Inovare și Tehnologie, ediția 2026, au fost desemnați la Budapesta",
+        "translated_title": "Câștigătorii Premiilor Institutului European de Inovare și Tehnologie, ediția 2026, au fost desemnați la Budapesta",
+        "url": "https://www.go4it.ro/content/business/castigatorii-premiilor-institutului-european-de-inovare-si-tehnologie-editia-2026-au-fost-desemnati-la-budapesta-19290849/",
+        "source": "Go4IT",
+        "published": "2026-12-06T12:54:21.016665+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ghid DNSC pentru OUG 155/2024: Cum se întocmește și se transmite planul de măsuri pentru remedierea deficiențelor de securitate cibernetică",
+        "translated_title": "Ghid DNSC pentru OUG 155/2024: Cum se întocmește și se transmite planul de măsuri pentru remedierea deficiențelor de securitate cibernetică",
+        "url": "https://www.go4it.ro/securitate-informatica/ghid-dnsc-pentru-oug-155-2024-cum-se-intocmeste-si-se-transmite-planul-de-masuri-pentru-remedierea-deficientelor-de-securitate-cibernetica-19290852/",
+        "source": "Go4IT",
+        "published": "2026-12-06T12:54:21.016526+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "date_formatted": "5 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/smartwatch/honor-watch-6-review-cum-se-descurca-in-viata-de-zi-cu-zi-un-smartwatch-care-promite-35-de-zile-de-autonomie-19290427/",
         "source": "Go4IT",
         "published": "2026-11-29T12:57:40.554745+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "date_formatted": "28 Noiembrie 2026",
-    "news": [
-      {
-        "title": "7 Pro Tips to Get More Out of the Google Health App",
-        "translated_title": "7 Pro Tips to Get More Out of the Google Health App",
-        "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-        "source": "Wired",
-        "published": "2026-11-28T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "translated_title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "source": "Hacker News",
-        "published": "2026-11-28T11:57:04+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Farewell",
-        "translated_title": "Farewell",
-        "url": "https://github.com/p-e-w/heretic/issues/601",
-        "source": "Hacker News",
-        "published": "2026-11-28T11:42:26+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Swift Saw the Secrets of Space Before Falling to Earth",
-        "translated_title": "Swift Saw the Secrets of Space Before Falling to Earth",
-        "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
-        "source": "Wired",
-        "published": "2026-11-28T11:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
-        "translated_title": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
-        "url": "https://www.wired.com/story/dark-matter-might-have-its-own-periodic-table-of-invisible-particles/",
-        "source": "Wired",
-        "published": "2026-11-28T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Diablo II",
-        "translated_title": "Diablo II",
-        "url": "https://www.filfre.net/2026/11/diablo-ii/",
-        "source": "Hacker News",
-        "published": "2026-11-28T09:54:19+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "translated_title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "url": "https://fleetlayer.ai/",
-        "source": "Hacker News",
-        "published": "2026-11-28T08:37:09+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Walmart Promo Codes: 20% Off for November 2026",
-        "translated_title": "Walmart Promo Codes: 20% Off for November 2026",
-        "url": "https://www.wired.com/story/top-walmart-promo-codes/",
-        "source": "Wired",
-        "published": "2026-11-28T06:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-        "translated_title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-        "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "published": "2026-11-28T03:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The absolute best Black Friday deals you can still get",
-        "translated_title": "The absolute best Black Friday deals you can still get",
-        "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-        "source": "The Verge",
-        "published": "2026-11-28T03:28:32+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-        "translated_title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-        "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-        "source": "The Verge",
-        "published": "2026-11-28T00:02:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Detaliile mici fac petrecerea mare (P)",
-        "translated_title": "Detaliile mici fac petrecerea mare (P)",
-        "url": "https://www.go4it.ro/content/advertorial/detaliile-mici-fac-petrecerea-mare-p-19290391/",
-        "source": "Go4IT",
-        "published": "2026-11-28T12:43:17.969419+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Incident cibernetic în Marea Britanie: Sistemele de pensii și beneficii sociale, scoase din funcțiune",
-        "translated_title": "Incident cibernetic în Marea Britanie: Sistemele de pensii și beneficii sociale, scoase din funcțiune",
-        "url": "https://www.go4it.ro/securitate-informatica/incident-cibernetic-in-marea-britanie-sistemele-de-pensii-si-beneficii-sociale-scoase-din-functiune-19290394/",
-        "source": "Go4IT",
-        "published": "2026-11-28T12:43:17.969236+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Un ceas de scufundare Longines din al Doilea Război Mondial, folosit de „călăreții” de torpile din Marina Regală Britanică, va fi scos la licitație la Londra. Valoarea estimată",
-        "translated_title": "Un ceas de scufundare Longines din al Doilea Război Mondial, folosit de „călăreții” de torpile din Marina Regală Britanică, va fi scos la licitație la Londra. Valoarea estimată",
-        "url": "https://www.go4it.ro/content/accesorii/un-ceas-de-scufundare-longines-din-al-doilea-razboi-mondial-folosit-de-calaretii-de-torpile-din-marina-regala-britanica-va-fi-scos-la-licitatie-la-londra-valoarea-estimata-19290378/",
-        "source": "Go4IT",
-        "published": "2026-11-28T12:43:17.969039+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Coreea de Nord își suspendă livrările de tehnică militară către Rusia. Ce l-a nemulțumit pe dictatorul din Phenian",
-        "translated_title": "Coreea de Nord își suspendă livrările de tehnică militară către Rusia. Ce l-a nemulțumit pe dictatorul din Phenian",
-        "url": "https://www.go4it.ro/tehnologie-militara/coreea-de-nord-isi-suspenda-livrarile-de-tehnica-militara-catre-rusia-ce-l-a-nemultumit-pe-dictatorul-din-phenian-19290373/",
-        "source": "Go4IT",
-        "published": "2026-11-28T12:43:17.968836+00:00",
         "summary": null,
         "category": "romanian"
       }
