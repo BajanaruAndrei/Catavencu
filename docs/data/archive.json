@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-07",
+    "date_formatted": "7 Decembrie 2026",
+    "news": [
+      {
+        "title": "DoorDash data breach leaks over 273M users’ addresses",
+        "translated_title": "DoorDash data breach leaks over 273M users’ addresses",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "source": "TechCrunch",
+        "published": "2026-12-07T14:33:53+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "LG’s battery business resumes partial production after cyberattack",
+        "translated_title": "LG’s battery business resumes partial production after cyberattack",
+        "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+        "source": "TechCrunch",
+        "published": "2026-12-07T14:18:44+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Why you shouldn't delay your Windows updates (and what can happen if you do)",
+        "translated_title": "Why you shouldn't delay your Windows updates (and what can happen if you do)",
+        "url": "https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates/",
+        "source": "Engadget",
+        "published": "2026-12-07T14:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Cohere updates its open-source transcription model, launches a nano version",
+        "translated_title": "Cohere updates its open-source transcription model, launches a nano version",
+        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "source": "TechCrunch",
+        "published": "2026-12-07T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "This is the easiest way to add a CarPlay screen to your motorcycle",
+        "translated_title": "This is the easiest way to add a CarPlay screen to your motorcycle",
+        "url": "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/",
+        "source": "Engadget",
+        "published": "2026-12-07T13:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The New York Times is buying Letterboxd for $330 million",
+        "translated_title": "The New York Times is buying Letterboxd for $330 million",
+        "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+        "source": "The Verge",
+        "published": "2026-12-07T13:38:39+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Flattening of Culture Enters the A.I. Era",
+        "translated_title": "The Flattening of Culture Enters the A.I. Era",
+        "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+        "source": "Hacker News",
+        "published": "2026-12-07T13:37:15+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+        "translated_title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+        "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
+        "source": "The Verge",
+        "published": "2026-12-07T13:36:48+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "3 cool ways to customize your iPhone's lock screen in iOS 27",
+        "translated_title": "3 cool ways to customize your iPhone's lock screen in iOS 27",
+        "url": "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/",
+        "source": "Engadget",
+        "published": "2026-12-07T13:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "translated_title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-07T13:10:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "2026 was the make-or-break year for foldable phones",
+        "translated_title": "2026 was the make-or-break year for foldable phones",
+        "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
+        "source": "The Verge",
+        "published": "2026-12-07T13:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Divizia de baterii a LG, furnizor pentru Tesla și General Motors, a fost ținta unui atac cibernetic major. Producția a fost reluată",
+        "translated_title": "Divizia de baterii a LG, furnizor pentru Tesla și General Motors, a fost ținta unui atac cibernetic major. Producția a fost reluată",
+        "url": "https://www.go4it.ro/securitate-informatica/divizia-de-baterii-a-lg-furnizor-pentru-tesla-si-general-motors-a-fost-tinta-unui-atac-cibernetic-major-productia-a-fost-reluata-19290905/",
+        "source": "Go4IT",
+        "published": "2026-12-07T14:42:39.111746+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Revoltă împotriva inteligenței artificiale: platforma Etsy, părăsită de artiști în plin sezon al sărbătorilor",
+        "translated_title": "Revoltă împotriva inteligenței artificiale: platforma Etsy, părăsită de artiști în plin sezon al sărbătorilor",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/revolta-impotriva-inteligentei-artificiale-platforma-etsy-parasita-de-artisti-in-plin-sezon-al-sarbatorilor-19290891/",
+        "source": "Go4IT",
+        "published": "2026-12-07T14:42:39.111649+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "O companie românească ajunge studiu de caz la Harvard Business School. Cum a schimbat AI-ul modul de lucru al angajaților",
+        "translated_title": "O companie românească ajunge studiu de caz la Harvard Business School. Cum a schimbat AI-ul modul de lucru al angajaților",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/o-companie-romaneasca-ajunge-studiu-de-caz-la-harvard-business-school-cum-a-schimbat-ai-ul-modul-de-lucru-al-angajatilor-19290928/",
+        "source": "Go4IT",
+        "published": "2026-12-07T14:42:39.111558+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "OpenAI deschide primul spațiu fizic dedicat agentului AI Dots",
+        "translated_title": "OpenAI deschide primul spațiu fizic dedicat agentului AI Dots",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-deschide-primul-spatiu-fizic-dedicat-agentului-ai-dots-19290896/",
+        "source": "Go4IT",
+        "published": "2026-12-07T14:42:39.111467+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "date_formatted": "6 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/stiinta/astronomii-au-descoperit-dovezi-ale-existentei-unor-tuneluri-uriase-sub-suprafata-lunii-19290510/",
         "source": "Go4IT",
         "published": "2026-11-30T14:55:27.703286+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "date_formatted": "29 Noiembrie 2026",
-    "news": [
-      {
-        "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-        "translated_title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-        "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
-        "source": "Wired",
-        "published": "2026-11-29T12:25:08+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The best Cyber Monday deals you can already shop",
-        "translated_title": "The best Cyber Monday deals you can already shop",
-        "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-        "source": "The Verge",
-        "published": "2026-11-29T12:21:28+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-        "translated_title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-        "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
-        "source": "Wired",
-        "published": "2026-11-29T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-        "translated_title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-        "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
-        "source": "Wired",
-        "published": "2026-11-29T11:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-        "translated_title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-        "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-        "source": "Wired",
-        "published": "2026-11-29T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-        "translated_title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-        "source": "Hacker News",
-        "published": "2026-11-29T10:46:31+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Domes",
-        "translated_title": "Domes",
-        "url": "https://www.shelterpub.com/domes",
-        "source": "Hacker News",
-        "published": "2026-11-29T10:27:46+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-        "translated_title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-        "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-        "source": "Hacker News",
-        "published": "2026-11-29T08:41:43+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Get a Cable Modem Go to Jail (1999)",
-        "translated_title": "Get a Cable Modem Go to Jail (1999)",
-        "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-        "source": "Hacker News",
-        "published": "2026-11-29T08:37:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "5 charging mistakes that could ruin your phone's battery life",
-        "translated_title": "5 charging mistakes that could ruin your phone's battery life",
-        "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
-        "source": "Engadget",
-        "published": "2026-11-29T01:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The pros and cons of using mechanical vs. membrane keyboards",
-        "translated_title": "The pros and cons of using mechanical vs. membrane keyboards",
-        "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
-        "source": "Engadget",
-        "published": "2026-11-29T01:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Ce s-a întâmplat cu robotul ION, consilierul guvernamental bazat pe AI? Ministrul Digitalizării: „Aș presupune că s-a pensionat”",
-        "translated_title": "Ce s-a întâmplat cu robotul ION, consilierul guvernamental bazat pe AI? Ministrul Digitalizării: „Aș presupune că s-a pensionat”",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/ce-s-a-intamplat-cu-robotul-ion-consilierul-guvernamental-bazat-pe-ai-ministrul-digitalizarii-as-presupune-ca-s-a-pensionat-19290414/",
-        "source": "Go4IT",
-        "published": "2026-11-29T12:57:40.555078+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "OpenAI contraatacă: acuză Apple de abuz de poziție dominantă și furt de secrete comerciale",
-        "translated_title": "OpenAI contraatacă: acuză Apple de abuz de poziție dominantă și furt de secrete comerciale",
-        "url": "https://www.go4it.ro/content/business/openai-contraataca-acuza-apple-de-abuz-de-pozitie-dominanta-si-furt-de-secrete-comerciale-19290418/",
-        "source": "Go4IT",
-        "published": "2026-11-29T12:57:40.554961+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Scandal pe piața imobiliară: o ruină „desprinsă dintr-un film de groază”, transformată cu ajutorul AI într-o cabană idilică",
-        "translated_title": "Scandal pe piața imobiliară: o ruină „desprinsă dintr-un film de groază”, transformată cu ajutorul AI într-o cabană idilică",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/scandal-pe-piata-imobiliara-o-ruina-desprinsa-dintr-un-film-de-groaza-transformata-cu-ajutorul-ai-intr-o-cabana-idilica-19290421/",
-        "source": "Go4IT",
-        "published": "2026-11-29T12:57:40.554855+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "HONOR Watch 6 review: Cum se descurcă în viața de zi cu zi un smartwatch care promite 35 de zile de autonomie?",
-        "translated_title": "HONOR Watch 6 review: Cum se descurcă în viața de zi cu zi un smartwatch care promite 35 de zile de autonomie?",
-        "url": "https://www.go4it.ro/content/smartwatch/honor-watch-6-review-cum-se-descurca-in-viata-de-zi-cu-zi-un-smartwatch-care-promite-35-de-zile-de-autonomie-19290427/",
-        "source": "Go4IT",
-        "published": "2026-11-29T12:57:40.554745+00:00",
         "summary": null,
         "category": "romanian"
       }
