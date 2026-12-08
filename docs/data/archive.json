@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-08",
+    "date_formatted": "8 Decembrie 2026",
+    "news": [
+      {
+        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+        "translated_title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+        "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+        "source": "TechCrunch",
+        "published": "2026-12-08T14:56:14+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Amazon’s testing delivery robots that will carry packages to your door",
+        "translated_title": "Amazon’s testing delivery robots that will carry packages to your door",
+        "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+        "source": "The Verge",
+        "published": "2026-12-08T14:30:34+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+        "translated_title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+        "url": "https://www.wired.com/story/best-college-laptops/",
+        "source": "Wired",
+        "published": "2026-12-08T14:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to use the split screen feature on your iPad",
+        "translated_title": "How to use the split screen feature on your iPad",
+        "url": "https://www.engadget.com/2335557/how-to-use-split-screen-on-ipad/",
+        "source": "Engadget",
+        "published": "2026-12-08T14:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Roblox’s AI game-making tool is rolling out in the US",
+        "translated_title": "Roblox’s AI game-making tool is rolling out in the US",
+        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "source": "The Verge",
+        "published": "2026-12-08T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+        "translated_title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+        "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+        "source": "The Verge",
+        "published": "2026-12-08T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+        "translated_title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "source": "TechCrunch",
+        "published": "2026-12-08T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "5 Apple Intelligence features you can use across Pages, Keynote and Numbers",
+        "translated_title": "5 Apple Intelligence features you can use across Pages, Keynote and Numbers",
+        "url": "https://www.engadget.com/2331613/apple-ai-assistant-features-use-across-pages-keynotes-numbers/",
+        "source": "Engadget",
+        "published": "2026-12-08T13:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Verge’s 2026 in review",
+        "translated_title": "The Verge’s 2026 in review",
+        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+        "source": "The Verge",
+        "published": "2026-12-08T13:35:49+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to get better results from ChatGPT",
+        "translated_title": "How to get better results from ChatGPT",
+        "url": "https://www.engadget.com/2335545/how-to-get-better-chatgpt-results/",
+        "source": "Engadget",
+        "published": "2026-12-08T13:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Download: The retro tech revival and AI’s communication problem",
+        "translated_title": "The Download: The retro tech revival and AI’s communication problem",
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-08T13:10:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Harrison Ford nu vrea să se retragă din actorie. Ce spune acesta despre ieșitul la pensie?",
+        "translated_title": "Harrison Ford nu vrea să se retragă din actorie. Ce spune acesta despre ieșitul la pensie?",
+        "url": "https://www.go4it.ro/content/muzica-si-filme/harrison-ford-nu-vrea-sa-se-retraga-din-actorie-ce-spune-acesta-despre-iesitul-la-pensie-19291003/",
+        "source": "Go4IT",
+        "published": "2026-12-08T15:11:44.473762+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Inteligența artificială va rezolva contestațiile depuse la CNSC. Consiliul dorește o platformă de soluționare a contestațiilor bazată pe AI pentru 15,2 milioane de lei",
+        "translated_title": "Inteligența artificială va rezolva contestațiile depuse la CNSC. Consiliul dorește o platformă de soluționare a contestațiilor bazată pe AI pentru 15,2 milioane de lei",
+        "url": "https://www.go4it.ro/content/telecomunicatii/inteligenta-artificiala-va-rezolva-contestatiile-depuse-la-cnsc-consiliul-doreste-o-platforma-de-solutionare-a-contestatiilor-bazata-pe-ai-pentru-152-milioane-de-lei-19290977/",
+        "source": "Go4IT",
+        "published": "2026-12-08T15:11:44.473579+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "România cumpără din Germania sisteme de apărare antiaeriană de peste 158 de milioane de euro",
+        "translated_title": "România cumpără din Germania sisteme de apărare antiaeriană de peste 158 de milioane de euro",
+        "url": "https://www.go4it.ro/tehnologie-militara/romania-cumpara-din-germania-sisteme-de-aparare-antiaeriana-de-peste-158-de-milioane-de-euro-19291007/",
+        "source": "Go4IT",
+        "published": "2026-12-08T15:11:44.473402+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Tesla, lovită la bursă: acțiunile pierd peste 12% după eșecul negocierilor cu SpaceX",
+        "translated_title": "Tesla, lovită la bursă: acțiunile pierd peste 12% după eșecul negocierilor cu SpaceX",
+        "url": "https://www.go4it.ro/content/business/tesla-lovita-la-bursa-actiunile-pierd-peste-12-dupa-esecul-negocierilor-cu-spacex-19290991/",
+        "source": "Go4IT",
+        "published": "2026-12-08T15:11:44.473224+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "date_formatted": "7 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/oferte-din-magazine/o-oferta-la-lidl-espressorul-manual-silvercrest-cu-aspect-retro-revine-in-magazine-la-299-de-lei-19290657/",
         "source": "Go4IT",
         "published": "2026-12-01T22:15:38.469122+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "date_formatted": "30 Noiembrie 2026",
-    "news": [
-      {
-        "title": "How to free up storage on your Xbox Series X",
-        "translated_title": "How to free up storage on your Xbox Series X",
-        "url": "https://www.engadget.com/2327910/how-to-free-up-storage-on-your-xbox-series-x/",
-        "source": "Engadget",
-        "published": "2026-11-30T14:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The best Cyber Monday deals we’ve found so far",
-        "translated_title": "The best Cyber Monday deals we’ve found so far",
-        "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-        "source": "The Verge",
-        "published": "2026-11-30T14:38:57+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-        "translated_title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-        "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
-        "source": "The Verge",
-        "published": "2026-11-30T14:36:43+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "This startup uses AI to predict building and bridge collapses from space",
-        "translated_title": "This startup uses AI to predict building and bridge collapses from space",
-        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-        "source": "TechCrunch",
-        "published": "2026-11-30T14:23:06+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son",
-        "translated_title": "The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son",
-        "url": "https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale",
-        "source": "The Verge",
-        "published": "2026-11-30T14:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How to back up your iPhone or iPad files to a USB flash drive",
-        "translated_title": "How to back up your iPhone or iPad files to a USB flash drive",
-        "url": "https://www.engadget.com/2326870/how-to-back-up-iphone-ipad-files-usb-flash-drive/",
-        "source": "Engadget",
-        "published": "2026-11-30T14:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "translated_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-        "source": "TechCrunch",
-        "published": "2026-11-30T14:11:43+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Google to roll out SMS verification to resolve automated account locks",
-        "translated_title": "Google to roll out SMS verification to resolve automated account locks",
-        "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
-        "source": "TechCrunch",
-        "published": "2026-11-30T14:07:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
-        "translated_title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
-        "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
-        "source": "The Verge",
-        "published": "2026-11-30T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "5 web browser alternatives for those looking to ditch Google Chrome",
-        "translated_title": "5 web browser alternatives for those looking to ditch Google Chrome",
-        "url": "https://www.engadget.com/2326537/ditch-google-chrome-web-browser-alternatives/",
-        "source": "Engadget",
-        "published": "2026-11-30T13:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The 36 Best REI Holiday Sale Outdoor Deals (2026)",
-        "translated_title": "The 36 Best REI Holiday Sale Outdoor Deals (2026)",
-        "url": "https://www.wired.com/story/best-rei-cyber-week-outdoor-deals-2026/",
-        "source": "Wired",
-        "published": "2026-11-30T13:27:51+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "IRIS2, alternativa UE la Starlink: rețeaua de 348 de sateliți care vizează independența digitală a Europei",
-        "translated_title": "IRIS2, alternativa UE la Starlink: rețeaua de 348 de sateliți care vizează independența digitală a Europei",
-        "url": "https://www.go4it.ro/content/telecomunicatii/iris2-alternativa-ue-la-starlink-reteaua-de-348-de-sateliti-care-vizeaza-independenta-digitala-a-europei-19290513/",
-        "source": "Go4IT",
-        "published": "2026-11-30T14:55:27.703644+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Bell & Ross lansează un prim model BR-05 dotat cu funcție de faze ale lunii",
-        "translated_title": "Bell & Ross lansează un prim model BR-05 dotat cu funcție de faze ale lunii",
-        "url": "https://www.go4it.ro/ceasuri-analog/bell-ross-lanseaza-un-prim-model-br-05-dotat-cu-functie-de-faze-ale-lunii-19290515/",
-        "source": "Go4IT",
-        "published": "2026-11-30T14:55:27.703495+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Ghidul DNSC pentru curățenia digitală de sărbători: ce să ștergi din telefon și e-mail pentru a-ți proteja datele",
-        "translated_title": "Ghidul DNSC pentru curățenia digitală de sărbători: ce să ștergi din telefon și e-mail pentru a-ți proteja datele",
-        "url": "https://www.go4it.ro/securitate-informatica/ghidul-dnsc-pentru-curatenia-digitala-de-sarbatori-ce-sa-stergi-din-telefon-si-e-mail-pentru-a-ti-proteja-datele-19290532/",
-        "source": "Go4IT",
-        "published": "2026-11-30T14:55:27.703392+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Astronomii au descoperit dovezi ale existenței unor tuneluri uriașe sub suprafața Lunii",
-        "translated_title": "Astronomii au descoperit dovezi ale existenței unor tuneluri uriașe sub suprafața Lunii",
-        "url": "https://www.go4it.ro/content/stiinta/astronomii-au-descoperit-dovezi-ale-existentei-unor-tuneluri-uriase-sub-suprafata-lunii-19290510/",
-        "source": "Go4IT",
-        "published": "2026-11-30T14:55:27.703286+00:00",
         "summary": null,
         "category": "romanian"
       }
