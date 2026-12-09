@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-09",
+    "date_formatted": "9 Decembrie 2026",
+    "news": [
+      {
+        "title": "The transition to post-quantum cryptography is urgent but confusing",
+        "translated_title": "The transition to post-quantum cryptography is urgent but confusing",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+        "source": "The Verge",
+        "published": "2026-12-09T17:34:17+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+        "translated_title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+        "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+        "source": "Wired",
+        "published": "2026-12-09T17:25:52+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways",
+        "translated_title": "The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways",
+        "url": "https://www.engadget.com/2341047/the-new-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways/",
+        "source": "Engadget",
+        "published": "2026-12-09T17:21:43+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Italian Space Agency will build a habitat for NASA's Moon Base",
+        "translated_title": "The Italian Space Agency will build a habitat for NASA's Moon Base",
+        "url": "https://www.engadget.com/2341033/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/",
+        "source": "Engadget",
+        "published": "2026-12-09T17:16:11+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "translated_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "source": "TechCrunch",
+        "published": "2026-12-09T17:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The 6G hype cycle has just begun",
+        "translated_title": "The 6G hype cycle has just begun",
+        "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+        "source": "The Verge",
+        "published": "2026-12-09T16:59:24+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+        "translated_title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+        "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+        "source": "TechCrunch",
+        "published": "2026-12-09T16:44:28+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+        "translated_title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+        "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "source": "TechCrunch",
+        "published": "2026-12-09T16:33:45+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "translated_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+        "source": "TechCrunch",
+        "published": "2026-12-09T16:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans",
+        "translated_title": "The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans",
+        "url": "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/",
+        "source": "Engadget",
+        "published": "2026-12-09T16:25:58+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Verge’s guide to the best gifts under $100",
+        "translated_title": "The Verge’s guide to the best gifts under $100",
+        "url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+        "source": "The Verge",
+        "published": "2026-12-09T16:00:34+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Video – HONOR lansează trei ceasuri inteligente și oferă un teaser cu Magic9 Pro Max. Go4it a fost la eveniment",
+        "translated_title": "Video – HONOR lansează trei ceasuri inteligente și oferă un teaser cu Magic9 Pro Max. Go4it a fost la eveniment",
+        "url": "https://www.go4it.ro/content/accesorii/honor-lanseaza-trei-ceasuri-inteligente-si-ofera-un-teaser-cu-magic9-pro-max-go4it-a-fost-la-eveniment-19291059/",
+        "source": "Go4IT",
+        "published": "2026-12-09T17:39:32.602346+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Microsoft trage un semnal de alarmă: sistemele de inteligență artificială ar putea comunica între ele într-un limbaj secret, pentru a ocoli controlul uman",
+        "translated_title": "Microsoft trage un semnal de alarmă: sistemele de inteligență artificială ar putea comunica între ele într-un limbaj secret, pentru a ocoli controlul uman",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/microsoft-trage-un-semnal-de-alarma-sistemele-de-inteligenta-artificiala-ar-putea-comunica-intre-ele-intr-un-limbaj-secret-pentru-a-ocoli-controlul-uman-19291049/",
+        "source": "Go4IT",
+        "published": "2026-12-09T17:39:32.602243+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Spotify va concedia 400 de angajați la nivel global și închide biroul din Olanda",
+        "translated_title": "Spotify va concedia 400 de angajați la nivel global și închide biroul din Olanda",
+        "url": "https://www.go4it.ro/content/internet/spotify-va-concedia-400-de-angajati-la-nivel-global-si-inchide-biroul-din-olanda-19291052/",
+        "source": "Go4IT",
+        "published": "2026-12-09T17:39:32.602125+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ministerul Finanțelor lansează o licitație de peste 19,3 milioane de lei pentru modernizarea sistemului de securitate cibernetică",
+        "translated_title": "Ministerul Finanțelor lansează o licitație de peste 19,3 milioane de lei pentru modernizarea sistemului de securitate cibernetică",
+        "url": "https://www.go4it.ro/securitate-informatica/ministerul-finantelor-lanseaza-o-licitatie-de-peste-193-milioane-de-lei-pentru-modernizarea-sistemului-de-securitate-cibernetica-19291083/",
+        "source": "Go4IT",
+        "published": "2026-12-09T17:39:32.602018+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "date_formatted": "8 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/inteligenta-artificiala/video-george-buhnici-despre-viitorul-inteligentei-artificiale-ce-s-ar-intampla-cu-economia-mondiala-daca-ai-ar-gasi-tratamentul-pentru-cancer-19290709/",
         "source": "Go4IT",
         "published": "2026-12-03T03:28:10.279549+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "date_formatted": "2 Decembrie 2026",
-    "news": [
-      {
-        "title": "7 Best Android Phones of 2026, Tested and Reviewed",
-        "translated_title": "7 Best Android Phones of 2026, Tested and Reviewed",
-        "url": "https://www.wired.com/gallery/best-android-phones/",
-        "source": "Wired",
-        "published": "2026-12-01T22:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-        "translated_title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-        "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-        "source": "TechCrunch",
-        "published": "2026-12-01T21:34:28+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Best Buy is selling physical movies in stores again",
-        "translated_title": "Best Buy is selling physical movies in stores again",
-        "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-        "source": "The Verge",
-        "published": "2026-12-01T21:33:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "translated_title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "source": "TechCrunch",
-        "published": "2026-12-01T21:31:12+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "15% of Black Friday and Cyber Monday Deals Were Fake",
-        "translated_title": "15% of Black Friday and Cyber Monday Deals Were Fake",
-        "url": "https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals",
-        "source": "Hacker News",
-        "published": "2026-12-01T21:30:20+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Google's push for AI in schools sparks class action suit from parents",
-        "translated_title": "Google's push for AI in schools sparks class action suit from parents",
-        "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
-        "source": "Engadget",
-        "published": "2026-12-01T21:25:31+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "translated_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-        "source": "TechCrunch",
-        "published": "2026-12-01T21:21:29+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-        "translated_title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-        "url": "https://caveman.so/news/introducing-caveling-2-mini",
-        "source": "Hacker News",
-        "published": "2026-12-01T21:20:01+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
-        "translated_title": "We detail the cost of a story, and how it's gone since we removed the paywall",
-        "url": "https://www.sltrib.com/annual-report-2026/",
-        "source": "Hacker News",
-        "published": "2026-12-01T21:14:21+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "translated_title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-        "source": "The Verge",
-        "published": "2026-12-01T21:07:43+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
-        "translated_title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
-        "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
-        "source": "Wired",
-        "published": "2026-12-01T21:05:19+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Distribuție Energie Electrică România vrea să își digitalizeze activitățile de resurse umane și salarizare printr-un contract estimat la 1,75 mil. de euro",
-        "translated_title": "Distribuție Energie Electrică România vrea să își digitalizeze activitățile de resurse umane și salarizare printr-un contract estimat la 1,75 mil. de euro",
-        "url": "https://www.go4it.ro/content/business/distributie-energie-electrica-romania-vrea-sa-isi-digitalizeze-activitatile-de-resurse-umane-si-salarizare-printr-un-contract-estimat-la-175-mil-de-euro-19290579/",
-        "source": "Go4IT",
-        "published": "2026-12-01T22:15:38.469860+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Anthropic frânează dezvoltarea noilor modele AI pentru a consolida măsurile de siguranță",
-        "translated_title": "Anthropic frânează dezvoltarea noilor modele AI pentru a consolida măsurile de siguranță",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-franeaza-dezvoltarea-noilor-modele-ai-pentru-a-consolida-masurile-de-siguranta-19290609/",
-        "source": "Go4IT",
-        "published": "2026-12-01T22:15:38.469482+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Cum sunt transformate ofertele din supermarketuri în mii de lire profit pe Amazon",
-        "translated_title": "Cum sunt transformate ofertele din supermarketuri în mii de lire profit pe Amazon",
-        "url": "https://www.go4it.ro/content/business/cum-sunt-transformate-ofertele-din-supermarketuri-in-mii-de-lire-profit-pe-amazon-19290611/",
-        "source": "Go4IT",
-        "published": "2026-12-01T22:15:38.469304+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "O ofertă la Lidl: Espressorul manual Silvercrest cu aspect retro revine în magazine la 299 de lei",
-        "translated_title": "O ofertă la Lidl: Espressorul manual Silvercrest cu aspect retro revine în magazine la 299 de lei",
-        "url": "https://www.go4it.ro/oferte-din-magazine/o-oferta-la-lidl-espressorul-manual-silvercrest-cu-aspect-retro-revine-in-magazine-la-299-de-lei-19290657/",
-        "source": "Go4IT",
-        "published": "2026-12-01T22:15:38.469122+00:00",
         "summary": null,
         "category": "romanian"
       }
