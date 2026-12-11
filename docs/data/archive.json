@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-11",
+    "date_formatted": "11 Decembrie 2026",
+    "news": [
+      {
+        "title": "The Verge’s 2026 holiday gift guide",
+        "translated_title": "The Verge’s 2026 holiday gift guide",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "source": "The Verge",
+        "published": "2026-12-11T20:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "translated_title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+        "source": "The Verge",
+        "published": "2026-12-11T20:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+        "translated_title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+        "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+        "source": "The Verge",
+        "published": "2026-12-11T19:55:45+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+        "translated_title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+        "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+        "source": "Wired",
+        "published": "2026-12-11T19:24:02+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
+        "translated_title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
+        "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+        "source": "Engadget",
+        "published": "2026-12-11T19:10:26+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Amazon’s newest Kindles just received their first big discount",
+        "translated_title": "Amazon’s newest Kindles just received their first big discount",
+        "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+        "source": "The Verge",
+        "published": "2026-12-11T19:05:53+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "GPT-6.3 Astra",
+        "translated_title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "source": "Hacker News",
+        "published": "2026-12-11T18:57:48+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Jank is being renamed to ClojureNative",
+        "translated_title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "source": "Hacker News",
+        "published": "2026-12-11T18:53:40+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "What insurance claims say about Waymo safety",
+        "translated_title": "What insurance claims say about Waymo safety",
+        "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+        "source": "Hacker News",
+        "published": "2026-12-11T18:51:46+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "translated_title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "source": "TechCrunch",
+        "published": "2026-12-11T18:35:40+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+        "translated_title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+        "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
+        "source": "Engadget",
+        "published": "2026-12-11T18:25:15+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "STB se digitizează: dispare hârtia și intră în funcțiune foaia de parcurs electronică",
+        "translated_title": "STB se digitizează: dispare hârtia și intră în funcțiune foaia de parcurs electronică",
+        "url": "https://www.go4it.ro/content/anunturi/stb-se-digitizeaza-dispare-hartia-si-intra-in-functiune-foaia-de-parcurs-electronica-19291162/",
+        "source": "Go4IT",
+        "published": "2026-12-11T20:28:42.102283+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ruleta europeană versus ruleta americană: diferențe între cele două versiuni (P)",
+        "translated_title": "Ruleta europeană versus ruleta americană: diferențe între cele două versiuni (P)",
+        "url": "https://www.go4it.ro/content/advertorial/ruleta-europeana-versus-ruleta-americana-diferente-intre-cele-doua-versiuni-p-19291164/",
+        "source": "Go4IT",
+        "published": "2026-12-11T20:28:42.102192+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Samsung lansează primul monitor de gaming de 1.100 Hz din lume. Există însă un compromis",
+        "translated_title": "Samsung lansează primul monitor de gaming de 1.100 Hz din lume. Există însă un compromis",
+        "url": "https://www.go4it.ro/content/monitoare/samsung-lanseaza-primul-monitor-de-gaming-de-1-100-hz-din-lume-exista-insa-un-compromis-19291168/",
+        "source": "Go4IT",
+        "published": "2026-12-11T20:28:42.102091+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Anthropic reevaluează riscurile cercetării automatizate în AI: „Nu mai putem afirma cu încredere că riscul este scăzut”",
+        "translated_title": "Anthropic reevaluează riscurile cercetării automatizate în AI: „Nu mai putem afirma cu încredere că riscul este scăzut”",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-reevalueaza-riscurile-cercetarii-automatizate-in-ai-nu-mai-putem-afirma-cu-incredere-ca-riscul-este-scazut-19291174/",
+        "source": "Go4IT",
+        "published": "2026-12-11T20:28:42.102005+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "date_formatted": "10 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/internet/romania-pe-primul-loc-la-testarea-europeana-a-sistemului-de-schimb-automatizat-de-documente-sistemul-oots-roepas-a-atins-nivelul-6-de-maturitate-19290831/",
         "source": "Go4IT",
         "published": "2026-12-05T12:57:03.917243+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "date_formatted": "4 Decembrie 2026",
-    "news": [
-      {
-        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-        "translated_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-        "source": "Hacker News",
-        "published": "2026-12-04T04:17:06+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-        "translated_title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-        "source": "Hacker News",
-        "published": "2026-12-04T04:14:12+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Qwen4 35B A3B – Artificial Analysis",
-        "translated_title": "Qwen4 35B A3B – Artificial Analysis",
-        "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-        "source": "Hacker News",
-        "published": "2026-12-04T02:55:06+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Qwen4-35B-A3B",
-        "translated_title": "Qwen4-35B-A3B",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "source": "Hacker News",
-        "published": "2026-12-04T02:12:12+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "T. Rowe Price raises $880M for late-stage startups",
-        "translated_title": "T. Rowe Price raises $880M for late-stage startups",
-        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-        "source": "TechCrunch",
-        "published": "2026-12-04T00:38:56+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-        "translated_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "source": "TechCrunch",
-        "published": "2026-12-04T00:35:52+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-        "translated_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-        "source": "TechCrunch",
-        "published": "2026-12-04T00:14:12+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-        "translated_title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-        "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-        "source": "The Verge",
-        "published": "2026-12-04T00:06:25+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Inference startup Baseten raises $3B at $30B valuation",
-        "translated_title": "Inference startup Baseten raises $3B at $30B valuation",
-        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-        "source": "TechCrunch",
-        "published": "2026-12-03T23:49:46+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Silicon Valley, is this your king?",
-        "translated_title": "Silicon Valley, is this your king?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-        "source": "The Verge",
-        "published": "2026-12-03T23:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "translated_title": "Rumors of the encryption AI apocalypse keep coming",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-        "source": "The Verge",
-        "published": "2026-12-03T22:59:14+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Sfârșitul erei influencerilor online clasici: De ce publicul, spațiile fizice și brandurile se reorientează către specialiști și cunoscători ai unor domenii",
-        "translated_title": "Sfârșitul erei influencerilor online clasici: De ce publicul, spațiile fizice și brandurile se reorientează către specialiști și cunoscători ai unor domenii",
-        "url": "https://www.go4it.ro/content/social-media/sfarsitul-erei-influencerilor-online-clasici-de-ce-publicul-spatiile-fizice-si-brandurile-se-reorienteaza-catre-specialisti-si-cunoscatori-ai-unor-domenii-19290627/",
-        "source": "Go4IT",
-        "published": "2026-12-04T04:58:40.909810+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Administrația Națională „Apele Române” a fost amendată cu 20.000 de lei de Autoritatea pentru Protecția Datelor pentru că nu a furnizat informațiile solicitate într-o investigație privind un atac cibernetic",
-        "translated_title": "Administrația Națională „Apele Române” a fost amendată cu 20.000 de lei de Autoritatea pentru Protecția Datelor pentru că nu a furnizat informațiile solicitate într-o investigație privind un atac cibernetic",
-        "url": "https://www.go4it.ro/securitate-informatica/administratia-nationala-apele-romane-a-fost-amendata-cu-20-000-de-lei-de-autoritatea-pentru-protectia-datelor-pentru-ca-nu-a-furnizat-informatiile-solicitate-intr-o-investigatie-priv-19290763/",
-        "source": "Go4IT",
-        "published": "2026-12-04T04:58:40.909696+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Consiliul Național de Soluționare a Contestațiilor vrea să cumpere o platformă bazată pe AI pentru gestionarea și soluționarea contestațiilor. Contractul are o valoare estimată de peste 15,2 milioane de lei",
-        "translated_title": "Consiliul Național de Soluționare a Contestațiilor vrea să cumpere o platformă bazată pe AI pentru gestionarea și soluționarea contestațiilor. Contractul are o valoare estimată de peste 15,2 milioane de lei",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/consiliul-national-de-solutionare-a-contestatiilor-vrea-sa-cumpere-o-platforma-bazata-pe-ai-pentru-gestionarea-si-solutionarea-contestatiilor-contractul-are-o-valoare-estimata-de-peste-152-milioane-19290765/",
-        "source": "Go4IT",
-        "published": "2026-12-04T04:58:40.909568+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "VIDEO: În viitor, sateliții ar putea fi construiți din lemn. Cercetătorii testează lemnul în spațiu ca alternativă ecologică la aluminiu",
-        "translated_title": "VIDEO: În viitor, sateliții ar putea fi construiți din lemn. Cercetătorii testează lemnul în spațiu ca alternativă ecologică la aluminiu",
-        "url": "https://www.go4it.ro/content/curiozitati/video-in-viitor-satelitii-ar-putea-fi-construiti-din-lemn-cercetatorii-testeaza-lemnul-in-spatiu-ca-alternativa-ecologica-la-aluminiu-19290705/",
-        "source": "Go4IT",
-        "published": "2026-12-04T04:58:40.909353+00:00",
         "summary": null,
         "category": "romanian"
       }
