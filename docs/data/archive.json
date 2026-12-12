@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-12",
+    "date_formatted": "12 Decembrie 2026",
+    "news": [
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "translated_title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge",
+        "published": "2026-12-12T19:13:02+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "What does the toggle switch do on your GPU?",
+        "translated_title": "What does the toggle switch do on your GPU?",
+        "url": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+        "source": "Engadget",
+        "published": "2026-12-12T19:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
+        "translated_title": "Don't misread your Apple Watch's readiness score. Here's what it means",
+        "url": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
+        "source": "Engadget",
+        "published": "2026-12-12T18:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "translated_title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+        "source": "Hacker News",
+        "published": "2026-12-12T18:43:23+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The hard drive shortage has a material cause you might not have expected",
+        "translated_title": "The hard drive shortage has a material cause you might not have expected",
+        "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+        "source": "Engadget",
+        "published": "2026-12-12T18:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Should you disconnect portable solar panels from your power station overnight?",
+        "translated_title": "Should you disconnect portable solar panels from your power station overnight?",
+        "url": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
+        "source": "Engadget",
+        "published": "2026-12-12T18:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "OpenAI proves the abc conjecture [pdf]",
+        "translated_title": "OpenAI proves the abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "source": "Hacker News",
+        "published": "2026-12-12T18:11:14+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+        "translated_title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+        "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+        "source": "TechCrunch",
+        "published": "2026-12-12T18:06:17+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "translated_title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+        "source": "The Verge",
+        "published": "2026-12-12T18:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "translated_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "published": "2026-12-12T18:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "QEMU is wasting your time",
+        "translated_title": "QEMU is wasting your time",
+        "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+        "source": "Hacker News",
+        "published": "2026-12-12T17:52:08+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "VIDEO Un soldat ucrainean arată de ce nu e bine să culegi nimic de pe jos pe câmpul de luptă",
+        "translated_title": "VIDEO Un soldat ucrainean arată de ce nu e bine să culegi nimic de pe jos pe câmpul de luptă",
+        "url": "https://www.go4it.ro/content/clipuri-virale/video-un-soldat-ucrainean-arata-de-ce-nu-e-bine-sa-culegi-nimic-de-pe-jos-pe-campul-de-lupta-19291255/",
+        "source": "Go4IT",
+        "published": "2026-12-12T19:18:08.461311+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Uniunea Europeană lansează Business Wallets: instrumentul digital care ar putea aduce companiilor economii de 150 de miliarde de euro pe an",
+        "translated_title": "Uniunea Europeană lansează Business Wallets: instrumentul digital care ar putea aduce companiilor economii de 150 de miliarde de euro pe an",
+        "url": "https://www.go4it.ro/content/business/uniunea-europeana-lanseaza-business-wallets-instrumentul-digital-care-ar-putea-aduce-companiilor-economii-de-150-de-miliarde-de-euro-pe-an-19291207/",
+        "source": "Go4IT",
+        "published": "2026-12-12T19:18:08.461200+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Google lansează noul design „Cielo” pentru Android Auto în versiune beta: mod luminos, Google Maps pe tot ecranul și integrare Gemini discretă",
+        "translated_title": "Google lansează noul design „Cielo” pentru Android Auto în versiune beta: mod luminos, Google Maps pe tot ecranul și integrare Gemini discretă",
+        "url": "https://www.go4it.ro/content/aplicatii/google-lanseaza-noul-design-cielo-pentru-android-auto-in-versiune-beta-mod-luminos-google-maps-pe-tot-ecranul-si-integrare-gemini-discreta-19291219/",
+        "source": "Go4IT",
+        "published": "2026-12-12T19:18:08.461091+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Negocierile privind regulamentul UE „Chat Control 2.0” au eșuat. Statele membre blochează legea privind protecția copiilor și insistă pe scanarea în masă a conversațiilor private",
+        "translated_title": "Negocierile privind regulamentul UE „Chat Control 2.0” au eșuat. Statele membre blochează legea privind protecția copiilor și insistă pe scanarea în masă a conversațiilor private",
+        "url": "https://www.go4it.ro/securitate-informatica/negocierile-privind-regulamentul-ue-chat-control-2-0-au-esuat-statele-membre-blocheaza-legea-privind-protectia-copiilor-si-insista-pe-scanarea-in-masa-a-conversatiilor-private-19291250/",
+        "source": "Go4IT",
+        "published": "2026-12-12T19:18:08.460979+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "date_formatted": "11 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/securitate-informatica/ghid-dnsc-pentru-oug-155-2024-cum-se-intocmeste-si-se-transmite-planul-de-masuri-pentru-remedierea-deficientelor-de-securitate-cibernetica-19290852/",
         "source": "Go4IT",
         "published": "2026-12-06T12:54:21.016526+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "date_formatted": "5 Decembrie 2026",
-    "news": [
-      {
-        "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-        "translated_title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-        "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
-        "source": "Engadget",
-        "published": "2026-12-05T12:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-        "translated_title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-        "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-        "source": "Wired",
-        "published": "2026-12-05T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
-        "translated_title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
-        "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
-        "source": "Hacker News",
-        "published": "2026-12-05T11:57:53+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-        "translated_title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-        "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-        "source": "Wired",
-        "published": "2026-12-05T11:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-        "translated_title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-        "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-        "source": "Wired",
-        "published": "2026-12-05T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-        "translated_title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-        "source": "Hacker News",
-        "published": "2026-12-05T10:43:18+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Attention Costs $100k",
-        "translated_title": "Attention Costs $100k",
-        "url": "https://tornikeo.com/your-attention-costs-100k/",
-        "source": "Hacker News",
-        "published": "2026-12-05T10:41:53+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-        "translated_title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-        "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-        "source": "Wired",
-        "published": "2026-12-05T10:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-        "translated_title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-        "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-        "source": "Hacker News",
-        "published": "2026-12-05T10:19:11+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "translated_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "source": "TechCrunch",
-        "published": "2026-12-05T01:29:08+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "translated_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "source": "TechCrunch",
-        "published": "2026-12-05T00:14:47+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Dacia Striker: 10 soluții tehnologice care arată cât de mult a evoluat marca românească",
-        "translated_title": "Dacia Striker: 10 soluții tehnologice care arată cât de mult a evoluat marca românească",
-        "url": "https://www.go4it.ro/content/auto/dacia-striker-10-solutii-tehnologice-care-arata-cat-de-mult-a-evoluat-marca-romaneasca-19290809/",
-        "source": "Go4IT",
-        "published": "2026-12-05T12:57:03.917677+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Un ONG-ist american spune că un mare proiect de investiții american este vizat de dezinformarea rusească",
-        "translated_title": "Un ONG-ist american spune că un mare proiect de investiții american este vizat de dezinformarea rusească",
-        "url": "https://www.go4it.ro/securitate-informatica/un-ong-ist-american-spune-ca-un-mare-proiect-de-investitii-american-este-vizat-de-dezinformarea-online-ruseasca-19290824/",
-        "source": "Go4IT",
-        "published": "2026-12-05T12:57:03.917538+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Breșă de securitate care vizează clienții online ai drogheriilor dm: ce date au fost expuse după atacul asupra Bazaarvoice",
-        "translated_title": "Breșă de securitate care vizează clienții online ai drogheriilor dm: ce date au fost expuse după atacul asupra Bazaarvoice",
-        "url": "https://www.go4it.ro/securitate-informatica/bresa-de-securitate-care-vizeaza-clientii-online-ai-drogheriilor-dm-ce-date-au-fost-expuse-dupa-atacul-asupra-bazaarvoice-19290828/",
-        "source": "Go4IT",
-        "published": "2026-12-05T12:57:03.917386+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "România, pe primul loc la testarea europeană a sistemului de schimb automatizat de documente. Sistemul OOTS-ROePAS a atins nivelul 6 de maturitate",
-        "translated_title": "România, pe primul loc la testarea europeană a sistemului de schimb automatizat de documente. Sistemul OOTS-ROePAS a atins nivelul 6 de maturitate",
-        "url": "https://www.go4it.ro/content/internet/romania-pe-primul-loc-la-testarea-europeana-a-sistemului-de-schimb-automatizat-de-documente-sistemul-oots-roepas-a-atins-nivelul-6-de-maturitate-19290831/",
-        "source": "Go4IT",
-        "published": "2026-12-05T12:57:03.917243+00:00",
         "summary": null,
         "category": "romanian"
       }
