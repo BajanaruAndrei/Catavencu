@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-13",
+    "date_formatted": "13 Decembrie 2026",
+    "news": [
+      {
+        "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+        "translated_title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+        "source": "TechCrunch",
+        "published": "2026-12-13T18:46:34+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Why your GPU is making noise (and when you need to worry)",
+        "translated_title": "Why your GPU is making noise (and when you need to worry)",
+        "url": "https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens/",
+        "source": "Engadget",
+        "published": "2026-12-13T18:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The reasons why you shouldn't use driver update software on your PC",
+        "translated_title": "The reasons why you shouldn't use driver update software on your PC",
+        "url": "https://www.engadget.com/2338867/reasons-why-shouldnt-use-pc-driver-update-software/",
+        "source": "Engadget",
+        "published": "2026-12-13T18:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Some older Android phones just lost Android Auto privileges",
+        "translated_title": "Some older Android phones just lost Android Auto privileges",
+        "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
+        "source": "Engadget",
+        "published": "2026-12-13T18:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to enable Secure Boot in Windows 11",
+        "translated_title": "How to enable Secure Boot in Windows 11",
+        "url": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/",
+        "source": "Engadget",
+        "published": "2026-12-13T18:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+        "translated_title": "'The era of NDAs is over': Tech companies retrench under pressure",
+        "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+        "source": "Hacker News",
+        "published": "2026-12-13T17:06:04+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "translated_title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+        "source": "TechCrunch",
+        "published": "2026-12-13T17:05:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "translated_title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch",
+        "published": "2026-12-13T16:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Rust Needs to Decentralize",
+        "translated_title": "Rust Needs to Decentralize",
+        "url": "https://jyn.dev/rust-needs-to-decentralize/",
+        "source": "Hacker News",
+        "published": "2026-12-13T15:46:35+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+        "translated_title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+        "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+        "source": "The Verge",
+        "published": "2026-12-13T15:34:23+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "My favorite albums of 2026",
+        "translated_title": "My favorite albums of 2026",
+        "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+        "source": "The Verge",
+        "published": "2026-12-13T15:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Un senator propune un program național de pregătire în inteligență artificială, în parteneriat cu MIT, Berkeley și universități europene",
+        "translated_title": "Un senator propune un program național de pregătire în inteligență artificială, în parteneriat cu MIT, Berkeley și universități europene",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/un-senator-propune-un-program-national-de-pregatire-in-inteligenta-artificiala-in-parteneriat-cu-mit-berkeley-si-universitati-europene-19291297/",
+        "source": "Go4IT",
+        "published": "2026-12-13T18:51:02.085311+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Marca Genesis a înțeles ce au uitat Mercedes, BMW și alți producători auto: ecranele nu reprezintă un lux",
+        "translated_title": "Marca Genesis a înțeles ce au uitat Mercedes, BMW și alți producători auto: ecranele nu reprezintă un lux",
+        "url": "https://www.go4it.ro/content/auto/marca-genesis-a-inteles-ce-au-uitat-mercedes-bmw-si-alti-producatori-auto-ecranele-nu-reprezinta-un-lux-19291291/",
+        "source": "Go4IT",
+        "published": "2026-12-13T18:51:02.085205+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ceasul inteligent Honor Watch 2i este disponibil la preț redus cu 30% în oferta Auchan",
+        "translated_title": "Ceasul inteligent Honor Watch 2i este disponibil la preț redus cu 30% în oferta Auchan",
+        "url": "https://www.go4it.ro/oferte-din-magazine/ceasul-inteligent-honor-watch-2i-este-disponibil-la-pret-redus-cu-30-in-oferta-auchan-19291302/",
+        "source": "Go4IT",
+        "published": "2026-12-13T18:51:02.085098+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "OpenAI nu și-a atins obiectivul de venituri din vânzări cu 42%",
+        "translated_title": "OpenAI nu și-a atins obiectivul de venituri din vânzări cu 42%",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-nu-si-a-atins-obiectivul-de-venituri-din-vanzari-cu-42-19291295/",
+        "source": "Go4IT",
+        "published": "2026-12-13T18:51:02.084990+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "date_formatted": "12 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-deschide-primul-spatiu-fizic-dedicat-agentului-ai-dots-19290896/",
         "source": "Go4IT",
         "published": "2026-12-07T14:42:39.111467+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "date_formatted": "6 Decembrie 2026",
-    "news": [
-      {
-        "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-        "translated_title": "Tidal Is Building a Safe Haven From AI Music Slop",
-        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-        "source": "Wired",
-        "published": "2026-12-06T12:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-        "translated_title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-        "url": "https://www.wired.com/gallery/the-best-space-heaters/",
-        "source": "Wired",
-        "published": "2026-12-06T11:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-        "translated_title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-        "url": "https://www.wired.com/review/akai-mpc-sample/",
-        "source": "Wired",
-        "published": "2026-12-06T11:05:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
-        "translated_title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
-        "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
-        "source": "Wired",
-        "published": "2026-12-06T10:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
-        "translated_title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "source": "Hacker News",
-        "published": "2026-12-06T09:03:28+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-        "translated_title": "Intel confirms Hyper-Threading flaw in several CPUs",
-        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-        "source": "Hacker News",
-        "published": "2026-12-06T07:53:47+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Minisign 2 Is Here",
-        "translated_title": "Minisign 2 Is Here",
-        "url": "https://00f.net/2026/12/04/minisign2/",
-        "source": "Hacker News",
-        "published": "2026-12-06T06:49:14+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-        "translated_title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-        "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-        "source": "Hacker News",
-        "published": "2026-12-06T06:12:48+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
-        "translated_title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
-        "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
-        "source": "Engadget",
-        "published": "2026-12-06T01:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How long do solar batteries usually last?",
-        "translated_title": "How long do solar batteries usually last?",
-        "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
-        "source": "Engadget",
-        "published": "2026-12-06T01:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Common problems with Fitbit devices and how to fix them",
-        "translated_title": "Common problems with Fitbit devices and how to fix them",
-        "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
-        "source": "Engadget",
-        "published": "2026-12-06T00:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Samsung SDI anunță o descoperire majoră privind prelungirea duratei de viață a bateriilor cu ioni de sodiu",
-        "translated_title": "Samsung SDI anunță o descoperire majoră privind prelungirea duratei de viață a bateriilor cu ioni de sodiu",
-        "url": "https://www.go4it.ro/content/stiinta/samsung-sdi-anunta-o-descoperire-majora-privind-prelungirea-duratei-de-viata-a-bateriilor-cu-ioni-de-sodiu-19290649/",
-        "source": "Go4IT",
-        "published": "2026-12-06T12:54:21.016886+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "WhatsApp pregătește o nouă măsură anti-spam. Cum funcționează noul cod care îți protejează contul",
-        "translated_title": "WhatsApp pregătește o nouă măsură anti-spam. Cum funcționează noul cod care îți protejează contul",
-        "url": "https://www.go4it.ro/content/aplicatii/whatsapp-pregateste-o-noua-masura-anti-spam-cum-functioneaza-noul-cod-care-iti-protejeaza-contul-19290837/",
-        "source": "Go4IT",
-        "published": "2026-12-06T12:54:21.016777+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Câștigătorii Premiilor Institutului European de Inovare și Tehnologie, ediția 2026, au fost desemnați la Budapesta",
-        "translated_title": "Câștigătorii Premiilor Institutului European de Inovare și Tehnologie, ediția 2026, au fost desemnați la Budapesta",
-        "url": "https://www.go4it.ro/content/business/castigatorii-premiilor-institutului-european-de-inovare-si-tehnologie-editia-2026-au-fost-desemnati-la-budapesta-19290849/",
-        "source": "Go4IT",
-        "published": "2026-12-06T12:54:21.016665+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Ghid DNSC pentru OUG 155/2024: Cum se întocmește și se transmite planul de măsuri pentru remedierea deficiențelor de securitate cibernetică",
-        "translated_title": "Ghid DNSC pentru OUG 155/2024: Cum se întocmește și se transmite planul de măsuri pentru remedierea deficiențelor de securitate cibernetică",
-        "url": "https://www.go4it.ro/securitate-informatica/ghid-dnsc-pentru-oug-155-2024-cum-se-intocmeste-si-se-transmite-planul-de-masuri-pentru-remedierea-deficientelor-de-securitate-cibernetica-19290852/",
-        "source": "Go4IT",
-        "published": "2026-12-06T12:54:21.016526+00:00",
         "summary": null,
         "category": "romanian"
       }
