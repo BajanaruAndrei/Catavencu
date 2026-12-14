@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-14",
+    "date_formatted": "14 Decembrie 2026",
+    "news": [
+      {
+        "title": "One label is about to change how you shop online",
+        "translated_title": "One label is about to change how you shop online",
+        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+        "source": "The Verge",
+        "published": "2026-12-14T19:41:50+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Why you should avoid pressing your router's reset button instead of the power button",
+        "translated_title": "Why you should avoid pressing your router's reset button instead of the power button",
+        "url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
+        "source": "Engadget",
+        "published": "2026-12-14T19:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "translated_title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "source": "TechCrunch",
+        "published": "2026-12-14T19:20:57+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+        "translated_title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+        "source": "TechCrunch",
+        "published": "2026-12-14T19:13:47+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Skydive",
+        "translated_title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "source": "Hacker News",
+        "published": "2026-12-14T19:02:44+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+        "translated_title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+        "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+        "source": "Engadget",
+        "published": "2026-12-14T19:00:11+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "translated_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "source": "The Verge",
+        "published": "2026-12-14T19:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
+        "translated_title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
+        "url": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
+        "source": "Engadget",
+        "published": "2026-12-14T19:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Simulating iOS and Android",
+        "translated_title": "Simulating iOS and Android",
+        "url": "https://peachsim.com/why",
+        "source": "Hacker News",
+        "published": "2026-12-14T18:45:56+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+        "translated_title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+        "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
+        "source": "Hacker News",
+        "published": "2026-12-14T18:43:02+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+        "translated_title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+        "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
+        "source": "Wired",
+        "published": "2026-12-14T18:32:41+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Jandarmeria Română avertizează asupra unei campanii de dezinformare purtate cu ajutorul unui clip fals, generat cu AI",
+        "translated_title": "Jandarmeria Română avertizează asupra unei campanii de dezinformare purtate cu ajutorul unui clip fals, generat cu AI",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/jandarmeria-romana-avertizeaza-asupra-unei-campanii-de-dezinformare-purtate-cu-ajutorul-unui-clip-fals-generat-cu-ai-19291374/",
+        "source": "Go4IT",
+        "published": "2026-12-14T20:27:02.759964+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Radio retro cu difuzor Bluetooth, la sub 100 lei în oferta Dedeman",
+        "translated_title": "Radio retro cu difuzor Bluetooth, la sub 100 lei în oferta Dedeman",
+        "url": "https://www.go4it.ro/content/oferte/radio-retro-cu-difuzor-bluetooth-la-sub-100-lei-in-oferta-dedeman-19291377/",
+        "source": "Go4IT",
+        "published": "2026-12-14T20:27:02.759843+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Conflictele la nivel mondial sunt în creștere, pe fondul apariției unui val de drone ieftine și produse în serie. Utilizarea acestora de către grupurile armate nestatale a crescut cu 156%",
+        "translated_title": "Conflictele la nivel mondial sunt în creștere, pe fondul apariției unui val de drone ieftine și produse în serie. Utilizarea acestora de către grupurile armate nestatale a crescut cu 156%",
+        "url": "https://www.go4it.ro/tehnologie-militara/conflictele-la-nivel-mondial-sunt-in-crestere-pe-fondul-aparitiei-unui-val-de-drone-ieftine-si-produse-in-serie-utilizarea-acestora-de-catre-grupurile-armate-nestatale-a-crescut-cu-156-19291345/",
+        "source": "Go4IT",
+        "published": "2026-12-14T20:27:02.759714+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Grupul Get’s Bet achiziționează un important business de gaming online din România (P)",
+        "translated_title": "Grupul Get’s Bet achiziționează un important business de gaming online din România (P)",
+        "url": "https://www.go4it.ro/content/advertorial/grupul-gets-bet-achizitioneaza-un-important-business-de-gaming-online-din-romania-p-19291389/",
+        "source": "Go4IT",
+        "published": "2026-12-14T20:27:02.759489+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "date_formatted": "13 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/business/tesla-lovita-la-bursa-actiunile-pierd-peste-12-dupa-esecul-negocierilor-cu-spacex-19290991/",
         "source": "Go4IT",
         "published": "2026-12-08T15:11:44.473224+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "date_formatted": "7 Decembrie 2026",
-    "news": [
-      {
-        "title": "DoorDash data breach leaks over 273M users’ addresses",
-        "translated_title": "DoorDash data breach leaks over 273M users’ addresses",
-        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-        "source": "TechCrunch",
-        "published": "2026-12-07T14:33:53+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "LG’s battery business resumes partial production after cyberattack",
-        "translated_title": "LG’s battery business resumes partial production after cyberattack",
-        "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-        "source": "TechCrunch",
-        "published": "2026-12-07T14:18:44+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Why you shouldn't delay your Windows updates (and what can happen if you do)",
-        "translated_title": "Why you shouldn't delay your Windows updates (and what can happen if you do)",
-        "url": "https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates/",
-        "source": "Engadget",
-        "published": "2026-12-07T14:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Cohere updates its open-source transcription model, launches a nano version",
-        "translated_title": "Cohere updates its open-source transcription model, launches a nano version",
-        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-        "source": "TechCrunch",
-        "published": "2026-12-07T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "This is the easiest way to add a CarPlay screen to your motorcycle",
-        "translated_title": "This is the easiest way to add a CarPlay screen to your motorcycle",
-        "url": "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/",
-        "source": "Engadget",
-        "published": "2026-12-07T13:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The New York Times is buying Letterboxd for $330 million",
-        "translated_title": "The New York Times is buying Letterboxd for $330 million",
-        "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
-        "source": "The Verge",
-        "published": "2026-12-07T13:38:39+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Flattening of Culture Enters the A.I. Era",
-        "translated_title": "The Flattening of Culture Enters the A.I. Era",
-        "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-        "source": "Hacker News",
-        "published": "2026-12-07T13:37:15+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-        "translated_title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-        "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-        "source": "The Verge",
-        "published": "2026-12-07T13:36:48+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "3 cool ways to customize your iPhone's lock screen in iOS 27",
-        "translated_title": "3 cool ways to customize your iPhone's lock screen in iOS 27",
-        "url": "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/",
-        "source": "Engadget",
-        "published": "2026-12-07T13:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "translated_title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-07T13:10:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "2026 was the make-or-break year for foldable phones",
-        "translated_title": "2026 was the make-or-break year for foldable phones",
-        "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-        "source": "The Verge",
-        "published": "2026-12-07T13:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Divizia de baterii a LG, furnizor pentru Tesla și General Motors, a fost ținta unui atac cibernetic major. Producția a fost reluată",
-        "translated_title": "Divizia de baterii a LG, furnizor pentru Tesla și General Motors, a fost ținta unui atac cibernetic major. Producția a fost reluată",
-        "url": "https://www.go4it.ro/securitate-informatica/divizia-de-baterii-a-lg-furnizor-pentru-tesla-si-general-motors-a-fost-tinta-unui-atac-cibernetic-major-productia-a-fost-reluata-19290905/",
-        "source": "Go4IT",
-        "published": "2026-12-07T14:42:39.111746+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Revoltă împotriva inteligenței artificiale: platforma Etsy, părăsită de artiști în plin sezon al sărbătorilor",
-        "translated_title": "Revoltă împotriva inteligenței artificiale: platforma Etsy, părăsită de artiști în plin sezon al sărbătorilor",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/revolta-impotriva-inteligentei-artificiale-platforma-etsy-parasita-de-artisti-in-plin-sezon-al-sarbatorilor-19290891/",
-        "source": "Go4IT",
-        "published": "2026-12-07T14:42:39.111649+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "O companie românească ajunge studiu de caz la Harvard Business School. Cum a schimbat AI-ul modul de lucru al angajaților",
-        "translated_title": "O companie românească ajunge studiu de caz la Harvard Business School. Cum a schimbat AI-ul modul de lucru al angajaților",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/o-companie-romaneasca-ajunge-studiu-de-caz-la-harvard-business-school-cum-a-schimbat-ai-ul-modul-de-lucru-al-angajatilor-19290928/",
-        "source": "Go4IT",
-        "published": "2026-12-07T14:42:39.111558+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "OpenAI deschide primul spațiu fizic dedicat agentului AI Dots",
-        "translated_title": "OpenAI deschide primul spațiu fizic dedicat agentului AI Dots",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-deschide-primul-spatiu-fizic-dedicat-agentului-ai-dots-19290896/",
-        "source": "Go4IT",
-        "published": "2026-12-07T14:42:39.111467+00:00",
         "summary": null,
         "category": "romanian"
       }
