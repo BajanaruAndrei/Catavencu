@@ -4,137 +4,137 @@
     "date_formatted": "16 Decembrie 2026",
     "news": [
       {
-        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "translated_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-        "source": "TechCrunch",
-        "published": "2026-12-15T23:48:41+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-        "translated_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-        "source": "TechCrunch",
-        "published": "2026-12-15T23:35:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-        "translated_title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-        "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
-        "source": "Engadget",
-        "published": "2026-12-15T23:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-        "translated_title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-        "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-        "source": "Engadget",
-        "published": "2026-12-15T22:36:34+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Gemini Decision 2",
-        "translated_title": "Gemini Decision 2",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "source": "Hacker News",
-        "published": "2026-12-15T22:07:20+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Gemini’s computer use is now free on Mac",
-        "translated_title": "Gemini’s computer use is now free on Mac",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+        "translated_title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+        "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
         "source": "The Verge",
-        "published": "2026-12-15T21:45:14+00:00",
+        "published": "2026-12-16T14:59:53+00:00",
         "summary": null,
         "category": "international"
       },
       {
-        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "translated_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-        "source": "TechCrunch",
-        "published": "2026-12-15T21:34:10+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "You can now edit your Bluesky posts",
-        "translated_title": "You can now edit your Bluesky posts",
-        "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-        "source": "Engadget",
-        "published": "2026-12-15T21:26:22+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Statement on Blacklight Findings",
-        "translated_title": "Statement on Blacklight Findings",
-        "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-        "source": "Hacker News",
-        "published": "2026-12-15T21:21:36+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The New York Times reaches AI licensing deal with Google",
-        "translated_title": "The New York Times reaches AI licensing deal with Google",
-        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+        "translated_title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+        "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
         "source": "The Verge",
-        "published": "2026-12-15T21:09:49+00:00",
+        "published": "2026-12-16T14:30:39+00:00",
         "summary": null,
         "category": "international"
       },
       {
-        "title": "Ask HN: Is Hacker News getting slower?",
-        "translated_title": "Ask HN: Is Hacker News getting slower?",
-        "url": "https://news.ycombinator.com/item?id=50910683",
+        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "translated_title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-16T14:10:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "translated_title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
         "source": "Hacker News",
-        "published": "2026-12-15T21:02:43+00:00",
+        "published": "2026-12-16T14:01:47+00:00",
         "summary": null,
         "category": "international"
       },
       {
-        "title": "România, ultima din Uniunea Europeană la adoptarea inteligenței artificiale în companii: 12% dintre firme folosesc AI în 2026",
-        "translated_title": "România, ultima din Uniunea Europeană la adoptarea inteligenței artificiale în companii: 12% dintre firme folosesc AI în 2026",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/romania-ultima-din-uniunea-europeana-la-adoptarea-inteligentei-artificiale-in-companii-12-dintre-firme-folosesc-ai-in-2026-19291486/",
+        "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+        "translated_title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+        "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+        "source": "The Verge",
+        "published": "2026-12-16T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Playdate is getting a $30 price cut",
+        "translated_title": "Playdate is getting a $30 price cut",
+        "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+        "source": "The Verge",
+        "published": "2026-12-16T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "translated_title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "source": "TechCrunch",
+        "published": "2026-12-16T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Bots have taken over the internet. The data confirms it",
+        "translated_title": "Bots have taken over the internet. The data confirms it",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-16T14:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+        "translated_title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+        "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+        "source": "Wired",
+        "published": "2026-12-16T13:57:42+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Modernizing enterprise infrastructure for AI",
+        "translated_title": "Modernizing enterprise infrastructure for AI",
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-16T13:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+        "translated_title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+        "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+        "source": "Engadget",
+        "published": "2026-12-16T13:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Bani europeni pentru tehnică militară modernă: România, Letonia și Lituania primesc plăți în valoare totală de peste 2,1 miliarde de euro prin instrumentul european de apărare SAFE",
+        "translated_title": "Bani europeni pentru tehnică militară modernă: România, Letonia și Lituania primesc plăți în valoare totală de peste 2,1 miliarde de euro prin instrumentul european de apărare SAFE",
+        "url": "https://www.go4it.ro/tehnologie-militara/bani-europeni-pentru-tehnica-militara-moderna-romania-letonia-si-lituania-primesc-plati-in-valoare-totala-de-peste-21-miliarde-de-euro-prin-instrumentul-european-de-aparare-safe-19291497/",
         "source": "Go4IT",
-        "published": "2026-12-16T00:01:49.272596+00:00",
+        "published": "2026-12-16T15:06:03.795682+00:00",
         "summary": null,
         "category": "romanian"
       },
       {
-        "title": "VIDEO: Două producții românești au șanse în cursa pentru premiile Oscar",
-        "translated_title": "VIDEO: Două producții românești au șanse în cursa pentru premiile Oscar",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/video-doua-productii-romanesti-au-sanse-in-cursa-pentru-premiile-oscar-19291411/",
+        "title": "OpenAI avertizează asupra unui nou pericol al inteligenței artificiale: oamenii ar putea pierde capacitatea de a gândi independent",
+        "translated_title": "OpenAI avertizează asupra unui nou pericol al inteligenței artificiale: oamenii ar putea pierde capacitatea de a gândi independent",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-avertizeaza-asupra-unui-nou-pericol-al-inteligentei-artificiale-oamenii-ar-putea-pierde-capacitatea-de-a-gandi-independent-19291501/",
         "source": "Go4IT",
-        "published": "2026-12-16T00:01:49.272491+00:00",
+        "published": "2026-12-16T15:06:03.795567+00:00",
         "summary": null,
         "category": "romanian"
       },
       {
-        "title": "Snoop Dogg produce filmul „Savage Lands”, o dramă despre culisele muzicii hip-hop",
-        "translated_title": "Snoop Dogg produce filmul „Savage Lands”, o dramă despre culisele muzicii hip-hop",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/snoop-dogg-produce-filmul-savage-lands-o-drama-despre-culisele-muzicii-hip-hop-19291418/",
+        "title": "Apple amână lansarea funcțiilor AI de pe Apple Watch care pot înregistra conversațiile din jur",
+        "translated_title": "Apple amână lansarea funcțiilor AI de pe Apple Watch care pot înregistra conversațiile din jur",
+        "url": "https://www.go4it.ro/content/accesorii/apple-amana-lansarea-functiilor-ai-de-pe-apple-watch-care-pot-inregistra-conversatiile-din-jur-19291508/",
         "source": "Go4IT",
-        "published": "2026-12-16T00:01:49.272367+00:00",
+        "published": "2026-12-16T15:06:03.795453+00:00",
         "summary": null,
         "category": "romanian"
       },
       {
-        "title": "Lambretta a lansat Elettra S: Noul scuter electric îmbină designul retro italian din anii 1950 cu tehnologia modernă",
-        "translated_title": "Lambretta a lansat Elettra S: Noul scuter electric îmbină designul retro italian din anii 1950 cu tehnologia modernă",
-        "url": "https://www.go4it.ro/content/auto/lambretta-a-lansat-elettra-s-noul-scuter-electric-imbina-designul-retro-italian-din-anii-1950-cu-tehnologia-moderna-19291446/",
+        "title": "Sisteme de apărare antiaeriană și radare rusești, fotografiate lângă sediul fundației conduse de fiica lui Vladimir Putin la Moscova",
+        "translated_title": "Sisteme de apărare antiaeriană și radare rusești, fotografiate lângă sediul fundației conduse de fiica lui Vladimir Putin la Moscova",
+        "url": "https://www.go4it.ro/tehnologie-militara/sisteme-de-aparare-antiaeriana-si-radare-rusesti-fotografiate-langa-sediul-fundatiei-conduse-de-fiica-lui-vladimir-putin-la-moscova-19291512/",
         "source": "Go4IT",
-        "published": "2026-12-16T00:01:49.272272+00:00",
+        "published": "2026-12-16T15:06:03.795336+00:00",
         "summary": null,
         "category": "romanian"
       }
