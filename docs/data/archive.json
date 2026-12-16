@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-16",
+    "date_formatted": "16 Decembrie 2026",
+    "news": [
+      {
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "translated_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "source": "TechCrunch",
+        "published": "2026-12-15T23:48:41+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+        "translated_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "source": "TechCrunch",
+        "published": "2026-12-15T23:35:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+        "translated_title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+        "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
+        "source": "Engadget",
+        "published": "2026-12-15T23:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+        "translated_title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+        "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+        "source": "Engadget",
+        "published": "2026-12-15T22:36:34+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Gemini Decision 2",
+        "translated_title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "source": "Hacker News",
+        "published": "2026-12-15T22:07:20+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Gemini’s computer use is now free on Mac",
+        "translated_title": "Gemini’s computer use is now free on Mac",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "source": "The Verge",
+        "published": "2026-12-15T21:45:14+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "translated_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "source": "TechCrunch",
+        "published": "2026-12-15T21:34:10+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "You can now edit your Bluesky posts",
+        "translated_title": "You can now edit your Bluesky posts",
+        "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+        "source": "Engadget",
+        "published": "2026-12-15T21:26:22+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Statement on Blacklight Findings",
+        "translated_title": "Statement on Blacklight Findings",
+        "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "source": "Hacker News",
+        "published": "2026-12-15T21:21:36+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The New York Times reaches AI licensing deal with Google",
+        "translated_title": "The New York Times reaches AI licensing deal with Google",
+        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "source": "The Verge",
+        "published": "2026-12-15T21:09:49+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Ask HN: Is Hacker News getting slower?",
+        "translated_title": "Ask HN: Is Hacker News getting slower?",
+        "url": "https://news.ycombinator.com/item?id=50910683",
+        "source": "Hacker News",
+        "published": "2026-12-15T21:02:43+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "România, ultima din Uniunea Europeană la adoptarea inteligenței artificiale în companii: 12% dintre firme folosesc AI în 2026",
+        "translated_title": "România, ultima din Uniunea Europeană la adoptarea inteligenței artificiale în companii: 12% dintre firme folosesc AI în 2026",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/romania-ultima-din-uniunea-europeana-la-adoptarea-inteligentei-artificiale-in-companii-12-dintre-firme-folosesc-ai-in-2026-19291486/",
+        "source": "Go4IT",
+        "published": "2026-12-16T00:01:49.272596+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "VIDEO: Două producții românești au șanse în cursa pentru premiile Oscar",
+        "translated_title": "VIDEO: Două producții românești au șanse în cursa pentru premiile Oscar",
+        "url": "https://www.go4it.ro/content/muzica-si-filme/video-doua-productii-romanesti-au-sanse-in-cursa-pentru-premiile-oscar-19291411/",
+        "source": "Go4IT",
+        "published": "2026-12-16T00:01:49.272491+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Snoop Dogg produce filmul „Savage Lands”, o dramă despre culisele muzicii hip-hop",
+        "translated_title": "Snoop Dogg produce filmul „Savage Lands”, o dramă despre culisele muzicii hip-hop",
+        "url": "https://www.go4it.ro/content/muzica-si-filme/snoop-dogg-produce-filmul-savage-lands-o-drama-despre-culisele-muzicii-hip-hop-19291418/",
+        "source": "Go4IT",
+        "published": "2026-12-16T00:01:49.272367+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Lambretta a lansat Elettra S: Noul scuter electric îmbină designul retro italian din anii 1950 cu tehnologia modernă",
+        "translated_title": "Lambretta a lansat Elettra S: Noul scuter electric îmbină designul retro italian din anii 1950 cu tehnologia modernă",
+        "url": "https://www.go4it.ro/content/auto/lambretta-a-lansat-elettra-s-noul-scuter-electric-imbina-designul-retro-italian-din-anii-1950-cu-tehnologia-moderna-19291446/",
+        "source": "Go4IT",
+        "published": "2026-12-16T00:01:49.272272+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "date_formatted": "14 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/securitate-informatica/ministerul-finantelor-lanseaza-o-licitatie-de-peste-193-milioane-de-lei-pentru-modernizarea-sistemului-de-securitate-cibernetica-19291083/",
         "source": "Go4IT",
         "published": "2026-12-09T17:39:32.602018+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "date_formatted": "8 Decembrie 2026",
-    "news": [
-      {
-        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-        "translated_title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-        "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-        "source": "TechCrunch",
-        "published": "2026-12-08T14:56:14+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Amazon’s testing delivery robots that will carry packages to your door",
-        "translated_title": "Amazon’s testing delivery robots that will carry packages to your door",
-        "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-        "source": "The Verge",
-        "published": "2026-12-08T14:30:34+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
-        "translated_title": "Best Laptops for College Students (2026): MacBooks and Beyond",
-        "url": "https://www.wired.com/story/best-college-laptops/",
-        "source": "Wired",
-        "published": "2026-12-08T14:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How to use the split screen feature on your iPad",
-        "translated_title": "How to use the split screen feature on your iPad",
-        "url": "https://www.engadget.com/2335557/how-to-use-split-screen-on-ipad/",
-        "source": "Engadget",
-        "published": "2026-12-08T14:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Roblox’s AI game-making tool is rolling out in the US",
-        "translated_title": "Roblox’s AI game-making tool is rolling out in the US",
-        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-        "source": "The Verge",
-        "published": "2026-12-08T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
-        "translated_title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
-        "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
-        "source": "The Verge",
-        "published": "2026-12-08T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-        "translated_title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-        "source": "TechCrunch",
-        "published": "2026-12-08T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "5 Apple Intelligence features you can use across Pages, Keynote and Numbers",
-        "translated_title": "5 Apple Intelligence features you can use across Pages, Keynote and Numbers",
-        "url": "https://www.engadget.com/2331613/apple-ai-assistant-features-use-across-pages-keynotes-numbers/",
-        "source": "Engadget",
-        "published": "2026-12-08T13:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Verge’s 2026 in review",
-        "translated_title": "The Verge’s 2026 in review",
-        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-        "source": "The Verge",
-        "published": "2026-12-08T13:35:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How to get better results from ChatGPT",
-        "translated_title": "How to get better results from ChatGPT",
-        "url": "https://www.engadget.com/2335545/how-to-get-better-chatgpt-results/",
-        "source": "Engadget",
-        "published": "2026-12-08T13:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Download: The retro tech revival and AI’s communication problem",
-        "translated_title": "The Download: The retro tech revival and AI’s communication problem",
-        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-08T13:10:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Harrison Ford nu vrea să se retragă din actorie. Ce spune acesta despre ieșitul la pensie?",
-        "translated_title": "Harrison Ford nu vrea să se retragă din actorie. Ce spune acesta despre ieșitul la pensie?",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/harrison-ford-nu-vrea-sa-se-retraga-din-actorie-ce-spune-acesta-despre-iesitul-la-pensie-19291003/",
-        "source": "Go4IT",
-        "published": "2026-12-08T15:11:44.473762+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Inteligența artificială va rezolva contestațiile depuse la CNSC. Consiliul dorește o platformă de soluționare a contestațiilor bazată pe AI pentru 15,2 milioane de lei",
-        "translated_title": "Inteligența artificială va rezolva contestațiile depuse la CNSC. Consiliul dorește o platformă de soluționare a contestațiilor bazată pe AI pentru 15,2 milioane de lei",
-        "url": "https://www.go4it.ro/content/telecomunicatii/inteligenta-artificiala-va-rezolva-contestatiile-depuse-la-cnsc-consiliul-doreste-o-platforma-de-solutionare-a-contestatiilor-bazata-pe-ai-pentru-152-milioane-de-lei-19290977/",
-        "source": "Go4IT",
-        "published": "2026-12-08T15:11:44.473579+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "România cumpără din Germania sisteme de apărare antiaeriană de peste 158 de milioane de euro",
-        "translated_title": "România cumpără din Germania sisteme de apărare antiaeriană de peste 158 de milioane de euro",
-        "url": "https://www.go4it.ro/tehnologie-militara/romania-cumpara-din-germania-sisteme-de-aparare-antiaeriana-de-peste-158-de-milioane-de-euro-19291007/",
-        "source": "Go4IT",
-        "published": "2026-12-08T15:11:44.473402+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Tesla, lovită la bursă: acțiunile pierd peste 12% după eșecul negocierilor cu SpaceX",
-        "translated_title": "Tesla, lovită la bursă: acțiunile pierd peste 12% după eșecul negocierilor cu SpaceX",
-        "url": "https://www.go4it.ro/content/business/tesla-lovita-la-bursa-actiunile-pierd-peste-12-dupa-esecul-negocierilor-cu-spacex-19290991/",
-        "source": "Go4IT",
-        "published": "2026-12-08T15:11:44.473224+00:00",
         "summary": null,
         "category": "romanian"
       }
