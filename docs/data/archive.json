@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-18",
+    "date_formatted": "18 Decembrie 2026",
+    "news": [
+      {
+        "title": "Why people aren’t always onboard with longevity research",
+        "translated_title": "Why people aren’t always onboard with longevity research",
+        "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-18T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The shocking methane math of the data center development boom",
+        "translated_title": "The shocking methane math of the data center development boom",
+        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-18T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Where to stream every first-round game of the 2026 College Football Playoff",
+        "translated_title": "Where to stream every first-round game of the 2026 College Football Playoff",
+        "url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+        "source": "Engadget",
+        "published": "2026-12-18T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+        "translated_title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+        "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+        "source": "Engadget",
+        "published": "2026-12-18T09:02:13+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+        "translated_title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+        "url": "https://www.fredrin.com",
+        "source": "Hacker News",
+        "published": "2026-12-18T08:48:20+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "translated_title": "Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "source": "Hacker News",
+        "published": "2026-12-18T08:44:07+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "I almost got banned from Hacker News (2022)",
+        "translated_title": "I almost got banned from Hacker News (2022)",
+        "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+        "source": "Hacker News",
+        "published": "2026-12-18T08:39:28+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "What Should Students of Machine Learning Still Learn?",
+        "translated_title": "What Should Students of Machine Learning Still Learn?",
+        "url": "https://arxiv.org/abs/2612.28743",
+        "source": "Hacker News",
+        "published": "2026-12-18T07:55:04+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
+        "translated_title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
+        "url": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
+        "source": "Engadget",
+        "published": "2026-12-18T06:11:10+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "translated_title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "source": "The Verge",
+        "published": "2026-12-18T02:01:55+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "translated_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "source": "TechCrunch",
+        "published": "2026-12-18T01:32:25+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Cine riscă inactivarea fiscală dacă nu folosește RO e-Factura timp de trei luni: Precizările oficiale ale ANAF pentru firmele fără activitate sau cu bon fiscal",
+        "translated_title": "Cine riscă inactivarea fiscală dacă nu folosește RO e-Factura timp de trei luni: Precizările oficiale ale ANAF pentru firmele fără activitate sau cu bon fiscal",
+        "url": "https://www.go4it.ro/content/business/cine-risca-inactivarea-fiscala-daca-nu-foloseste-ro-e-factura-timp-de-trei-luni-precizarile-oficiale-ale-anaf-pentru-firmele-fara-activitate-sau-cu-bon-fiscal-19291683/",
+        "source": "Go4IT",
+        "published": "2026-12-18T10:20:29.937007+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Parlamentul European a aprobat acordul de comerț digital dintre UE și Coreea de Sud, care elimină taxele vamale pentru transmisiile electronice și barierele din calea fluxurilor de date",
+        "translated_title": "Parlamentul European a aprobat acordul de comerț digital dintre UE și Coreea de Sud, care elimină taxele vamale pentru transmisiile electronice și barierele din calea fluxurilor de date",
+        "url": "https://www.go4it.ro/content/business/parlamentul-european-a-aprobat-acordul-de-comert-digital-dintre-ue-si-coreea-de-sud-care-elimina-taxele-vamale-pentru-transmisiile-electronice-si-barierele-din-calea-fluxurilor-de-date-19291687/",
+        "source": "Go4IT",
+        "published": "2026-12-18T10:20:29.936901+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Comisia Europeană a adoptat noi reguli pentru notificatorii de încredere, iar platformele online trebuie să le trateze sesizările cu prioritate",
+        "translated_title": "Comisia Europeană a adoptat noi reguli pentru notificatorii de încredere, iar platformele online trebuie să le trateze sesizările cu prioritate",
+        "url": "https://www.go4it.ro/content/internet/comisia-europeana-a-adoptat-noi-reguli-pentru-notificatorii-de-incredere-iar-platformele-online-trebuie-sa-le-trateze-sesizarile-cu-prioritate-19291692/",
+        "source": "Go4IT",
+        "published": "2026-12-18T10:20:29.936795+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Dedeman oferă o boxă portabilă activă, cu iluminare, microfon pentru karaoke și troler inclus",
+        "translated_title": "Dedeman oferă o boxă portabilă activă, cu iluminare, microfon pentru karaoke și troler inclus",
+        "url": "https://www.go4it.ro/content/oferte/dedeman-ofera-o-boxa-portabila-activa-cu-iluminare-microfon-pentru-karaoke-si-troler-inclus-19291691/",
+        "source": "Go4IT",
+        "published": "2026-12-18T10:20:29.936687+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "date_formatted": "17 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-reevalueaza-riscurile-cercetarii-automatizate-in-ai-nu-mai-putem-afirma-cu-incredere-ca-riscul-este-scazut-19291174/",
         "source": "Go4IT",
         "published": "2026-12-11T20:28:42.102005+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "date_formatted": "10 Decembrie 2026",
-    "news": [
-      {
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "translated_title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "source": "TechCrunch",
-        "published": "2026-12-10T18:49:39+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "CSS Wrapped 2026",
-        "translated_title": "CSS Wrapped 2026",
-        "url": "https://developer.chrome.com/blog/css-wrapped-2026",
-        "source": "Hacker News",
-        "published": "2026-12-10T18:42:38+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
-        "translated_title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
-        "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
-        "source": "Engadget",
-        "published": "2026-12-10T18:40:18+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-        "translated_title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-        "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-        "source": "Wired",
-        "published": "2026-12-10T18:38:50+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "YouTube made a dedicated hub for free audiobooks and book content",
-        "translated_title": "YouTube made a dedicated hub for free audiobooks and book content",
-        "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
-        "source": "Engadget",
-        "published": "2026-12-10T18:28:52+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Private equity is making pet care worse, vets and owners say",
-        "translated_title": "Private equity is making pet care worse, vets and owners say",
-        "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-        "source": "Hacker News",
-        "published": "2026-12-10T18:25:25+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-        "translated_title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-        "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-        "source": "Hacker News",
-        "published": "2026-12-10T18:03:56+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide for moms",
-        "translated_title": "The Verge’s 2026 holiday gift guide for moms",
-        "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-        "source": "The Verge",
-        "published": "2026-12-10T18:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-        "translated_title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-        "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-        "source": "The Verge",
-        "published": "2026-12-10T17:55:08+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "5 handy car gadgets that are just as useful in your home",
-        "translated_title": "5 handy car gadgets that are just as useful in your home",
-        "url": "https://www.engadget.com/2342105/handy-car-gadgets-for-home-use/",
-        "source": "Engadget",
-        "published": "2026-12-10T17:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Cryptography for normies",
-        "translated_title": "Cryptography for normies",
-        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-        "source": "The Verge",
-        "published": "2026-12-10T17:37:01+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Video – Drone maritime cu inteligență artificială și energie solară vor fi produse în România. Fabrica din Portul Midia va avea până la 250 de angajați",
-        "translated_title": "Video – Drone maritime cu inteligență artificială și energie solară vor fi produse în România. Fabrica din Portul Midia va avea până la 250 de angajați",
-        "url": "https://www.go4it.ro/tehnologie-militara/video-drone-maritime-cu-inteligenta-artificiala-si-energie-solara-vor-fi-produse-in-romania-fabrica-din-portul-midia-va-avea-pana-la-250-de-angajati-19291148/",
-        "source": "Go4IT",
-        "published": "2026-12-10T19:14:51.224184+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Robert Pattinson, despre rolul lui James Bond: „Este peste limita imaginației mele”",
-        "translated_title": "Robert Pattinson, despre rolul lui James Bond: „Este peste limita imaginației mele”",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/robert-pattinson-despre-rolul-lui-james-bond-este-peste-limita-imaginatiei-mele-19291116/",
-        "source": "Go4IT",
-        "published": "2026-12-10T19:14:51.224092+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Acord politic la Bruxelles: pas decisiv către introducerea euro digital",
-        "translated_title": "Acord politic la Bruxelles: pas decisiv către introducerea euro digital",
-        "url": "https://www.go4it.ro/content/fintech/acord-politic-la-bruxelles-pas-decisiv-catre-introducerea-euro-digital-19291151/",
-        "source": "Go4IT",
-        "published": "2026-12-10T19:14:51.224006+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "O companie din România, pe lista celor 30 de branduri remarcate de TikTok în 2026",
-        "translated_title": "O companie din România, pe lista celor 30 de branduri remarcate de TikTok în 2026",
-        "url": "https://www.go4it.ro/content/internet/o-companie-din-romania-pe-lista-celor-30-de-branduri-remarcate-de-tiktok-in-2026-19291157/",
-        "source": "Go4IT",
-        "published": "2026-12-10T19:14:51.223918+00:00",
         "summary": null,
         "category": "romanian"
       }
