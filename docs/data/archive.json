@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-19",
+    "date_formatted": "19 Decembrie 2026",
+    "news": [
+      {
+        "title": "Show HN: ML News – Hacker News for machine learning related content",
+        "translated_title": "Show HN: ML News – Hacker News for machine learning related content",
+        "url": "https://mlnews.fyi/",
+        "source": "Hacker News",
+        "published": "2026-12-19T07:25:36+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Discord: Enabling Project Phoenix",
+        "translated_title": "Discord: Enabling Project Phoenix",
+        "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+        "source": "Hacker News",
+        "published": "2026-12-19T06:16:28+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Vevor Coupon Codes & Discounts for January 2027",
+        "translated_title": "Vevor Coupon Codes & Discounts for January 2027",
+        "url": "https://www.wired.com/story/vevor-promo-code/",
+        "source": "Wired",
+        "published": "2026-12-19T06:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+        "translated_title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+        "url": "https://www.wired.com/story/dazn-promo-code/",
+        "source": "Wired",
+        "published": "2026-12-19T06:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+        "translated_title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+        "url": "https://opendingo.com/research/2026-11-popular-websites",
+        "source": "Hacker News",
+        "published": "2026-12-19T05:17:10+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "translated_title": "Gitlab.com now supports post-quantum SSH keys",
+        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+        "source": "Hacker News",
+        "published": "2026-12-19T03:32:27+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Cybersecurity leaders are not alright",
+        "translated_title": "Cybersecurity leaders are not alright",
+        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+        "source": "TechCrunch",
+        "published": "2026-12-19T02:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+        "translated_title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+        "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+        "source": "Engadget",
+        "published": "2026-12-19T02:24:49+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "What Colossal didn’t say about its dire wolves",
+        "translated_title": "What Colossal didn’t say about its dire wolves",
+        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+        "source": "TechCrunch",
+        "published": "2026-12-19T01:10:18+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "translated_title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+        "source": "The Verge",
+        "published": "2026-12-18T23:47:42+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "translated_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "source": "TechCrunch",
+        "published": "2026-12-18T23:43:27+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "SpaceX și Elon Musk, dați în judecată de familia unui tânăr de 27 de ani. Acuzațiile implică chatbot-ul Grok",
+        "translated_title": "SpaceX și Elon Musk, dați în judecată de familia unui tânăr de 27 de ani. Acuzațiile implică chatbot-ul Grok",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/spacex-si-elon-musk-dati-in-judecata-de-familia-unui-tanar-de-27-de-ani-acuzatiile-implica-chatbot-ul-grok-19291684/",
+        "source": "Go4IT",
+        "published": "2026-12-19T09:52:46.806028+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ciocanul modular EDC Eck Hammer 2.0 este o unealtă compactă din titan cu șase capete interschimbabile",
+        "translated_title": "Ciocanul modular EDC Eck Hammer 2.0 este o unealtă compactă din titan cu șase capete interschimbabile",
+        "url": "https://www.go4it.ro/content/accesorii/ciocanul-modular-edc-eck-hammer-2-0-este-o-unealta-compacta-din-titan-cu-sase-capete-interschimbabile-19291679/",
+        "source": "Go4IT",
+        "published": "2026-12-19T09:52:46.805852+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Un startup va produce în SUA pentru Pentagon drona ucraineană „Baba Iaga”",
+        "translated_title": "Un startup va produce în SUA pentru Pentagon drona ucraineană „Baba Iaga”",
+        "url": "https://www.go4it.ro/content/drone/un-startup-va-produce-in-sua-pentru-pentagon-drona-ucraineana-baba-iaga-19291731/",
+        "source": "Go4IT",
+        "published": "2026-12-19T09:52:46.805660+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Acest nou ceas de la Citizen include cel mai subțire mecanism din lume",
+        "translated_title": "Acest nou ceas de la Citizen include cel mai subțire mecanism din lume",
+        "url": "https://www.go4it.ro/ceasuri-analog/acest-nou-ceas-de-la-citizen-include-cel-mai-subtire-mecanism-din-lume-19291699/",
+        "source": "Go4IT",
+        "published": "2026-12-19T09:52:46.805454+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "date_formatted": "18 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/securitate-informatica/negocierile-privind-regulamentul-ue-chat-control-2-0-au-esuat-statele-membre-blocheaza-legea-privind-protectia-copiilor-si-insista-pe-scanarea-in-masa-a-conversatiilor-private-19291250/",
         "source": "Go4IT",
         "published": "2026-12-12T19:18:08.460979+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "date_formatted": "11 Decembrie 2026",
-    "news": [
-      {
-        "title": "The Verge’s 2026 holiday gift guide",
-        "translated_title": "The Verge’s 2026 holiday gift guide",
-        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "source": "The Verge",
-        "published": "2026-12-11T20:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-        "translated_title": "Resident Evil Requiem is half off for the first time for a few more hours",
-        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-        "source": "The Verge",
-        "published": "2026-12-11T20:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-        "translated_title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-        "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-        "source": "The Verge",
-        "published": "2026-12-11T19:55:45+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
-        "translated_title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
-        "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
-        "source": "Wired",
-        "published": "2026-12-11T19:24:02+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
-        "translated_title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
-        "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
-        "source": "Engadget",
-        "published": "2026-12-11T19:10:26+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Amazon’s newest Kindles just received their first big discount",
-        "translated_title": "Amazon’s newest Kindles just received their first big discount",
-        "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-        "source": "The Verge",
-        "published": "2026-12-11T19:05:53+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "GPT-6.3 Astra",
-        "translated_title": "GPT-6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "source": "Hacker News",
-        "published": "2026-12-11T18:57:48+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Jank is being renamed to ClojureNative",
-        "translated_title": "Jank is being renamed to ClojureNative",
-        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "source": "Hacker News",
-        "published": "2026-12-11T18:53:40+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "What insurance claims say about Waymo safety",
-        "translated_title": "What insurance claims say about Waymo safety",
-        "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-        "source": "Hacker News",
-        "published": "2026-12-11T18:51:46+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "translated_title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-        "source": "TechCrunch",
-        "published": "2026-12-11T18:35:40+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-        "translated_title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-        "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
-        "source": "Engadget",
-        "published": "2026-12-11T18:25:15+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "STB se digitizează: dispare hârtia și intră în funcțiune foaia de parcurs electronică",
-        "translated_title": "STB se digitizează: dispare hârtia și intră în funcțiune foaia de parcurs electronică",
-        "url": "https://www.go4it.ro/content/anunturi/stb-se-digitizeaza-dispare-hartia-si-intra-in-functiune-foaia-de-parcurs-electronica-19291162/",
-        "source": "Go4IT",
-        "published": "2026-12-11T20:28:42.102283+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Ruleta europeană versus ruleta americană: diferențe între cele două versiuni (P)",
-        "translated_title": "Ruleta europeană versus ruleta americană: diferențe între cele două versiuni (P)",
-        "url": "https://www.go4it.ro/content/advertorial/ruleta-europeana-versus-ruleta-americana-diferente-intre-cele-doua-versiuni-p-19291164/",
-        "source": "Go4IT",
-        "published": "2026-12-11T20:28:42.102192+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Samsung lansează primul monitor de gaming de 1.100 Hz din lume. Există însă un compromis",
-        "translated_title": "Samsung lansează primul monitor de gaming de 1.100 Hz din lume. Există însă un compromis",
-        "url": "https://www.go4it.ro/content/monitoare/samsung-lanseaza-primul-monitor-de-gaming-de-1-100-hz-din-lume-exista-insa-un-compromis-19291168/",
-        "source": "Go4IT",
-        "published": "2026-12-11T20:28:42.102091+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Anthropic reevaluează riscurile cercetării automatizate în AI: „Nu mai putem afirma cu încredere că riscul este scăzut”",
-        "translated_title": "Anthropic reevaluează riscurile cercetării automatizate în AI: „Nu mai putem afirma cu încredere că riscul este scăzut”",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-reevalueaza-riscurile-cercetarii-automatizate-in-ai-nu-mai-putem-afirma-cu-incredere-ca-riscul-este-scazut-19291174/",
-        "source": "Go4IT",
-        "published": "2026-12-11T20:28:42.102005+00:00",
         "summary": null,
         "category": "romanian"
       }
