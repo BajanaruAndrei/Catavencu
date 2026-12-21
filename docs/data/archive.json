@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-21",
+    "date_formatted": "21 Decembrie 2026",
+    "news": [
+      {
+        "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+        "translated_title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+        "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+        "source": "Wired",
+        "published": "2026-12-21T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Why People Hate Data Centers This Time Around",
+        "translated_title": "Why People Hate Data Centers This Time Around",
+        "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+        "source": "Wired",
+        "published": "2026-12-21T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "2026 Was the Year of ‘Too Big to Fire’",
+        "translated_title": "2026 Was the Year of ‘Too Big to Fire’",
+        "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+        "source": "Wired",
+        "published": "2026-12-21T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Rich People Can’t Buy Elections Like They Used To",
+        "translated_title": "Rich People Can’t Buy Elections Like They Used To",
+        "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+        "source": "Wired",
+        "published": "2026-12-21T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The six worst technologies of 2026",
+        "translated_title": "The six worst technologies of 2026",
+        "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-21T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "translated_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge",
+        "published": "2026-12-21T02:03:04+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "5 important Microsoft 365 security settings you should set up",
+        "translated_title": "5 important Microsoft 365 security settings you should set up",
+        "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+        "source": "Engadget",
+        "published": "2026-12-21T01:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "translated_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "source": "TechCrunch",
+        "published": "2026-12-21T01:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "This website sells Apple products you can't buy from Apple itself",
+        "translated_title": "This website sells Apple products you can't buy from Apple itself",
+        "url": "https://www.engadget.com/2345214/apple-unsold-products/",
+        "source": "Engadget",
+        "published": "2026-12-21T01:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How you can give your old Apple Watch a new purpose around your home",
+        "translated_title": "How you can give your old Apple Watch a new purpose around your home",
+        "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+        "source": "Engadget",
+        "published": "2026-12-21T00:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "8 popular '90s gadgets you can still experience today",
+        "translated_title": "8 popular '90s gadgets you can still experience today",
+        "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+        "source": "Engadget",
+        "published": "2026-12-21T00:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Cablurile de ancorare ale turbinelor eoliene provoacă un fenomen neașteptat în apele adânci ale oceanului",
+        "translated_title": "Cablurile de ancorare ale turbinelor eoliene provoacă un fenomen neașteptat în apele adânci ale oceanului",
+        "url": "https://www.go4it.ro/energie-regenerabila/cablurile-de-ancorare-ale-turbinelor-eoliene-provoaca-un-fenomen-neasteptat-in-apele-adanci-ale-oceanului-19291786/",
+        "source": "Go4IT",
+        "published": "2026-12-21T11:31:43.454644+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Google impune autentificarea utilizatorilor după primele trei pagini de rezultate ale căutării, inclusiv în modul Incognito",
+        "translated_title": "Google impune autentificarea utilizatorilor după primele trei pagini de rezultate ale căutării, inclusiv în modul Incognito",
+        "url": "https://www.go4it.ro/securitate-informatica/google-impune-autentificarea-utilizatorilor-dupa-primele-trei-pagini-de-rezultate-ale-cautarii-inclusiv-in-modul-incognito-19291790/",
+        "source": "Go4IT",
+        "published": "2026-12-21T11:31:43.454496+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Noi obligații pentru rețelele sociale, serviciile de cloud și operatorii telecom din UE: trebuie să desemneze un reprezentant legal pentru anchetele penale, anunță ANCOM",
+        "translated_title": "Noi obligații pentru rețelele sociale, serviciile de cloud și operatorii telecom din UE: trebuie să desemneze un reprezentant legal pentru anchetele penale, anunță ANCOM",
+        "url": "https://www.go4it.ro/content/business/noi-obligatii-pentru-retelele-sociale-serviciile-de-cloud-si-operatorii-telecom-din-ue-trebuie-sa-desemneze-un-reprezentant-legal-pentru-anchetele-penale-anunta-ancom-19291802/",
+        "source": "Go4IT",
+        "published": "2026-12-21T11:31:43.454183+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Actorul american Lance Henriksen, cunoscut pentru rolurile din „Aliens”, „The Terminator” și serialul „Millennium”, a murit la vârsta de 86 de ani",
+        "translated_title": "Actorul american Lance Henriksen, cunoscut pentru rolurile din „Aliens”, „The Terminator” și serialul „Millennium”, a murit la vârsta de 86 de ani",
+        "url": "https://www.go4it.ro/content/muzica-si-filme/actorul-american-lance-henriksen-cunoscut-pentru-rolurile-din-aliens-the-terminator-si-serialul-millennium-a-murit-la-varsta-de-86-de-ani-19291806/",
+        "source": "Go4IT",
+        "published": "2026-12-21T11:31:43.454009+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "date_formatted": "20 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/advertorial/grupul-gets-bet-achizitioneaza-un-important-business-de-gaming-online-din-romania-p-19291389/",
         "source": "Go4IT",
         "published": "2026-12-14T20:27:02.759489+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "date_formatted": "13 Decembrie 2026",
-    "news": [
-      {
-        "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-        "translated_title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-        "source": "TechCrunch",
-        "published": "2026-12-13T18:46:34+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Why your GPU is making noise (and when you need to worry)",
-        "translated_title": "Why your GPU is making noise (and when you need to worry)",
-        "url": "https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens/",
-        "source": "Engadget",
-        "published": "2026-12-13T18:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The reasons why you shouldn't use driver update software on your PC",
-        "translated_title": "The reasons why you shouldn't use driver update software on your PC",
-        "url": "https://www.engadget.com/2338867/reasons-why-shouldnt-use-pc-driver-update-software/",
-        "source": "Engadget",
-        "published": "2026-12-13T18:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Some older Android phones just lost Android Auto privileges",
-        "translated_title": "Some older Android phones just lost Android Auto privileges",
-        "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
-        "source": "Engadget",
-        "published": "2026-12-13T18:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How to enable Secure Boot in Windows 11",
-        "translated_title": "How to enable Secure Boot in Windows 11",
-        "url": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/",
-        "source": "Engadget",
-        "published": "2026-12-13T18:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-        "translated_title": "'The era of NDAs is over': Tech companies retrench under pressure",
-        "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
-        "source": "Hacker News",
-        "published": "2026-12-13T17:06:04+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-        "translated_title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-        "source": "TechCrunch",
-        "published": "2026-12-13T17:05:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "There’s more to the AI viking slop that’s circulating the internet",
-        "translated_title": "There’s more to the AI viking slop that’s circulating the internet",
-        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-        "source": "TechCrunch",
-        "published": "2026-12-13T16:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Rust Needs to Decentralize",
-        "translated_title": "Rust Needs to Decentralize",
-        "url": "https://jyn.dev/rust-needs-to-decentralize/",
-        "source": "Hacker News",
-        "published": "2026-12-13T15:46:35+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-        "translated_title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-        "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-        "source": "The Verge",
-        "published": "2026-12-13T15:34:23+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "My favorite albums of 2026",
-        "translated_title": "My favorite albums of 2026",
-        "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-        "source": "The Verge",
-        "published": "2026-12-13T15:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Un senator propune un program național de pregătire în inteligență artificială, în parteneriat cu MIT, Berkeley și universități europene",
-        "translated_title": "Un senator propune un program național de pregătire în inteligență artificială, în parteneriat cu MIT, Berkeley și universități europene",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/un-senator-propune-un-program-national-de-pregatire-in-inteligenta-artificiala-in-parteneriat-cu-mit-berkeley-si-universitati-europene-19291297/",
-        "source": "Go4IT",
-        "published": "2026-12-13T18:51:02.085311+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Marca Genesis a înțeles ce au uitat Mercedes, BMW și alți producători auto: ecranele nu reprezintă un lux",
-        "translated_title": "Marca Genesis a înțeles ce au uitat Mercedes, BMW și alți producători auto: ecranele nu reprezintă un lux",
-        "url": "https://www.go4it.ro/content/auto/marca-genesis-a-inteles-ce-au-uitat-mercedes-bmw-si-alti-producatori-auto-ecranele-nu-reprezinta-un-lux-19291291/",
-        "source": "Go4IT",
-        "published": "2026-12-13T18:51:02.085205+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Ceasul inteligent Honor Watch 2i este disponibil la preț redus cu 30% în oferta Auchan",
-        "translated_title": "Ceasul inteligent Honor Watch 2i este disponibil la preț redus cu 30% în oferta Auchan",
-        "url": "https://www.go4it.ro/oferte-din-magazine/ceasul-inteligent-honor-watch-2i-este-disponibil-la-pret-redus-cu-30-in-oferta-auchan-19291302/",
-        "source": "Go4IT",
-        "published": "2026-12-13T18:51:02.085098+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "OpenAI nu și-a atins obiectivul de venituri din vânzări cu 42%",
-        "translated_title": "OpenAI nu și-a atins obiectivul de venituri din vânzări cu 42%",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-nu-si-a-atins-obiectivul-de-venituri-din-vanzari-cu-42-19291295/",
-        "source": "Go4IT",
-        "published": "2026-12-13T18:51:02.084990+00:00",
         "summary": null,
         "category": "romanian"
       }
