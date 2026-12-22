@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-22",
+    "date_formatted": "22 Decembrie 2026",
+    "news": [
+      {
+        "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+        "translated_title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+        "url": "https://www.wired.com/review/amflow-tl-carbon/",
+        "source": "Wired",
+        "published": "2026-12-22T10:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Meta Muses can now talk to each other",
+        "translated_title": "Meta Muses can now talk to each other",
+        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "source": "The Verge",
+        "published": "2026-12-22T10:41:22+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+        "translated_title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+        "url": "https://www.wired.com/story/best-multi-use-air-purifier/",
+        "source": "Wired",
+        "published": "2026-12-22T10:35:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "A Little Gift: Inboxctl",
+        "translated_title": "A Little Gift: Inboxctl",
+        "url": "https://xlii.space/eng/little-gift-inboxctl/",
+        "source": "Hacker News",
+        "published": "2026-12-22T10:27:33+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
+        "translated_title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
+        "url": "https://github.com/AdamBoulton/dacia-api",
+        "source": "Hacker News",
+        "published": "2026-12-22T10:00:21+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "AI in science: 5 existential questions, answered",
+        "translated_title": "AI in science: 5 existential questions, answered",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-22T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "MIT Technology Review’s most popular stories of 2026",
+        "translated_title": "MIT Technology Review’s most popular stories of 2026",
+        "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-22T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+        "translated_title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+        "url": "https://www.wired.com/review/pebble-time-2/",
+        "source": "Wired",
+        "published": "2026-12-22T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Astra Refuses to Write Code",
+        "translated_title": "Astra Refuses to Write Code",
+        "url": "https://news.ycombinator.com/item?id=51004152",
+        "source": "Hacker News",
+        "published": "2026-12-22T09:46:26+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "translated_title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "source": "Hacker News",
+        "published": "2026-12-22T09:36:14+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+        "translated_title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+        "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+        "source": "Engadget",
+        "published": "2026-12-22T05:00:39+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "EXCLUSIV | Interviu GrimTalin: Cătălin Marcu, între siguranța oferită de francizele Disney și libertatea de creație de care se bucură un producător indie",
+        "translated_title": "EXCLUSIV | Interviu GrimTalin: Cătălin Marcu, între siguranța oferită de francizele Disney și libertatea de creație de care se bucură un producător indie",
+        "url": "https://www.go4it.ro/content/jocuri/exclusiv-interviu-grimtalin-catalin-marcu-intre-siguranta-oferita-de-francizele-disney-si-libertatea-de-creatie-de-care-se-bucura-un-producator-indie-19291848/",
+        "source": "Go4IT",
+        "published": "2026-12-22T11:00:16.032590+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Anker a lansat Eufy Window Camera E10: camera de interior care îți supraveghează curtea direct prin geam",
+        "translated_title": "Anker a lansat Eufy Window Camera E10: camera de interior care îți supraveghează curtea direct prin geam",
+        "url": "https://www.go4it.ro/content/camere-video/anker-a-lansat-eufy-window-camera-e10-camera-de-interior-care-iti-supravegheaza-curtea-direct-prin-geam-19291822/",
+        "source": "Go4IT",
+        "published": "2026-12-22T11:00:16.032396+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Fenomenul „Dunesday” rescrie istoria cinematografiei: debut record de 465 de milioane de dolari în America de Nord, în ciuda recenziilor negative",
+        "translated_title": "Fenomenul „Dunesday” rescrie istoria cinematografiei: debut record de 465 de milioane de dolari în America de Nord, în ciuda recenziilor negative",
+        "url": "https://www.go4it.ro/content/muzica-si-filme/fenomenul-dunesday-rescrie-istoria-cinematografiei-debut-record-de-465-de-milioane-de-dolari-in-america-de-nord-in-ciuda-recenziilor-negative-19291839/",
+        "source": "Go4IT",
+        "published": "2026-12-22T11:00:16.032173+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Congresul SUA blochează în unanimitate exportul cipurilor Nvidia Blackwell către China și provoacă tensiuni cu UE",
+        "translated_title": "Congresul SUA blochează în unanimitate exportul cipurilor Nvidia Blackwell către China și provoacă tensiuni cu UE",
+        "url": "https://www.go4it.ro/content/business/congresul-sua-blocheaza-in-unanimitate-exportul-cipurilor-nvidia-blackwell-catre-china-si-provoaca-tensiuni-cu-ue-19291853/",
+        "source": "Go4IT",
+        "published": "2026-12-22T11:00:16.031809+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "date_formatted": "21 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/tehnologie-militara/sisteme-de-aparare-antiaeriana-si-radare-rusesti-fotografiate-langa-sediul-fundatiei-conduse-de-fiica-lui-vladimir-putin-la-moscova-19291512/",
         "source": "Go4IT",
         "published": "2026-12-16T15:06:03.795336+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "date_formatted": "14 Decembrie 2026",
-    "news": [
-      {
-        "title": "One label is about to change how you shop online",
-        "translated_title": "One label is about to change how you shop online",
-        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-        "source": "The Verge",
-        "published": "2026-12-14T19:41:50+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Why you should avoid pressing your router's reset button instead of the power button",
-        "translated_title": "Why you should avoid pressing your router's reset button instead of the power button",
-        "url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
-        "source": "Engadget",
-        "published": "2026-12-14T19:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-        "translated_title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-        "source": "TechCrunch",
-        "published": "2026-12-14T19:20:57+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-        "translated_title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-        "source": "TechCrunch",
-        "published": "2026-12-14T19:13:47+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Skydive",
-        "translated_title": "Skydive",
-        "url": "https://openai.com/index/meet-skydive/",
-        "source": "Hacker News",
-        "published": "2026-12-14T19:02:44+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
-        "translated_title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
-        "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-        "source": "Engadget",
-        "published": "2026-12-14T19:00:11+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "translated_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-        "source": "The Verge",
-        "published": "2026-12-14T19:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
-        "translated_title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
-        "url": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
-        "source": "Engadget",
-        "published": "2026-12-14T19:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Simulating iOS and Android",
-        "translated_title": "Simulating iOS and Android",
-        "url": "https://peachsim.com/why",
-        "source": "Hacker News",
-        "published": "2026-12-14T18:45:56+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
-        "translated_title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
-        "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
-        "source": "Hacker News",
-        "published": "2026-12-14T18:43:02+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
-        "translated_title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
-        "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
-        "source": "Wired",
-        "published": "2026-12-14T18:32:41+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Jandarmeria Română avertizează asupra unei campanii de dezinformare purtate cu ajutorul unui clip fals, generat cu AI",
-        "translated_title": "Jandarmeria Română avertizează asupra unei campanii de dezinformare purtate cu ajutorul unui clip fals, generat cu AI",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/jandarmeria-romana-avertizeaza-asupra-unei-campanii-de-dezinformare-purtate-cu-ajutorul-unui-clip-fals-generat-cu-ai-19291374/",
-        "source": "Go4IT",
-        "published": "2026-12-14T20:27:02.759964+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Radio retro cu difuzor Bluetooth, la sub 100 lei în oferta Dedeman",
-        "translated_title": "Radio retro cu difuzor Bluetooth, la sub 100 lei în oferta Dedeman",
-        "url": "https://www.go4it.ro/content/oferte/radio-retro-cu-difuzor-bluetooth-la-sub-100-lei-in-oferta-dedeman-19291377/",
-        "source": "Go4IT",
-        "published": "2026-12-14T20:27:02.759843+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Conflictele la nivel mondial sunt în creștere, pe fondul apariției unui val de drone ieftine și produse în serie. Utilizarea acestora de către grupurile armate nestatale a crescut cu 156%",
-        "translated_title": "Conflictele la nivel mondial sunt în creștere, pe fondul apariției unui val de drone ieftine și produse în serie. Utilizarea acestora de către grupurile armate nestatale a crescut cu 156%",
-        "url": "https://www.go4it.ro/tehnologie-militara/conflictele-la-nivel-mondial-sunt-in-crestere-pe-fondul-aparitiei-unui-val-de-drone-ieftine-si-produse-in-serie-utilizarea-acestora-de-catre-grupurile-armate-nestatale-a-crescut-cu-156-19291345/",
-        "source": "Go4IT",
-        "published": "2026-12-14T20:27:02.759714+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Grupul Get’s Bet achiziționează un important business de gaming online din România (P)",
-        "translated_title": "Grupul Get’s Bet achiziționează un important business de gaming online din România (P)",
-        "url": "https://www.go4it.ro/content/advertorial/grupul-gets-bet-achizitioneaza-un-important-business-de-gaming-online-din-romania-p-19291389/",
-        "source": "Go4IT",
-        "published": "2026-12-14T20:27:02.759489+00:00",
         "summary": null,
         "category": "romanian"
       }
