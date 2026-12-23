@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-23",
+    "date_formatted": "23 Decembrie 2026",
+    "news": [
+      {
+        "title": "The Waymo Wars Are Just Beginning",
+        "translated_title": "The Waymo Wars Are Just Beginning",
+        "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+        "source": "Wired",
+        "published": "2026-12-23T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+        "translated_title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+        "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+        "source": "Wired",
+        "published": "2026-12-23T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+        "translated_title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+        "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
+        "source": "Wired",
+        "published": "2026-12-23T10:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "This $99 phone has a vibe-codable OS",
+        "translated_title": "This $99 phone has a vibe-codable OS",
+        "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+        "source": "The Verge",
+        "published": "2026-12-23T10:39:56+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Best Dell Laptops and Monitors (2026)",
+        "translated_title": "Best Dell Laptops and Monitors (2026)",
+        "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
+        "source": "Wired",
+        "published": "2026-12-23T10:31:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "This astrophysicist’s techniques could reveal the very first stars",
+        "translated_title": "This astrophysicist’s techniques could reveal the very first stars",
+        "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-23T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The PhD System in Mathematics",
+        "translated_title": "The PhD System in Mathematics",
+        "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+        "source": "Hacker News",
+        "published": "2026-12-23T09:36:47+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "translated_title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "source": "Hacker News",
+        "published": "2026-12-23T08:57:45+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "translated_title": "Tell HN: Claude Is Stopping My Everything",
+        "url": "https://news.ycombinator.com/item?id=51019938",
+        "source": "Hacker News",
+        "published": "2026-12-23T08:07:08+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Microsoft's 1.4B Buildings",
+        "translated_title": "Microsoft's 1.4B Buildings",
+        "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "source": "Hacker News",
+        "published": "2026-12-23T07:44:01+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to clear the cache on your Apple TV",
+        "translated_title": "How to clear the cache on your Apple TV",
+        "url": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+        "source": "Engadget",
+        "published": "2026-12-23T01:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Alertă DNSC de sărbători: Cum te ferești de capcanele ascunse în felicitările digitale și notificările de livrare",
+        "translated_title": "Alertă DNSC de sărbători: Cum te ferești de capcanele ascunse în felicitările digitale și notificările de livrare",
+        "url": "https://www.go4it.ro/securitate-informatica/alerta-dnsc-de-sarbatori-cum-te-feresti-de-capcanele-ascunse-in-felicitarile-digitale-si-notificarile-de-livrare-19291901/",
+        "source": "Go4IT",
+        "published": "2026-12-23T11:11:26.332455+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Anthropic a lansat modelele Claude Opus 5.6 și Claude Sonnet 5.6, mai performante, dar cu măsuri de siguranță mult mai restrictive",
+        "translated_title": "Anthropic a lansat modelele Claude Opus 5.6 și Claude Sonnet 5.6, mai performante, dar cu măsuri de siguranță mult mai restrictive",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-a-lansat-modelele-claude-opus-5-6-si-claude-sonnet-5-6-mai-performante-dar-cu-masuri-de-siguranta-mult-mai-restrictive-19291887/",
+        "source": "Go4IT",
+        "published": "2026-12-23T11:11:26.332336+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Roboții construiesc parcuri solare în SUA, pe fondul unui deficit de forță de muncă",
+        "translated_title": "Roboții construiesc parcuri solare în SUA, pe fondul unui deficit de forță de muncă",
+        "url": "https://www.go4it.ro/energie-regenerabila/robotii-construiesc-parcuri-solare-in-sua-pe-fondul-unui-deficit-de-forta-de-munca-19291892/",
+        "source": "Go4IT",
+        "published": "2026-12-23T11:11:26.332227+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Dan Cîmpean a fost numit pentru un nou mandat de cinci ani la conducerea Directoratului Național de Securitate Cibernetică",
+        "translated_title": "Dan Cîmpean a fost numit pentru un nou mandat de cinci ani la conducerea Directoratului Național de Securitate Cibernetică",
+        "url": "https://www.go4it.ro/securitate-informatica/dan-cimpean-a-fost-numit-pentru-un-nou-mandat-de-cinci-ani-la-conducerea-directoratului-national-de-securitate-cibernetica-19291909/",
+        "source": "Go4IT",
+        "published": "2026-12-23T11:11:26.332016+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "date_formatted": "22 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/business/ministerul-muncii-cauta-firme-it-pentru-o-platforma-de-700-000-de-euro-sistemul-dedicat-economiei-sociale-19291592/",
         "source": "Go4IT",
         "published": "2026-12-17T10:46:52.218267+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "date_formatted": "16 Decembrie 2026",
-    "news": [
-      {
-        "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-        "translated_title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-        "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-        "source": "The Verge",
-        "published": "2026-12-16T14:59:53+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-        "translated_title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-        "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-        "source": "The Verge",
-        "published": "2026-12-16T14:30:39+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-        "translated_title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-16T14:10:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Decoupling the Unix Dynamic Linker from the C Library",
-        "translated_title": "Decoupling the Unix Dynamic Linker from the C Library",
-        "url": "https://arxiv.org/abs/2612.23815",
-        "source": "Hacker News",
-        "published": "2026-12-16T14:01:47+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-        "translated_title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-        "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-        "source": "The Verge",
-        "published": "2026-12-16T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Playdate is getting a $30 price cut",
-        "translated_title": "Playdate is getting a $30 price cut",
-        "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-        "source": "The Verge",
-        "published": "2026-12-16T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "translated_title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-        "source": "TechCrunch",
-        "published": "2026-12-16T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Bots have taken over the internet. The data confirms it",
-        "translated_title": "Bots have taken over the internet. The data confirms it",
-        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-16T14:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-        "translated_title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-        "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-        "source": "Wired",
-        "published": "2026-12-16T13:57:42+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Modernizing enterprise infrastructure for AI",
-        "translated_title": "Modernizing enterprise infrastructure for AI",
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-16T13:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
-        "translated_title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
-        "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
-        "source": "Engadget",
-        "published": "2026-12-16T13:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Bani europeni pentru tehnică militară modernă: România, Letonia și Lituania primesc plăți în valoare totală de peste 2,1 miliarde de euro prin instrumentul european de apărare SAFE",
-        "translated_title": "Bani europeni pentru tehnică militară modernă: România, Letonia și Lituania primesc plăți în valoare totală de peste 2,1 miliarde de euro prin instrumentul european de apărare SAFE",
-        "url": "https://www.go4it.ro/tehnologie-militara/bani-europeni-pentru-tehnica-militara-moderna-romania-letonia-si-lituania-primesc-plati-in-valoare-totala-de-peste-21-miliarde-de-euro-prin-instrumentul-european-de-aparare-safe-19291497/",
-        "source": "Go4IT",
-        "published": "2026-12-16T15:06:03.795682+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "OpenAI avertizează asupra unui nou pericol al inteligenței artificiale: oamenii ar putea pierde capacitatea de a gândi independent",
-        "translated_title": "OpenAI avertizează asupra unui nou pericol al inteligenței artificiale: oamenii ar putea pierde capacitatea de a gândi independent",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/openai-avertizeaza-asupra-unui-nou-pericol-al-inteligentei-artificiale-oamenii-ar-putea-pierde-capacitatea-de-a-gandi-independent-19291501/",
-        "source": "Go4IT",
-        "published": "2026-12-16T15:06:03.795567+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Apple amână lansarea funcțiilor AI de pe Apple Watch care pot înregistra conversațiile din jur",
-        "translated_title": "Apple amână lansarea funcțiilor AI de pe Apple Watch care pot înregistra conversațiile din jur",
-        "url": "https://www.go4it.ro/content/accesorii/apple-amana-lansarea-functiilor-ai-de-pe-apple-watch-care-pot-inregistra-conversatiile-din-jur-19291508/",
-        "source": "Go4IT",
-        "published": "2026-12-16T15:06:03.795453+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Sisteme de apărare antiaeriană și radare rusești, fotografiate lângă sediul fundației conduse de fiica lui Vladimir Putin la Moscova",
-        "translated_title": "Sisteme de apărare antiaeriană și radare rusești, fotografiate lângă sediul fundației conduse de fiica lui Vladimir Putin la Moscova",
-        "url": "https://www.go4it.ro/tehnologie-militara/sisteme-de-aparare-antiaeriana-si-radare-rusesti-fotografiate-langa-sediul-fundatiei-conduse-de-fiica-lui-vladimir-putin-la-moscova-19291512/",
-        "source": "Go4IT",
-        "published": "2026-12-16T15:06:03.795336+00:00",
         "summary": null,
         "category": "romanian"
       }
