@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-26",
+    "date_formatted": "26 Decembrie 2026",
+    "news": [
+      {
+        "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+        "translated_title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+        "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+        "source": "Wired",
+        "published": "2026-12-26T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "translated_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "source": "Wired",
+        "published": "2026-12-26T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+        "translated_title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+        "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+        "source": "Hacker News",
+        "published": "2026-12-26T10:14:27+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+        "translated_title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+        "url": "https://www.wired.com/story/att-vs-tmobile/",
+        "source": "Wired",
+        "published": "2026-12-26T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "You’ll Need to Update Your Phone More Often Now",
+        "translated_title": "You’ll Need to Update Your Phone More Often Now",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "source": "Wired",
+        "published": "2026-12-26T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+        "translated_title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+        "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+        "source": "Hacker News",
+        "published": "2026-12-26T07:02:46+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Happy Eyeballs v3 in Firefox",
+        "translated_title": "Happy Eyeballs v3 in Firefox",
+        "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+        "source": "Hacker News",
+        "published": "2026-12-26T06:49:32+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Bookworm is a 3D PDF reader",
+        "translated_title": "Bookworm is a 3D PDF reader",
+        "url": "https://github.com/resarytrew/bookworm",
+        "source": "Hacker News",
+        "published": "2026-12-26T06:32:15+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "translated_title": "A look back at the European unicorns of 2026",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "source": "TechCrunch",
+        "published": "2026-12-25T23:45:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "translated_title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "source": "TechCrunch",
+        "published": "2026-12-25T23:25:29+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Your next set of power tools may include Bluetooth — here's why",
+        "translated_title": "Your next set of power tools may include Bluetooth — here's why",
+        "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+        "source": "Engadget",
+        "published": "2026-12-25T21:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Orient Kamasu își consolidează poziția pe piața ceasurilor de scufundări accesibile cu noi culori pentru cadran",
+        "translated_title": "Orient Kamasu își consolidează poziția pe piața ceasurilor de scufundări accesibile cu noi culori pentru cadran",
+        "url": "https://www.go4it.ro/ceasuri-analog/orient-kamasu-isi-consolideaza-pozitia-pe-piata-ceasurilor-de-scufundari-accesibile-cu-noi-culori-pentru-cadran-19292000/",
+        "source": "Go4IT",
+        "published": "2026-12-26T10:49:24.038678+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Medicii avertizează asupra sindromului „inimii de sărbători”: consumul excesiv de alcool de Crăciun poate declanșa aritmii cardiace severe / Când pot ajuta smartwatch-urile sau brățările de fitness",
+        "translated_title": "Medicii avertizează asupra sindromului „inimii de sărbători”: consumul excesiv de alcool de Crăciun poate declanșa aritmii cardiace severe / Când pot ajuta smartwatch-urile sau brățările de fitness",
+        "url": "https://www.go4it.ro/content/accesorii/medicii-avertizeaza-asupra-sindromului-inimii-de-sarbatori-consumul-excesiv-de-alcool-de-craciun-poate-declansa-aritmii-cardiace-severe-cand-pot-ajuta-smartwatch-urile-sau-bratari-19291997/",
+        "source": "Go4IT",
+        "published": "2026-12-26T10:49:24.038496+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Atac cibernetic de amploare: datele a 860.000 de persoane, expuse în urma unui incident în care este suspectată utilizarea AI",
+        "translated_title": "Atac cibernetic de amploare: datele a 860.000 de persoane, expuse în urma unui incident în care este suspectată utilizarea AI",
+        "url": "https://www.go4it.ro/securitate-informatica/atac-cibernetic-de-amploare-datele-a-860-000-de-persoane-expuse-in-urma-unui-incident-in-care-este-suspectata-utilizarea-ai-19292010/",
+        "source": "Go4IT",
+        "published": "2026-12-26T10:49:24.038319+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Noi imagini cu machetele iPhone 18, iPhone 18e și iPhone Air 2: schimbare majoră de design sau strategie de reducere a costurilor la Apple?",
+        "translated_title": "Noi imagini cu machetele iPhone 18, iPhone 18e și iPhone Air 2: schimbare majoră de design sau strategie de reducere a costurilor la Apple?",
+        "url": "https://www.go4it.ro/content/telefoane-mobile/noi-imagini-cu-machetele-iphone-18-iphone-18e-si-iphone-air-2-schimbare-majora-de-design-sau-strategie-de-reducere-a-costurilor-la-apple-19292016/",
+        "source": "Go4IT",
+        "published": "2026-12-26T10:49:24.038137+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "date_formatted": "25 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/securitate-informatica/compania-deloitte-vizata-de-un-atac-cibernetic-major-datele-a-sute-de-mii-de-angajati-au-fost-compromise-19291744/",
         "source": "Go4IT",
         "published": "2026-12-20T09:56:05.624870+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "date_formatted": "19 Decembrie 2026",
-    "news": [
-      {
-        "title": "Show HN: ML News – Hacker News for machine learning related content",
-        "translated_title": "Show HN: ML News – Hacker News for machine learning related content",
-        "url": "https://mlnews.fyi/",
-        "source": "Hacker News",
-        "published": "2026-12-19T07:25:36+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Discord: Enabling Project Phoenix",
-        "translated_title": "Discord: Enabling Project Phoenix",
-        "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-        "source": "Hacker News",
-        "published": "2026-12-19T06:16:28+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Vevor Coupon Codes & Discounts for January 2027",
-        "translated_title": "Vevor Coupon Codes & Discounts for January 2027",
-        "url": "https://www.wired.com/story/vevor-promo-code/",
-        "source": "Wired",
-        "published": "2026-12-19T06:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-        "translated_title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-        "url": "https://www.wired.com/story/dazn-promo-code/",
-        "source": "Wired",
-        "published": "2026-12-19T06:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-        "translated_title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-        "url": "https://opendingo.com/research/2026-11-popular-websites",
-        "source": "Hacker News",
-        "published": "2026-12-19T05:17:10+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Gitlab.com now supports post-quantum SSH keys",
-        "translated_title": "Gitlab.com now supports post-quantum SSH keys",
-        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-        "source": "Hacker News",
-        "published": "2026-12-19T03:32:27+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Cybersecurity leaders are not alright",
-        "translated_title": "Cybersecurity leaders are not alright",
-        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-        "source": "TechCrunch",
-        "published": "2026-12-19T02:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-        "translated_title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-        "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-        "source": "Engadget",
-        "published": "2026-12-19T02:24:49+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "What Colossal didn’t say about its dire wolves",
-        "translated_title": "What Colossal didn’t say about its dire wolves",
-        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-        "source": "TechCrunch",
-        "published": "2026-12-19T01:10:18+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-        "translated_title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-        "source": "The Verge",
-        "published": "2026-12-18T23:47:42+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "translated_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "source": "TechCrunch",
-        "published": "2026-12-18T23:43:27+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "SpaceX și Elon Musk, dați în judecată de familia unui tânăr de 27 de ani. Acuzațiile implică chatbot-ul Grok",
-        "translated_title": "SpaceX și Elon Musk, dați în judecată de familia unui tânăr de 27 de ani. Acuzațiile implică chatbot-ul Grok",
-        "url": "https://www.go4it.ro/content/inteligenta-artificiala/spacex-si-elon-musk-dati-in-judecata-de-familia-unui-tanar-de-27-de-ani-acuzatiile-implica-chatbot-ul-grok-19291684/",
-        "source": "Go4IT",
-        "published": "2026-12-19T09:52:46.806028+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Ciocanul modular EDC Eck Hammer 2.0 este o unealtă compactă din titan cu șase capete interschimbabile",
-        "translated_title": "Ciocanul modular EDC Eck Hammer 2.0 este o unealtă compactă din titan cu șase capete interschimbabile",
-        "url": "https://www.go4it.ro/content/accesorii/ciocanul-modular-edc-eck-hammer-2-0-este-o-unealta-compacta-din-titan-cu-sase-capete-interschimbabile-19291679/",
-        "source": "Go4IT",
-        "published": "2026-12-19T09:52:46.805852+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Un startup va produce în SUA pentru Pentagon drona ucraineană „Baba Iaga”",
-        "translated_title": "Un startup va produce în SUA pentru Pentagon drona ucraineană „Baba Iaga”",
-        "url": "https://www.go4it.ro/content/drone/un-startup-va-produce-in-sua-pentru-pentagon-drona-ucraineana-baba-iaga-19291731/",
-        "source": "Go4IT",
-        "published": "2026-12-19T09:52:46.805660+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Acest nou ceas de la Citizen include cel mai subțire mecanism din lume",
-        "translated_title": "Acest nou ceas de la Citizen include cel mai subțire mecanism din lume",
-        "url": "https://www.go4it.ro/ceasuri-analog/acest-nou-ceas-de-la-citizen-include-cel-mai-subtire-mecanism-din-lume-19291699/",
-        "source": "Go4IT",
-        "published": "2026-12-19T09:52:46.805454+00:00",
         "summary": null,
         "category": "romanian"
       }
