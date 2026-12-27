@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-27",
+    "date_formatted": "27 Decembrie 2026",
+    "news": [
+      {
+        "title": "It’s Official. I’m a Widget Guy Now",
+        "translated_title": "It’s Official. I’m a Widget Guy Now",
+        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "source": "Wired",
+        "published": "2026-12-27T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Climate Change Is Coming for Your Cup of Coffee",
+        "translated_title": "Climate Change Is Coming for Your Cup of Coffee",
+        "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+        "source": "Wired",
+        "published": "2026-12-27T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Asahi Linux Progress Linux 7.4",
+        "translated_title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "source": "Hacker News",
+        "published": "2026-12-27T10:13:54+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+        "translated_title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+        "url": "https://www.wired.com/story/att-vs-verizon/",
+        "source": "Wired",
+        "published": "2026-12-27T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "translated_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "source": "Hacker News",
+        "published": "2026-12-27T09:16:39+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Ask HN: Writing a Book",
+        "translated_title": "Ask HN: Writing a Book",
+        "url": "https://news.ycombinator.com/item?id=51071910",
+        "source": "Hacker News",
+        "published": "2026-12-27T09:00:01+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Dav1d 1.6.0 Concorde",
+        "translated_title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "source": "Hacker News",
+        "published": "2026-12-27T06:48:48+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Don't waste your money by making the wrong PC upgrades",
+        "translated_title": "Don't waste your money by making the wrong PC upgrades",
+        "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+        "source": "Engadget",
+        "published": "2026-12-27T01:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to block apps from using mobile data on your Android phone",
+        "translated_title": "How to block apps from using mobile data on your Android phone",
+        "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+        "source": "Engadget",
+        "published": "2026-12-27T01:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Stop using your cheap smart plugs — they could be a security risk",
+        "translated_title": "Stop using your cheap smart plugs — they could be a security risk",
+        "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+        "source": "Engadget",
+        "published": "2026-12-27T00:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "10 devices that can be powered by an Ethernet cable",
+        "translated_title": "10 devices that can be powered by an Ethernet cable",
+        "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+        "source": "Engadget",
+        "published": "2026-12-27T00:15:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Coreea de Sud accelerează programul de apărare navală: Seulul demarează construcția unui submarin cu propulsie nucleară",
+        "translated_title": "Coreea de Sud accelerează programul de apărare navală: Seulul demarează construcția unui submarin cu propulsie nucleară",
+        "url": "https://www.go4it.ro/tehnologie-militara/coreea-de-sud-accelereaza-programul-de-aparare-navala-seulul-demareaza-constructia-unui-submarin-cu-propulsie-nucleara-19292031/",
+        "source": "Go4IT",
+        "published": "2026-12-27T10:57:36.694075+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Ce produse ar urma să lanseze Apple în 2027: de la iPhone 20 Pro la ochelari inteligenți",
+        "translated_title": "Ce produse ar urma să lanseze Apple în 2027: de la iPhone 20 Pro la ochelari inteligenți",
+        "url": "https://www.go4it.ro/content/telefoane-mobile/ce-produse-ar-urma-sa-lanseze-apple-in-2027-de-la-iphone-20-pro-la-ochelari-inteligenti-19292036/",
+        "source": "Go4IT",
+        "published": "2026-12-27T10:57:36.693926+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "VIDEO: Un elefant din India fură apă dintr-o cisternă la semafor",
+        "translated_title": "VIDEO: Un elefant din India fură apă dintr-o cisternă la semafor",
+        "url": "https://www.go4it.ro/content/clipuri-virale/video-un-elefant-din-india-fura-apa-dintr-o-cisterna-la-semafor-19292033/",
+        "source": "Go4IT",
+        "published": "2026-12-27T10:57:36.693798+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Honor pregătește lansarea seriei Magic9 în România",
+        "translated_title": "Honor pregătește lansarea seriei Magic9 în România",
+        "url": "https://www.go4it.ro/content/telefoane-mobile/honor-pregateste-lansarea-seriei-magic9-in-romania-19292039/",
+        "source": "Go4IT",
+        "published": "2026-12-27T10:57:36.693668+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "date_formatted": "26 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/muzica-si-filme/actorul-american-lance-henriksen-cunoscut-pentru-rolurile-din-aliens-the-terminator-si-serialul-millennium-a-murit-la-varsta-de-86-de-ani-19291806/",
         "source": "Go4IT",
         "published": "2026-12-21T11:31:43.454009+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "date_formatted": "20 Decembrie 2026",
-    "news": [
-      {
-        "title": "What do the different lines mean on Google Maps?",
-        "translated_title": "What do the different lines mean on Google Maps?",
-        "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
-        "source": "Engadget",
-        "published": "2026-12-20T01:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "What does it mean when your Roku player has a red light?",
-        "translated_title": "What does it mean when your Roku player has a red light?",
-        "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
-        "source": "Engadget",
-        "published": "2026-12-20T01:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "These Chromebooks will stop getting updates in 2027",
-        "translated_title": "These Chromebooks will stop getting updates in 2027",
-        "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
-        "source": "Engadget",
-        "published": "2026-12-20T00:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "9 things you should never do with lithium-ion batteries",
-        "translated_title": "9 things you should never do with lithium-ion batteries",
-        "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
-        "source": "Engadget",
-        "published": "2026-12-20T00:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-        "translated_title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-        "source": "TechCrunch",
-        "published": "2026-12-19T21:26:42+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "translated_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "source": "TechCrunch",
-        "published": "2026-12-19T20:43:28+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "translated_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-        "source": "TechCrunch",
-        "published": "2026-12-19T20:05:57+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-        "translated_title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-        "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-        "source": "The Verge",
-        "published": "2026-12-19T18:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-        "translated_title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-        "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-        "source": "TechCrunch",
-        "published": "2026-12-19T18:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide for kids",
-        "translated_title": "The Verge’s 2026 holiday gift guide for kids",
-        "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-        "source": "The Verge",
-        "published": "2026-12-19T15:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The year AI got better, and the backlash got worse",
-        "translated_title": "The year AI got better, and the backlash got worse",
-        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-        "source": "The Verge",
-        "published": "2026-12-19T15:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "O companie românească de tehnologie își extinde activitatea internațională. Mizează pe sisteme anti-dronă și echipamente TEMPEST",
-        "translated_title": "O companie românească de tehnologie își extinde activitatea internațională. Mizează pe sisteme anti-dronă și echipamente TEMPEST",
-        "url": "https://www.go4it.ro/content/componente-pc/o-companie-romaneasca-de-tehnologie-isi-extinde-activitatea-internationala-mizeaza-pe-sisteme-anti-drona-si-echipamente-tempest-19291735/",
-        "source": "Go4IT",
-        "published": "2026-12-20T09:56:05.625425+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Armata SUA schimbă forma căștii de luptă și trece la un model cu tăietură înaltă pentru o mai bună protecție și comunicare",
-        "translated_title": "Armata SUA schimbă forma căștii de luptă și trece la un model cu tăietură înaltă pentru o mai bună protecție și comunicare",
-        "url": "https://www.go4it.ro/tehnologie-militara/armata-sua-schimba-forma-castii-de-lupta-si-trece-la-un-model-cu-taietura-inalta-pentru-o-mai-buna-protectie-si-comunicare-19291713/",
-        "source": "Go4IT",
-        "published": "2026-12-20T09:56:05.625242+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Acest adaptor extinde rapid o priză de perete, oferind două porturi de încărcare USB pentru telefon sau tabletă",
-        "translated_title": "Acest adaptor extinde rapid o priză de perete, oferind două porturi de încărcare USB pentru telefon sau tabletă",
-        "url": "https://www.go4it.ro/content/oferte/acest-adaptor-extinde-rapid-o-priza-de-perete-oferind-doua-porturi-de-incarcare-usb-pentru-telefon-sau-tableta-19291740/",
-        "source": "Go4IT",
-        "published": "2026-12-20T09:56:05.625054+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Compania Deloitte, vizată de un atac cibernetic major: datele a sute de mii de angajați au fost compromise",
-        "translated_title": "Compania Deloitte, vizată de un atac cibernetic major: datele a sute de mii de angajați au fost compromise",
-        "url": "https://www.go4it.ro/securitate-informatica/compania-deloitte-vizata-de-un-atac-cibernetic-major-datele-a-sute-de-mii-de-angajati-au-fost-compromise-19291744/",
-        "source": "Go4IT",
-        "published": "2026-12-20T09:56:05.624870+00:00",
         "summary": null,
         "category": "romanian"
       }
