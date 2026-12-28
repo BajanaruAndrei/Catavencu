@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-28",
+    "date_formatted": "28 Decembrie 2026",
+    "news": [
+      {
+        "title": "The year AI broke our faith in the written world",
+        "translated_title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "source": "The Verge",
+        "published": "2026-12-28T12:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "translated_title": "The Pixel Tag is almost the best Android tracker around",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "source": "The Verge",
+        "published": "2026-12-28T12:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "The AI race to where?",
+        "translated_title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "source": "The Verge",
+        "published": "2026-12-28T12:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+        "translated_title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+        "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+        "source": "Wired",
+        "published": "2026-12-28T12:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+        "translated_title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+        "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+        "source": "Wired",
+        "published": "2026-12-28T11:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+        "translated_title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "source": "Hacker News",
+        "published": "2026-12-28T11:09:37+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "translated_title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "source": "Hacker News",
+        "published": "2026-12-28T11:07:42+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Math Drama Is Officially the Sexiest Drama",
+        "translated_title": "Math Drama Is Officially the Sexiest Drama",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+        "source": "Wired",
+        "published": "2026-12-28T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Carbon Removal’s New Hero? Big Oil",
+        "translated_title": "Carbon Removal’s New Hero? Big Oil",
+        "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+        "source": "Wired",
+        "published": "2026-12-28T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "I Give Up on Games",
+        "translated_title": "I Give Up on Games",
+        "url": "https://ivysly.com/blog/i-give-up-on-games",
+        "source": "Hacker News",
+        "published": "2026-12-28T10:49:57+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Exploring CPU Caches",
+        "translated_title": "Exploring CPU Caches",
+        "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+        "source": "Hacker News",
+        "published": "2026-12-28T10:30:31+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Omega readuce la viață gloria clasică a modelului Constellation prin lansarea ediției Observatory",
+        "translated_title": "Omega readuce la viață gloria clasică a modelului Constellation prin lansarea ediției Observatory",
+        "url": "https://www.go4it.ro/ceasuri-analog/omega-readuce-la-viata-gloria-clasica-a-modelului-constellation-prin-lansarea-editiei-observatory-19292057/",
+        "source": "Go4IT",
+        "published": "2026-12-28T12:49:16.540529+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Trump refuză să semneze legea care blochează exportul cipurilor avansate în China, dar o lasă să intre în vigoare de la 1 ianuarie",
+        "translated_title": "Trump refuză să semneze legea care blochează exportul cipurilor avansate în China, dar o lasă să intre în vigoare de la 1 ianuarie",
+        "url": "https://www.go4it.ro/content/business/trump-refuza-sa-semneze-legea-care-blocheaza-exportul-cipurilor-avansate-in-china-dar-o-lasa-sa-intre-in-vigoare-de-la-1-ianuarie-19292078/",
+        "source": "Go4IT",
+        "published": "2026-12-28T12:49:16.540400+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Google impune restricții stricte pentru inteligența artificială Gemini și blochează cererile de spargere a criptografiei care protejează plățile și comunicațiile pe internet",
+        "translated_title": "Google impune restricții stricte pentru inteligența artificială Gemini și blochează cererile de spargere a criptografiei care protejează plățile și comunicațiile pe internet",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/google-impune-restrictii-stricte-pentru-inteligenta-artificiala-gemini-si-blocheaza-cererile-de-spargere-a-criptografiei-care-protejeaza-platile-si-comunicatiile-pe-internet-19292089/",
+        "source": "Go4IT",
+        "published": "2026-12-28T12:49:16.540282+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Alertă europeană de risc grav pentru un încărcător USB fabricat în China: pericol de electrocutare din cauza izolației neconforme",
+        "translated_title": "Alertă europeană de risc grav pentru un încărcător USB fabricat în China: pericol de electrocutare din cauza izolației neconforme",
+        "url": "https://www.go4it.ro/content/accesorii/alerta-europeana-de-risc-grav-pentru-un-incarcator-usb-fabricat-in-china-pericol-de-electrocutare-din-cauza-izolatiei-neconforme-19292081/",
+        "source": "Go4IT",
+        "published": "2026-12-28T12:49:16.540179+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "date_formatted": "27 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/business/congresul-sua-blocheaza-in-unanimitate-exportul-cipurilor-nvidia-blackwell-catre-china-si-provoaca-tensiuni-cu-ue-19291853/",
         "source": "Go4IT",
         "published": "2026-12-22T11:00:16.031809+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "date_formatted": "21 Decembrie 2026",
-    "news": [
-      {
-        "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-        "translated_title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-        "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-        "source": "Wired",
-        "published": "2026-12-21T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Why People Hate Data Centers This Time Around",
-        "translated_title": "Why People Hate Data Centers This Time Around",
-        "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-        "source": "Wired",
-        "published": "2026-12-21T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "2026 Was the Year of ‘Too Big to Fire’",
-        "translated_title": "2026 Was the Year of ‘Too Big to Fire’",
-        "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-        "source": "Wired",
-        "published": "2026-12-21T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Rich People Can’t Buy Elections Like They Used To",
-        "translated_title": "Rich People Can’t Buy Elections Like They Used To",
-        "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-        "source": "Wired",
-        "published": "2026-12-21T11:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The six worst technologies of 2026",
-        "translated_title": "The six worst technologies of 2026",
-        "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-21T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "translated_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "source": "The Verge",
-        "published": "2026-12-21T02:03:04+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "5 important Microsoft 365 security settings you should set up",
-        "translated_title": "5 important Microsoft 365 security settings you should set up",
-        "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-        "source": "Engadget",
-        "published": "2026-12-21T01:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "translated_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "source": "TechCrunch",
-        "published": "2026-12-21T01:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "This website sells Apple products you can't buy from Apple itself",
-        "translated_title": "This website sells Apple products you can't buy from Apple itself",
-        "url": "https://www.engadget.com/2345214/apple-unsold-products/",
-        "source": "Engadget",
-        "published": "2026-12-21T01:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "How you can give your old Apple Watch a new purpose around your home",
-        "translated_title": "How you can give your old Apple Watch a new purpose around your home",
-        "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-        "source": "Engadget",
-        "published": "2026-12-21T00:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "8 popular '90s gadgets you can still experience today",
-        "translated_title": "8 popular '90s gadgets you can still experience today",
-        "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-        "source": "Engadget",
-        "published": "2026-12-21T00:15:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Cablurile de ancorare ale turbinelor eoliene provoacă un fenomen neașteptat în apele adânci ale oceanului",
-        "translated_title": "Cablurile de ancorare ale turbinelor eoliene provoacă un fenomen neașteptat în apele adânci ale oceanului",
-        "url": "https://www.go4it.ro/energie-regenerabila/cablurile-de-ancorare-ale-turbinelor-eoliene-provoaca-un-fenomen-neasteptat-in-apele-adanci-ale-oceanului-19291786/",
-        "source": "Go4IT",
-        "published": "2026-12-21T11:31:43.454644+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Google impune autentificarea utilizatorilor după primele trei pagini de rezultate ale căutării, inclusiv în modul Incognito",
-        "translated_title": "Google impune autentificarea utilizatorilor după primele trei pagini de rezultate ale căutării, inclusiv în modul Incognito",
-        "url": "https://www.go4it.ro/securitate-informatica/google-impune-autentificarea-utilizatorilor-dupa-primele-trei-pagini-de-rezultate-ale-cautarii-inclusiv-in-modul-incognito-19291790/",
-        "source": "Go4IT",
-        "published": "2026-12-21T11:31:43.454496+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Noi obligații pentru rețelele sociale, serviciile de cloud și operatorii telecom din UE: trebuie să desemneze un reprezentant legal pentru anchetele penale, anunță ANCOM",
-        "translated_title": "Noi obligații pentru rețelele sociale, serviciile de cloud și operatorii telecom din UE: trebuie să desemneze un reprezentant legal pentru anchetele penale, anunță ANCOM",
-        "url": "https://www.go4it.ro/content/business/noi-obligatii-pentru-retelele-sociale-serviciile-de-cloud-si-operatorii-telecom-din-ue-trebuie-sa-desemneze-un-reprezentant-legal-pentru-anchetele-penale-anunta-ancom-19291802/",
-        "source": "Go4IT",
-        "published": "2026-12-21T11:31:43.454183+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Actorul american Lance Henriksen, cunoscut pentru rolurile din „Aliens”, „The Terminator” și serialul „Millennium”, a murit la vârsta de 86 de ani",
-        "translated_title": "Actorul american Lance Henriksen, cunoscut pentru rolurile din „Aliens”, „The Terminator” și serialul „Millennium”, a murit la vârsta de 86 de ani",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/actorul-american-lance-henriksen-cunoscut-pentru-rolurile-din-aliens-the-terminator-si-serialul-millennium-a-murit-la-varsta-de-86-de-ani-19291806/",
-        "source": "Go4IT",
-        "published": "2026-12-21T11:31:43.454009+00:00",
         "summary": null,
         "category": "romanian"
       }
