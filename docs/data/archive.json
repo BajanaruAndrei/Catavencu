@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-29",
+    "date_formatted": "29 Decembrie 2026",
+    "news": [
+      {
+        "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+        "translated_title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+        "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+        "source": "Wired",
+        "published": "2026-12-29T11:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "translated_title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "The Verge",
+        "published": "2026-12-29T11:11:29+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+        "translated_title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+        "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+        "source": "Wired",
+        "published": "2026-12-29T11:01:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Get Ready for AI in Your Brain",
+        "translated_title": "Get Ready for AI in Your Brain",
+        "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+        "source": "Wired",
+        "published": "2026-12-29T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Getting Government Contracts Is the New Government Efficiency",
+        "translated_title": "Getting Government Contracts Is the New Government Efficiency",
+        "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+        "source": "Wired",
+        "published": "2026-12-29T11:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Those times the US military tried to shoot down the planet Venus",
+        "translated_title": "Those times the US military tried to shoot down the planet Venus",
+        "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+        "source": "Hacker News",
+        "published": "2026-12-29T10:54:19+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "UK jobs being 'devoured' by AI",
+        "translated_title": "UK jobs being 'devoured' by AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "source": "Hacker News",
+        "published": "2026-12-29T10:41:16+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Weight-loss drugs could slow ageing process, say scientists",
+        "translated_title": "Weight-loss drugs could slow ageing process, say scientists",
+        "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+        "source": "Hacker News",
+        "published": "2026-12-29T10:28:33+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+        "translated_title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+        "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+        "source": "Engadget",
+        "published": "2026-12-29T10:06:37+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "translated_title": "How will we know when we’ve found life beyond Earth?",
+        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-29T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Four predictions for cybersecurity in 2027",
+        "translated_title": "Four predictions for cybersecurity in 2027",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-29T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Cofetarii refuză tot mai des comenzile bazate pe imagini generate cu AI, deoarece modelele ignoră legile fizicii și bugetele reale",
+        "translated_title": "Cofetarii refuză tot mai des comenzile bazate pe imagini generate cu AI, deoarece modelele ignoră legile fizicii și bugetele reale",
+        "url": "https://www.go4it.ro/content/inteligenta-artificiala/cofetarii-refuza-tot-mai-des-comenzile-bazate-pe-imagini-generate-cu-ai-deoarece-modelele-ignora-legile-fizicii-si-bugetele-reale-19292112/",
+        "source": "Go4IT",
+        "published": "2026-12-29T12:00:29.554895+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "BNR lansează o licitație de aproape 5,8 milioane de lei pentru modernizarea echipamentelor care gestionează traficul de date în centrele sale",
+        "translated_title": "BNR lansează o licitație de aproape 5,8 milioane de lei pentru modernizarea echipamentelor care gestionează traficul de date în centrele sale",
+        "url": "https://www.go4it.ro/content/business/bnr-lanseaza-o-licitatie-de-aproape-58-milioane-de-lei-pentru-modernizarea-echipamentelor-care-gestioneaza-traficul-de-date-in-centrele-sale-19292116/",
+        "source": "Go4IT",
+        "published": "2026-12-29T12:00:29.554807+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "România face investiții majore pentru securitatea la Marea Neagră: Poliția de Frontieră va fi dotată cu o navă de patrulare și o aeronavă de supraveghere",
+        "translated_title": "România face investiții majore pentru securitatea la Marea Neagră: Poliția de Frontieră va fi dotată cu o navă de patrulare și o aeronavă de supraveghere",
+        "url": "https://www.go4it.ro/tehnologie-militara/romania-face-investitii-majore-pentru-securitatea-la-marea-neagra-politia-de-frontiera-va-fi-dotata-cu-o-nava-de-patrulare-si-o-aeronava-de-supraveghere-19292120/",
+        "source": "Go4IT",
+        "published": "2026-12-29T12:00:29.554720+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Mașinile complet autonome, fără volan și pedale, primesc undă verde pentru omologare în Japonia",
+        "translated_title": "Mașinile complet autonome, fără volan și pedale, primesc undă verde pentru omologare în Japonia",
+        "url": "https://www.go4it.ro/content/auto/masinile-complet-autonome-fara-volan-si-pedale-primesc-unda-verde-pentru-omologare-in-japonia-19292122/",
+        "source": "Go4IT",
+        "published": "2026-12-29T12:00:29.554515+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "date_formatted": "28 Decembrie 2026",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/securitate-informatica/dan-cimpean-a-fost-numit-pentru-un-nou-mandat-de-cinci-ani-la-conducerea-directoratului-national-de-securitate-cibernetica-19291909/",
         "source": "Go4IT",
         "published": "2026-12-23T11:11:26.332016+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "date_formatted": "22 Decembrie 2026",
-    "news": [
-      {
-        "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
-        "translated_title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
-        "url": "https://www.wired.com/review/amflow-tl-carbon/",
-        "source": "Wired",
-        "published": "2026-12-22T10:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Meta Muses can now talk to each other",
-        "translated_title": "Meta Muses can now talk to each other",
-        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-        "source": "The Verge",
-        "published": "2026-12-22T10:41:22+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-        "translated_title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-        "url": "https://www.wired.com/story/best-multi-use-air-purifier/",
-        "source": "Wired",
-        "published": "2026-12-22T10:35:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "A Little Gift: Inboxctl",
-        "translated_title": "A Little Gift: Inboxctl",
-        "url": "https://xlii.space/eng/little-gift-inboxctl/",
-        "source": "Hacker News",
-        "published": "2026-12-22T10:27:33+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
-        "translated_title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
-        "url": "https://github.com/AdamBoulton/dacia-api",
-        "source": "Hacker News",
-        "published": "2026-12-22T10:00:21+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "AI in science: 5 existential questions, answered",
-        "translated_title": "AI in science: 5 existential questions, answered",
-        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-22T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "MIT Technology Review’s most popular stories of 2026",
-        "translated_title": "MIT Technology Review’s most popular stories of 2026",
-        "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-22T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-        "translated_title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-        "url": "https://www.wired.com/review/pebble-time-2/",
-        "source": "Wired",
-        "published": "2026-12-22T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Astra Refuses to Write Code",
-        "translated_title": "Astra Refuses to Write Code",
-        "url": "https://news.ycombinator.com/item?id=51004152",
-        "source": "Hacker News",
-        "published": "2026-12-22T09:46:26+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-        "translated_title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-        "url": "https://news.ycombinator.com/item?id=51004044",
-        "source": "Hacker News",
-        "published": "2026-12-22T09:36:14+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
-        "translated_title": "House votes in favor of bill banning prediction market bets on deaths and wars",
-        "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
-        "source": "Engadget",
-        "published": "2026-12-22T05:00:39+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "EXCLUSIV | Interviu GrimTalin: Cătălin Marcu, între siguranța oferită de francizele Disney și libertatea de creație de care se bucură un producător indie",
-        "translated_title": "EXCLUSIV | Interviu GrimTalin: Cătălin Marcu, între siguranța oferită de francizele Disney și libertatea de creație de care se bucură un producător indie",
-        "url": "https://www.go4it.ro/content/jocuri/exclusiv-interviu-grimtalin-catalin-marcu-intre-siguranta-oferita-de-francizele-disney-si-libertatea-de-creatie-de-care-se-bucura-un-producator-indie-19291848/",
-        "source": "Go4IT",
-        "published": "2026-12-22T11:00:16.032590+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Anker a lansat Eufy Window Camera E10: camera de interior care îți supraveghează curtea direct prin geam",
-        "translated_title": "Anker a lansat Eufy Window Camera E10: camera de interior care îți supraveghează curtea direct prin geam",
-        "url": "https://www.go4it.ro/content/camere-video/anker-a-lansat-eufy-window-camera-e10-camera-de-interior-care-iti-supravegheaza-curtea-direct-prin-geam-19291822/",
-        "source": "Go4IT",
-        "published": "2026-12-22T11:00:16.032396+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Fenomenul „Dunesday” rescrie istoria cinematografiei: debut record de 465 de milioane de dolari în America de Nord, în ciuda recenziilor negative",
-        "translated_title": "Fenomenul „Dunesday” rescrie istoria cinematografiei: debut record de 465 de milioane de dolari în America de Nord, în ciuda recenziilor negative",
-        "url": "https://www.go4it.ro/content/muzica-si-filme/fenomenul-dunesday-rescrie-istoria-cinematografiei-debut-record-de-465-de-milioane-de-dolari-in-america-de-nord-in-ciuda-recenziilor-negative-19291839/",
-        "source": "Go4IT",
-        "published": "2026-12-22T11:00:16.032173+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Congresul SUA blochează în unanimitate exportul cipurilor Nvidia Blackwell către China și provoacă tensiuni cu UE",
-        "translated_title": "Congresul SUA blochează în unanimitate exportul cipurilor Nvidia Blackwell către China și provoacă tensiuni cu UE",
-        "url": "https://www.go4it.ro/content/business/congresul-sua-blocheaza-in-unanimitate-exportul-cipurilor-nvidia-blackwell-catre-china-si-provoaca-tensiuni-cu-ue-19291853/",
-        "source": "Go4IT",
-        "published": "2026-12-22T11:00:16.031809+00:00",
         "summary": null,
         "category": "romanian"
       }
