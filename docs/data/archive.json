@@ -1,5 +1,146 @@
 [
   {
+    "date": "2027-01-02",
+    "date_formatted": "2 Ianuarie 2027",
+    "news": [
+      {
+        "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+        "translated_title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+        "url": "https://www.wired.com/gallery/the-best-juicer-2027/",
+        "source": "Wired",
+        "published": "2027-01-02T11:03:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+        "translated_title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+        "url": "https://www.wired.com/story/best-laptops/",
+        "source": "Wired",
+        "published": "2027-01-02T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+        "translated_title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+        "url": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
+        "source": "Wired",
+        "published": "2027-01-02T10:30:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+        "translated_title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+        "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+        "source": "Wired",
+        "published": "2027-01-02T10:00:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "translated_title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "url": "https://font.subf.dev/?v=8",
+        "source": "Hacker News",
+        "published": "2027-01-02T08:15:53+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "translated_title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+        "source": "Hacker News",
+        "published": "2027-01-02T05:49:21+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+        "translated_title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+        "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+        "source": "Hacker News",
+        "published": "2027-01-02T04:43:15+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "translated_title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "source": "Hacker News",
+        "published": "2027-01-02T04:13:42+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Snap's $350 million settlement includes increased protections from online predators",
+        "translated_title": "Snap's $350 million settlement includes increased protections from online predators",
+        "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+        "source": "Engadget",
+        "published": "2027-01-02T01:39:00+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "translated_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "source": "The Verge",
+        "published": "2027-01-01T21:08:31+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "translated_title": "Google raises Pixel 11 prices by up to $350",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "source": "The Verge",
+        "published": "2027-01-01T18:03:32+00:00",
+        "summary": null,
+        "category": "international"
+      },
+      {
+        "title": "Arheologii au analizat excremente umane vechi de 2.500 de ani din Ierusalim și au descoperit ceva care îți întoarce stomacul pe dos",
+        "translated_title": "Arheologii au analizat excremente umane vechi de 2.500 de ani din Ierusalim și au descoperit ceva care îți întoarce stomacul pe dos",
+        "url": "https://www.go4it.ro/content/stiinta/arheologii-au-analizat-excremente-umane-vechi-de-2-500-de-ani-din-ierusalim-si-au-descoperit-ceva-care-iti-intoarce-stomacul-pe-dos-19292278/",
+        "source": "Go4IT",
+        "published": "2027-01-02T11:05:48.963459+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Un avion de vânătoare ucrainean F-16 a fost fotografiat în Belgia cu silueta unui avion rusesc mai avansat pictată sub carlingă. Marcajul confirmă o victorie aeriană importantă",
+        "translated_title": "Un avion de vânătoare ucrainean F-16 a fost fotografiat în Belgia cu silueta unui avion rusesc mai avansat pictată sub carlingă. Marcajul confirmă o victorie aeriană importantă",
+        "url": "https://www.go4it.ro/tehnologie-militara/un-avion-de-vanatoare-ucrainean-f-16-a-fost-fotografiat-in-belgia-cu-silueta-unui-avion-rusesc-mai-avansat-pictata-sub-carlinga-marcajul-confirma-o-victorie-aeriana-importanta-19292281/",
+        "source": "Go4IT",
+        "published": "2027-01-02T11:05:48.963302+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Serialul de război „Tour of Duty”, difuzat în premieră în 1987, revine în topul producțiilor urmărite în Statele Unite pe platformele gratuite de streaming",
+        "translated_title": "Serialul de război „Tour of Duty”, difuzat în premieră în 1987, revine în topul producțiilor urmărite în Statele Unite pe platformele gratuite de streaming",
+        "url": "https://www.go4it.ro/content/muzica-si-filme/serialul-de-razboi-tour-of-duty-difuzat-in-premiera-in-1987-revine-in-topul-productiilor-urmarite-in-statele-unite-pe-platformele-gratuite-de-streaming-19292265/",
+        "source": "Go4IT",
+        "published": "2027-01-02T11:05:48.963146+00:00",
+        "summary": null,
+        "category": "romanian"
+      },
+      {
+        "title": "Avertisment din partea experților în securitate cibernetică: Milioane de iPhone-uri sunt vulnerabile în fața unui nou atac care poate compromite datele personale chiar și fără parolă sau autentificare în doi factori",
+        "translated_title": "Avertisment din partea experților în securitate cibernetică: Milioane de iPhone-uri sunt vulnerabile în fața unui nou atac care poate compromite datele personale chiar și fără parolă sau autentificare în doi factori",
+        "url": "https://www.go4it.ro/securitate-informatica/avertisment-din-partea-expertilor-in-securitate-cibernetica-milioane-de-iphone-uri-sunt-vulnerabile-in-fata-unui-nou-atac-care-poate-compromite-datele-personale-chiar-si-fara-parola-sau-autentificare-19292261/",
+        "source": "Go4IT",
+        "published": "2027-01-02T11:05:48.962986+00:00",
+        "summary": null,
+        "category": "romanian"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "date_formatted": "1 Ianuarie 2027",
     "news": [
@@ -840,147 +981,6 @@
         "url": "https://www.go4it.ro/content/telefoane-mobile/honor-pregateste-lansarea-seriei-magic9-in-romania-19292039/",
         "source": "Go4IT",
         "published": "2026-12-27T10:57:36.693668+00:00",
-        "summary": null,
-        "category": "romanian"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-26",
-    "date_formatted": "26 Decembrie 2026",
-    "news": [
-      {
-        "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-        "translated_title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-        "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-        "source": "Wired",
-        "published": "2026-12-26T10:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-        "translated_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-        "source": "Wired",
-        "published": "2026-12-26T10:30:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
-        "translated_title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
-        "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
-        "source": "Hacker News",
-        "published": "2026-12-26T10:14:27+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-        "translated_title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-        "url": "https://www.wired.com/story/att-vs-tmobile/",
-        "source": "Wired",
-        "published": "2026-12-26T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "You’ll Need to Update Your Phone More Often Now",
-        "translated_title": "You’ll Need to Update Your Phone More Often Now",
-        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-        "source": "Wired",
-        "published": "2026-12-26T10:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-        "translated_title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-        "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-        "source": "Hacker News",
-        "published": "2026-12-26T07:02:46+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Happy Eyeballs v3 in Firefox",
-        "translated_title": "Happy Eyeballs v3 in Firefox",
-        "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-        "source": "Hacker News",
-        "published": "2026-12-26T06:49:32+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Bookworm is a 3D PDF reader",
-        "translated_title": "Bookworm is a 3D PDF reader",
-        "url": "https://github.com/resarytrew/bookworm",
-        "source": "Hacker News",
-        "published": "2026-12-26T06:32:15+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "A look back at the European unicorns of 2026",
-        "translated_title": "A look back at the European unicorns of 2026",
-        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-        "source": "TechCrunch",
-        "published": "2026-12-25T23:45:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "translated_title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "source": "TechCrunch",
-        "published": "2026-12-25T23:25:29+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Your next set of power tools may include Bluetooth — here's why",
-        "translated_title": "Your next set of power tools may include Bluetooth — here's why",
-        "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-        "source": "Engadget",
-        "published": "2026-12-25T21:00:00+00:00",
-        "summary": null,
-        "category": "international"
-      },
-      {
-        "title": "Orient Kamasu își consolidează poziția pe piața ceasurilor de scufundări accesibile cu noi culori pentru cadran",
-        "translated_title": "Orient Kamasu își consolidează poziția pe piața ceasurilor de scufundări accesibile cu noi culori pentru cadran",
-        "url": "https://www.go4it.ro/ceasuri-analog/orient-kamasu-isi-consolideaza-pozitia-pe-piata-ceasurilor-de-scufundari-accesibile-cu-noi-culori-pentru-cadran-19292000/",
-        "source": "Go4IT",
-        "published": "2026-12-26T10:49:24.038678+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Medicii avertizează asupra sindromului „inimii de sărbători”: consumul excesiv de alcool de Crăciun poate declanșa aritmii cardiace severe / Când pot ajuta smartwatch-urile sau brățările de fitness",
-        "translated_title": "Medicii avertizează asupra sindromului „inimii de sărbători”: consumul excesiv de alcool de Crăciun poate declanșa aritmii cardiace severe / Când pot ajuta smartwatch-urile sau brățările de fitness",
-        "url": "https://www.go4it.ro/content/accesorii/medicii-avertizeaza-asupra-sindromului-inimii-de-sarbatori-consumul-excesiv-de-alcool-de-craciun-poate-declansa-aritmii-cardiace-severe-cand-pot-ajuta-smartwatch-urile-sau-bratari-19291997/",
-        "source": "Go4IT",
-        "published": "2026-12-26T10:49:24.038496+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Atac cibernetic de amploare: datele a 860.000 de persoane, expuse în urma unui incident în care este suspectată utilizarea AI",
-        "translated_title": "Atac cibernetic de amploare: datele a 860.000 de persoane, expuse în urma unui incident în care este suspectată utilizarea AI",
-        "url": "https://www.go4it.ro/securitate-informatica/atac-cibernetic-de-amploare-datele-a-860-000-de-persoane-expuse-in-urma-unui-incident-in-care-este-suspectata-utilizarea-ai-19292010/",
-        "source": "Go4IT",
-        "published": "2026-12-26T10:49:24.038319+00:00",
-        "summary": null,
-        "category": "romanian"
-      },
-      {
-        "title": "Noi imagini cu machetele iPhone 18, iPhone 18e și iPhone Air 2: schimbare majoră de design sau strategie de reducere a costurilor la Apple?",
-        "translated_title": "Noi imagini cu machetele iPhone 18, iPhone 18e și iPhone Air 2: schimbare majoră de design sau strategie de reducere a costurilor la Apple?",
-        "url": "https://www.go4it.ro/content/telefoane-mobile/noi-imagini-cu-machetele-iphone-18-iphone-18e-si-iphone-air-2-schimbare-majora-de-design-sau-strategie-de-reducere-a-costurilor-la-apple-19292016/",
-        "source": "Go4IT",
-        "published": "2026-12-26T10:49:24.038137+00:00",
         "summary": null,
         "category": "romanian"
       }
